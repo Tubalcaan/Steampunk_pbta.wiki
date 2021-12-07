@@ -2,6 +2,6 @@
 
 * [Background](Background)
 
-* [Style](Ambiance)
+* [Ambiance](Ambiance)
 
-* [Character_creation](Création de personnages)
+* [Creation de personnages](Character_Creation)
