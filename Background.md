@@ -1,5 +1,3 @@
-# Background
-
 La découverte des pierres de Nae date d’il y a environ 70 ans. A cette époque, la magie, réservée à quelques élus, avait l’avantage sur la simple technologie.
 Mais l’utilisation des pierres a renversé la tendance, pour 2 raisons
 - Elles sont plus accessibles à tout le monde
