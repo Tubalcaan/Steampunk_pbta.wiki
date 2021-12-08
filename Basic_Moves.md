@@ -14,15 +14,18 @@ La contre-attaque de l’ennemi peut être n’importe quelle action du MJ en ra
 ***
 # Balancer un projectile (CEL)
 Quand tu vises ou attaques un ennemi à distance, fais un test de CEL.  
-* Sur 10+, tu infliges tes dommages à l'ennemi, en évitant une riposte. Tu peux décider de t'exposer à sa riposte pour infliger plus de dommages
-* Sur 7-9, tu infliges tes dommages à l'ennemi, mais tu subis une riposte de sa part
+* Sur 10+, c’est un coup au but, inflige tes dommages
+* Sur 7-9, inflige tes dommages et choisis une option :
+  * Tu t'exposes au danger pour tirer (au choix du MJ).
+  * Tu tires au jugé : -1d6 dégâts.
+  * Tu dois t'y reprendre à plusieurs fois : épuise 1 munition.
 ***
-Salve correspond à une séquence de tir complète, à savoir, préparer une arme de jet ou de lancer, viser puis tirer. L’avantage d’utiliser une arme à distance, c’est que l’attaquant est moins susceptible de prendre des coups en retour. Évidemment, il faut quand même avoir une ligne de tir et des munitions.
+Balancer un projectile correspond à une séquence de tir complète, à savoir, préparer une arme de jet ou de lancer, viser puis tirer. L’avantage d’utiliser une arme à distance, c’est que l’attaquant est moins susceptible de prendre des coups en retour. Évidemment, il faut quand même avoir une ligne de tir et des munitions.
 
 Sur un 7-9, il faut lire « danger » au sens large. Cela peut être une chute ou se trouver sur la trajectoire d’une épée ou encore révéler sa cachette à ses ennemis. Quoi qu’il en soit, ce danger est imminent et obligera toujours le MJ à demander : « Que fais-tu ? »
-Assez souvent, cela vous amènera à défier le danger pour l’éviter.
+Assez souvent, cela t'amènera à défier le danger pour l’éviter.
 
-Si vous lancez quelque chose qui n’a pas de munitions (peut-être avez-vous une action qui vous permet de lancer votre bouclier), vous ne pouvez pas choisir d’en effacer une. Dans ce cas vous n’avez accès qu’aux deux autres options.
+Si tu lances quelque chose qui n’a pas de munitions (peut-être as-tu une action qui te permet de lancer ton bouclier), tu ne peux pas choisir d’en effacer une. Dans ce cas tu n’as accès qu’aux deux autres options.
 
 ### Advienne que pourra : agir malgré une menace externe ou une catastrophe
 ### Aider ou interférer : +1 ou -2 à quelqu’un
