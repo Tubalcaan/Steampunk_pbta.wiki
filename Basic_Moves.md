@@ -1,10 +1,29 @@
-# Moves basiques
-### Sortir la lame
-```
-combattre un ennemi sur ses gardes en mêlée
-```
+Les Moves sont les actions que peuvent faire les PJs.
 
-### Balancer un projectile : tirer sur un ennemi à distance avec n’importe quel projectile (flèche, arme de jet, caillou, arme Nae, etc.)
+***
+# Sortir la lame (CEL)
+Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou quand cet ennemi t'attaque et que tu le vois arriver), fais un test de CEL.  
+* Sur 10+, tu infliges tes dommages à l'ennemi, en évitant une riposte. Tu peux décider de t'exposer à sa riposte pour infliger plus de dommages
+* Sur 7-9, tu infliges tes dommages à l'ennemi, mais tu subis une riposte de sa part
+***
+
+Sortir la lame sert lorsqu’on attaque un ennemi sur ses gardes, c’est tout. Si l’ennemi ne s’attend pas à ton attaque, s’il ne sait pas que tu es là, ou alors s’il est entravé ou sans défense, il ne faut pas utiliser cette action. Tu infligeras tes dommages d’office ou tu l'éliminera aussitôt selon la situation. Comme ça, directement.
+
+La contre-attaque de l’ennemi peut être n’importe quelle action du MJ en rapport avec l’adversaire.
+
+***
+# Balancer un projectile (CEL)
+Quand tu vises ou attaques un ennemi à distance, fais un test de CEL.  
+* Sur 10+, tu infliges tes dommages à l'ennemi, en évitant une riposte. Tu peux décider de t'exposer à sa riposte pour infliger plus de dommages
+* Sur 7-9, tu infliges tes dommages à l'ennemi, mais tu subis une riposte de sa part
+***
+Salve correspond à une séquence de tir complète, à savoir, préparer une arme de jet ou de lancer, viser puis tirer. L’avantage d’utiliser une arme à distance, c’est que l’attaquant est moins susceptible de prendre des coups en retour. Évidemment, il faut quand même avoir une ligne de tir et des munitions.
+
+Sur un 7-9, il faut lire « danger » au sens large. Cela peut être une chute ou se trouver sur la trajectoire d’une épée ou encore révéler sa cachette à ses ennemis. Quoi qu’il en soit, ce danger est imminent et obligera toujours le MJ à demander : « Que fais-tu ? »
+Assez souvent, cela vous amènera à défier le danger pour l’éviter.
+
+Si vous lancez quelque chose qui n’a pas de munitions (peut-être avez-vous une action qui vous permet de lancer votre bouclier), vous ne pouvez pas choisir d’en effacer une. Dans ce cas vous n’avez accès qu’aux deux autres options.
+
 ### Advienne que pourra : agir malgré une menace externe ou une catastrophe
 ### Aider ou interférer : +1 ou -2 à quelqu’un
 ### Gamberger : se remémorer et poser des questions en rapport avec un sujet
