@@ -21,3 +21,12 @@ Il note ensuite son niveau de richesse : Miséreux, Pauvre, Commun, Aisé, Fortu
 Il note son équipement.
 
 Il remplit les liens avec les autres PJs.
+
+# Moves
+Des Moves sont disponibles en fonction de la classe et du rôle
+
+## Noble
+Mon bon : faire faire qqchose à un Bougre
+
+## Bougre
+Voir le lendemain : se débrouiller pour tout juste survivre, ne pas mourir de froid ou de faim
