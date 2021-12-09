@@ -1,6 +1,5 @@
 Les Moves sont les actions que peuvent faire les PJs.
 
-***
 # Sortir la lame (CEL)
 Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou quand cet ennemi t'attaque et que tu le vois arriver), fais un test de CEL.  
 * Sur 10+, tu infliges tes dommages à l'ennemi, en évitant une riposte. Tu peux décider de t'exposer à sa riposte pour infliger plus de dommages
@@ -11,7 +10,6 @@ Sortir la lame sert lorsqu’on attaque un ennemi sur ses gardes, c’est tout. 
 
 La contre-attaque de l’ennemi peut être n’importe quelle action du MJ en rapport avec l’adversaire.
 
-***
 # Balancer un projectile (CEL)
 Quand tu vises ou attaques un ennemi à distance, fais un test de CEL.  
 * Sur 10+, c’est un coup au but, inflige tes dommages
@@ -27,14 +25,102 @@ Assez souvent, cela t'amènera à défier le danger pour l’éviter.
 
 Si tu lances quelque chose qui n’a pas de munitions (peut-être as-tu une action qui te permet de lancer ton bouclier), tu ne peux pas choisir d’en effacer une. Dans ce cas tu n’as accès qu’aux deux autres options.
 
-### Advienne que pourra : agir malgré une menace externe ou une catastrophe
-### Aider ou interférer : +1 ou -2 à quelqu’un
-### Gamberger : se remémorer et poser des questions en rapport avec un sujet
-### En imposer : en fonction de la manière, impressionner une personne ou un groupe
+# Advienne que pourra
+Quand tu agis malgré une menace imminente ou que tu subis une catastrophe, décris la façon de t'y prendre...
+
+* SOL si tu passes en force
+* CEL si tu agis rapidement ou évites le danger.
+* TEM si tu uses de tes charmes ou de tes talents de société
+* ESP si tu fais preuve d'ingéniosité
+* DES si tu prends le danger de plein fouet et alea jacta est
+
+
+* Sur 10+ tu parviens à tes fins sans subir le danger
+* Sur 7-9 tu trébuches, hésites ou flanches : le MJ te présente une situation qui empire, un marché pénible ou un choix désagréable
+***
+Tu te dis Advienne que pourra lorsque tu fais quelque chose face à un péril imminent. Cela ressemble à une action fourre-tout et ça l’est ! Cette action est faite pour les situations où tu sens bien qu’il faut jeter les dés mais où aucune autre action ne paraît correspondre.
+Elle s’applique également lorsque tu effectues une autre action en dépit de risques non prévus par cette action.
+
+Par risques, il faut comprendre ici toute chose qui nécessite de la résistance, de la concentration ou de l’équilibre.
+Cette action est généralement sollicitée par le MJ qui te dira en quoi consiste le danger au moment où tu accomplis l’action.
+
+Attention, en utilisant DES, le PJ s'expose à des risques plus graves qu'avec les autres attributs. En effet, il compte sur son destin pour réussir. Le MJ en profitera pour corser l'histoire.
+
+# Aider ou interférer
+Quand tu aides ou gênes quelqu’un avec qui tu as un lien, décris la manière de t'y prendre...
+* SOL si tu le fais par la force pour le gêner physiquement
+* CEL si tu le fais par la vitesse pour le gêner en étant plus rapide ou agile que lui
+* TEM si tu le fais par le charme ou tes talents de société
+* ESP si tu le fais par l'intelligence ou la malice
+
+
+* Sur 10+, il reçoit, au choix, +1 ou -2 à son prochain jet
+* Sur 7-9, le modificateur est identique mais tu t'exposes également au danger, à une riposte ou à un coût
+***
+
+# Négocier
+Quand tu négocies avec un PNJ et que tu as une monnaie d’échange, lance TEM.
+* Sur 10+, il fera ce que tu demandes à condition que tu promettes d’abord de faire ce qu’il désire
+* Sur 7-9, il fera ce que tu demandes si tu apporte immédiatement la preuve que tu tiendras parole.
+***
+
+> Négocier couvre une grande quantité de situations y compris la classique intimidation ou la diplomatie.
+Vous négociez lorsque vous tentez d’obtenir que quelqu’un fasse quelque chose pour vous en usant d’une promesse ou d’une menace. Votre moyen de pression peut être vil ou aimable, c’est sans importance.
+Solliciter quelqu’un poliment n’est pas négocier.
+
+> Pour négocier, vous devez avoir un moyen de pression ou une monnaie d’échange.
+Le moyen de pression est tout ce qui pourrait amener votre cible à faire quelque chose pour vous. Peut-être s’agit-il de quelque chose qu’elle désire. Peut-être quelque chose qu’elle ne souhaite pas que vous fassiez. Comme une bourse d’or ou lui refaire le portrait.
+Le moyen de pression dépend des personnes impliquées et de la demande.
+
+> Sur un 7+ on vous demandera quelque chose en rapport avec votre moyen de pression. Si vous vous tenez devant quelqu’un en aiguisant votre couteau et en lui faisant comprendre que vous pourriez bien lui faire la peau, il pourrait vous demander de le laisser partir. Si vous utilisez votre rang plus élevé à la cour, on pourrait vous demander une faveur.
+Quoi qu’on vous demande, sur un 10+, il vous suffit de le promettre clairement et sans ambiguïté.
+Sur un 7-9, ce n’est pas suffisant, il faut aussi donner certaines garanties, dès maintenant, avant que l’on fasse ce que vous voulez.
+Notez bien que vous n’avez pas réellement besoin de tenir votre promesse. Que vous le fassiez ou non, c’est votre choix. Bien sûr, les promesses non tenues conduisent généralement à des soucis. Les gens ne sont pas particulièrement aimables avec les parjures et ne sont pas enclins à leur faire confiance.
+
+# Dernier soupir
+Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l'autre côté. Le MJ te dira quoi. Lance DES
+* Sur 10+, tu échappes à la mort. Dans un sale état mais toujours vivant
+* Sur 7-9, la Mort te propose un marché. Si ne l'acceptes pas, bye bye
+* Sur 6-, bye bye
+
+***
+
+Dans tous les cas, tu dois diminuer de 1 ta DES. D'ailleurs, si tu as déjà 0 en DES au moment de rendre ton dernier soupir, même pas la peine de lancer le dé, c'est bye bye.
+
+# Gamberger
+Quand tu fais appel à ton savoir concernant quelque chose, lance ESP.
+* Sur 10+, le MJ te dira quelque chose d’intéressant et d’utile à ce sujet
+* Sur 7-9, le MJ t'indiquera juste quelque chose d’intéressant ; à toi de le rendre utile. Le MJ peut te demander « comment le sais-tu ? ». Dis-lui tout de suite la vérité
+
+***
+
+Tu gamberges à chaque fois que tu cherches à te rappeler d’informations ou de faits à propos de quelque chose.
+Tu obtiens des connaissances comme si tu avais consulté un bestiaire, un guide de voyage, voire une bibliothèque. Tu obtiens des faits sur le sujet.
+
+Sur un 10 + le MJ va t'indiquer comment ces faits peuvent être immédiatement utiles alors que sur un 7-9 il se contentera juste de te les révéler.
+Sur un échec, l’action du MJ prendra souvent compte du temps que tu as passé à réfléchir. C’est aussi une belle occasion de révéler une vérité indésirable.
+
+Juste au cas où cela ne serait pas clair, les réponses sont toujours vraies, même si le MJ a dû les improviser sur le moment.
+
+Pour rappel, si un joueur sait quelque chose et que ça se tient au niveau de l'histoire, on considère que le PJ le sait aussi, pas besoin de gamberger.
+
+# En imposer
+Quand tu veux impressionner, montrer que c'est toi le chef, que tu veux prendre l'ascendant psychologique sur une personne ou un groupe ou tout simplement que tu veux montrer que c'est toi le meilleur, décris la manière de t'y prendre...
+* SOL si tu le fais par la force, la carrure ou même par la menace physique
+* CEL si tu le fais par l'agilité, genre démonstration acrobatique
+* TEM si tu le fais par le charme, ou plus insidieusement par la manipulation psychologique
+* ESP si tu le fais par l'intelligence en montrant que tu es intellectuellement supérieur
+
+
+* Sur 10+, tu auras montré que c'est toi le boss. Ton audience suivra tes idées dans le domaine dans lequel tu as prouvé ta valeur
+* Sur 7-9, ton audience sera captée, mais certains esprits forts demanderont à être convaincus
+
+***
+
+Sur 7-9, les protagonistes les plus insignifiants seront acquis à ta cause, mais les autres voudront de nouveau te mettre à l'épreuve pour se rallier à toi. Certains peuvent demander à en voir davantage ou bien pourront même te défier dans le domaine que tu as choisi. Si tu n'arrives pas à convaincre, les choses peuvent dégénérer. Le MJ se chargera de te faire savoir ce qu'il se passe.
+
 ### Faire le point : évaluer ses options et poser des questions au MJ
-### Négocier : obtenir quelque chose contre une monnaie d’échange ou un moyen de pression (promesse, menace)
 ### Enquêter : trouver des choses ou informations intéressantes
 ### Lire l’attitude : permet de poser des questions sur l’état psychologique de quelqu’un
 ### Abuser d’un Objet Nae : quand vous utilisez de manière intensive, jetez 1d6. Si vous faites un résultat inférieur ou égal à la Fiabilité de l’Objet, rien ne se passe. Sinon, choisissez entre un Move du MJ ou une perte définitive de 1 de Fiabilité de cet Objet
 ### Fin de session : on remet à plein son nombre de points de Destin
-### Dernier soupir : gérer avec la destinée ???
