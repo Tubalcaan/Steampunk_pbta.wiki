@@ -55,7 +55,7 @@ ESP si tu le fais par l'intelligence ou la malice
 * Sur 10+, il reçoit, au choix, +1 ou -2 à son prochain jet
 * Sur 7-9, le modificateur est identique mais tu t'exposes également au danger, à une riposte ou à un coût
 
-# Négocier
+# Négocier (TEM)
 Quand tu négocies avec un PNJ et que tu as une monnaie d’échange, lance TEM.
 * Sur 10+, il fera ce que tu demandes à condition que tu promettes d’abord de faire ce qu’il désire
 * Sur 7-9, il fera ce que tu demandes si tu apporte immédiatement la preuve que tu tiendras parole.
@@ -73,7 +73,7 @@ Quoi qu’on vous demande, sur un 10+, il vous suffit de le promettre clairement
 Sur un 7-9, ce n’est pas suffisant, il faut aussi donner certaines garanties, dès maintenant, avant que l’on fasse ce que vous voulez.
 Notez bien que vous n’avez pas réellement besoin de tenir votre promesse. Que vous le fassiez ou non, c’est votre choix. Bien sûr, les promesses non tenues conduisent généralement à des soucis. Les gens ne sont pas particulièrement aimables avec les parjures et ne sont pas enclins à leur faire confiance.
 
-# Gamberger
+# Gamberger (ESP)
 Quand tu fais appel à ton savoir concernant quelque chose, lance ESP.
 * Sur 10+, le MJ te dira quelque chose d’intéressant et d’utile à ce sujet
 * Sur 7-9, le MJ t'indiquera juste quelque chose d’intéressant ; à toi de le rendre utile. Le MJ peut te demander « comment le sais-tu ? ». Dis-lui tout de suite la vérité
@@ -101,7 +101,7 @@ ESP si tu le fais par l'intelligence en montrant que tu es intellectuellement su
 
 > Sur 7-9, les protagonistes les plus insignifiants seront acquis à ta cause, mais les autres voudront de nouveau te mettre à l'épreuve pour se rallier à toi. Certains peuvent demander à en voir davantage ou bien pourront même te défier dans le domaine que tu as choisi. Si tu n'arrives pas à convaincre, les choses peuvent dégénérer. Le MJ se chargera de te faire savoir ce qu'il se passe.
 
-# Dernier soupir
+# Dernier soupir (DES)
 Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l'autre côté. Le MJ te dira quoi. Lance DES
 * Sur 10+, tu échappes à la mort. Dans un sale état mais toujours vivant
 * Sur 7-9, la Mort te propose un marché. Si ne l'acceptes pas, bye bye
