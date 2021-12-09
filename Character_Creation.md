@@ -36,17 +36,26 @@ ESP : si tu veux monter un stratagème ou une embrouille
 # Rôle
 Il choisit ensuite son rôle parmi ceux accessibles à son rang et note ses Moves de rôle.
 
-[Moves du Monte en l'air](Basic_Moves)  
-[Moves de l'Elémentaliste](Basic_Moves)  
-[Moves de l'Enchanteur](Basic_Moves)  
-
-| Rang | Rôle disponible | Résumé |
-| --- | --- | --- |
-| Noble | Blable | Blabla |
-| Noble | Blable | Blabla |
-| Bougre | Blable | Blabla |
-
 Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
+
+## Noble
+| Rôle | Résumé |
+| --- | --- |
+| [Elémentaliste]() | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
+| [Ingénieur]() | Blabla |
+| [Gardien]() | Blabla |
+| [Mandataire]() | Blabla |
+| [Aventurier]() | Blabla |
+
+## Bougre
+| Rôle | Résumé |
+| --- | --- |
+| [Monte en l'air]() | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
+| [Enchanteur]() | Blabla |
+| [Fouineur]() | Blabla |
+| [Mécano]() | Blabla |
+| [Sicaire]() | Blabla |
+| [Elémentueur]() | Blabla |
 
 # Richesse
 `Il note ensuite son niveau de richesse : Miséreux, Pauvre, Commun, Aisé, Fortuné, Riche, Crésus.`
