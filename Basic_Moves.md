@@ -1,7 +1,7 @@
 Les Moves sont les actions que peuvent faire les PJs.
 
 # Sortir la lame (CEL)
-Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou quand cet ennemi t'attaque et que tu le vois arriver), fais un test de CEL.  
+Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou quand cet ennemi t'attaque et que tu le vois arriver), lance CEL
 * Sur 10+, tu infliges tes dommages à l'ennemi, en évitant une riposte. Tu peux décider de t'exposer à sa riposte pour infliger plus de dommages
 * Sur 7-9, tu infliges tes dommages à l'ennemi, mais tu subis une riposte de sa part
 
@@ -10,7 +10,7 @@ Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou qu
 > La contre-attaque de l’ennemi peut être n’importe quelle action du MJ en rapport avec l’adversaire.
 
 # Balancer un projectile (CEL)
-Quand tu vises ou attaques un ennemi à distance, fais un test de CEL.  
+Quand tu vises ou attaques un ennemi à distance, lance CEL
 * Sur 10+, c’est un coup au but, inflige tes dommages
 * Sur 7-9, inflige tes dommages et choisis une option :
   * Tu t'exposes au danger pour tirer (au choix du MJ).
@@ -24,7 +24,7 @@ Quand tu vises ou attaques un ennemi à distance, fais un test de CEL.
 > Si tu lances quelque chose qui n’a pas de munitions (peut-être as-tu une action qui te permet de lancer ton bouclier), tu ne peux pas choisir d’en effacer une. Dans ce cas tu n’as accès qu’aux deux autres options.
 
 # Advienne que pourra
-Quand tu agis malgré une menace imminente ou que tu subis une catastrophe, décris la façon de t'y prendre...
+Quand tu agis malgré une menace imminente ou que tu subis une catastrophe, décris la façon de t'y prendre et lance...
 
 SOL si tu passes en force  
 CEL si tu agis rapidement ou évites le danger  
@@ -37,15 +37,14 @@ DES si tu prends le danger de plein fouet et alea jacta est
 * Sur 7-9 tu trébuches, hésites ou flanches : le MJ te présente une situation qui empire, un marché pénible ou un choix désagréable
 
 > Tu te dis Advienne que pourra lorsque tu fais quelque chose face à un péril imminent. Cela ressemble à une action fourre-tout et ça l’est ! Cette action est faite pour les situations où tu sens bien qu’il faut jeter les dés mais où aucune autre action ne paraît correspondre.
-Elle s’applique également lorsque tu effectues une autre action en dépit de risques non prévus par cette action.
-
-> Par risques, il faut comprendre ici toute chose qui nécessite de la résistance, de la concentration ou de l’équilibre.
+Elle s’applique également lorsque tu effectues une autre action en dépit de risques non prévus par cette action.  
+Par risques, il faut comprendre ici toute chose qui nécessite de la résistance, de la concentration ou de l’équilibre.
 Cette action est généralement sollicitée par le MJ qui te dira en quoi consiste le danger au moment où tu accomplis l’action.
 
 > Attention, en utilisant DES, le PJ s'expose à des risques plus graves qu'avec les autres attributs. En effet, il compte sur son destin pour réussir. Le MJ en profitera pour corser l'histoire.
 
 # Aider ou interférer
-Quand tu aides ou gênes quelqu’un avec qui tu as un lien, décris la manière de t'y prendre...
+Quand tu aides ou gênes quelqu’un avec qui tu as un lien, décris la manière de t'y prendre et lance...
 
 SOL si tu le fais par la force pour le gêner physiquement  
 CEL si tu le fais par la vitesse pour le gêner en étant plus rapide ou agile que lui  
@@ -56,7 +55,7 @@ ESP si tu le fais par l'intelligence ou la malice
 * Sur 7-9, le modificateur est identique mais tu t'exposes également au danger, à une riposte ou à un coût
 
 # Négocier (TEM)
-Quand tu négocies avec un PNJ et que tu as une monnaie d’échange, lance TEM.
+Quand tu négocies avec un PNJ et que tu as une monnaie d’échange, lance TEM
 * Sur 10+, il fera ce que tu demandes à condition que tu promettes d’abord de faire ce qu’il désire
 * Sur 7-9, il fera ce que tu demandes si tu apporte immédiatement la preuve que tu tiendras parole.
 
@@ -74,7 +73,7 @@ Sur un 7-9, ce n’est pas suffisant, il faut aussi donner certaines garanties, 
 Notez bien que vous n’avez pas réellement besoin de tenir votre promesse. Que vous le fassiez ou non, c’est votre choix. Bien sûr, les promesses non tenues conduisent généralement à des soucis. Les gens ne sont pas particulièrement aimables avec les parjures et ne sont pas enclins à leur faire confiance.
 
 # Gamberger (ESP)
-Quand tu fais appel à ton savoir concernant quelque chose, lance ESP.
+Quand tu fais appel à ton savoir concernant quelque chose, lance ESP
 * Sur 10+, le MJ te dira quelque chose d’intéressant et d’utile à ce sujet
 * Sur 7-9, le MJ t'indiquera juste quelque chose d’intéressant ; à toi de le rendre utile. Le MJ peut te demander « comment le sais-tu ? ». Dis-lui tout de suite la vérité
 
@@ -89,7 +88,7 @@ Sur un échec, l’action du MJ prendra souvent compte du temps que tu as passé
 > Pour rappel, si un joueur sait quelque chose et que ça se tient au niveau de l'histoire, on considère que le PJ le sait aussi, pas besoin de gamberger.
 
 # En imposer
-Quand tu veux impressionner, montrer que c'est toi le chef, que tu veux prendre l'ascendant psychologique sur une personne ou un groupe ou tout simplement que tu veux montrer que c'est toi le meilleur, décris la manière de t'y prendre...
+Quand tu veux impressionner, montrer que c'est toi le chef, que tu veux prendre l'ascendant psychologique sur une personne ou un groupe ou tout simplement que tu veux montrer que c'est toi le meilleur, décris la manière de t'y prendre et lance...
 
 SOL si tu le fais par la force, la carrure ou même par la menace physique  
 CEL si tu le fais par l'agilité, genre démonstration acrobatique  
@@ -101,6 +100,63 @@ ESP si tu le fais par l'intelligence en montrant que tu es intellectuellement su
 
 > Sur 7-9, les protagonistes les plus insignifiants seront acquis à ta cause, mais les autres voudront de nouveau te mettre à l'épreuve pour se rallier à toi. Certains peuvent demander à en voir davantage ou bien pourront même te défier dans le domaine que tu as choisi. Si tu n'arrives pas à convaincre, les choses peuvent dégénérer. Le MJ se chargera de te faire savoir ce qu'il se passe.
 
+# Faire le point (ESP)
+Quand tu observes une situation dans son ensemble, contexte, lieu, personnes, relations entre différentes choses ou protagonistes, lance TEM
+
+* Sur 10+, pose 3 questions de la liste au MJ
+* Sur 7-9, pose 1 question de la liste au MJ
+
+Tu as +1 sur ta prochaine action en relation avec les réponses que tu as obtenues
+* Que s'est-il passé ici récemment ?
+* Que va-t-il se passer ?
+* A quoi dois-je être attentif ?
+* Qu'est-ce qui pourrait m’être utile ou précieux ?
+* Qui est vraiment maître de la situation ?
+* Qu'est-ce qui n’est pas ce qu’il paraît être ?
+* Qu'est ce que je ne devrais pas faire ?
+
+> Faire le point demande à passer du temps à analyser ce sur quoi on fait le point.
+Si c'est une situation, il faut rassembler les éléments connus. Si c'est un lieu, il faut l'observer et pas juste jeter un coup d'oeil. Si c'est une personne, il faut l'observer voire interagir avec elle.
+
+> Les réponses que tu obtiens sont toujours franches, même si le MJ doit les improviser sur le moment. Une fois la réponse obtenue, elle est gravée dans le marbre.
+
+> À moins que le texte d’une action n’indique le contraire, les joueurs ne peuvent poser des questions qu’à partir de la liste. Si un joueur pose une question qui ne se trouve pas dans la liste, le MJ peut soit lui dire d’essayer de nouveau, soit répondre à une question de la liste qui semble équivalente.  
+Bien sûr, certaines questions peuvent avoir une réponse négative, c’est possible. Si vraiment il n’y a rien d’utile ou de précieux ici, le MJ répondra sans doute à cette question en disant « Rien, désolé. »
+
+> Evidemment, c'est toujours mieux si les joueurs arrivent à comprendre tout d'eux-mêmes...
+
+# Enquêter (ESP)
+Quand tu veux obtenir des informations ou des preuves tangibles sur un mystère, lance ESP
+* Sur 10+, tu as en ta possession une connaissance ou des preuves tangibles de faits passés ou présents. Ils constituent une partie de l'explication du mystère
+* Sur 7-9, tu as vu, lu, trouvé les preuves, mais elles ne sont pas en ta possession. Tu devras trouver un autre moyen de les obtenir si toutefois tu les veux. Le fait d'avoir trouvé ces preuves a des conséquences : des personnes ont découvert que tu enquêtais, tu t'es mis des gens à dos, tu as laissé des traces, etc.
+
+> Enquêter contient tout le processus d'investigation : recherches administratives, planques éventuelles, interrogatoires, visites aux protagonistes, fouilles, récupérations de documents financiers, judiciaires, policiers, etc.
+
+> Attention, certaines preuves demandent des connaissances particulières pour être comprises. Tu les as obtenues, mais cela ne veut pas dire que tu comprendras tous les tenants et aboutissants de ces preuves
+
+> Cette action résume à elle seule un potentiel long processus. Elle peut être utilisée pour dynamiser le jeu ou pour une action très précise que les joueurs n'ont pas l'envie ou le temps de jouer
+
+# Lire l'attitude (TEM)
+Quand tu veux connaître l'état psychologique d'une personne avec qui tu interagis, lance TEM
+
+* Sur 10+, garde 3
+* Sur 7-9, garde 1
+* Sur 6-, garde 1, mais attends-toi à des répercussions sévères
+
+Quand tu interagis avec cette personne, utilise ton crédit pour poser une question, 1 point par question
+* La personne me dit-elle la vérité ?
+* Que ressent-elle vraiment ?
+* Quels sont ses objectifs immédiats ?
+* Qu'aimerait-elle que je fasse ?
+* Comment pourrais-je l'amener à faire... ?
+
+> Lire l'attitude demande à interagir au moins quelques minutes avec la personne, en la voyant et en discutant avec elle. Tu traduis son comportement physique, mais aussi son intonation ou les mots qu'elle dit pour arriver à tes fins.
+
+# Abuser d’un Objet Nae
+Quand tu utilises de manière intensive un objet Nae, au-delà de son utilisation normale, soit en temps, soit en capacité et qu'il surcharge, jette 1d6. Si tu fais un résultat inférieur ou égal à la Fiabilité de l’Objet, rien ne se passe. Sinon, choisis entre
+* Un Move du MJ
+* Une perte définitive de 1 de Fiabilité de cet Objet
+
 # Dernier soupir (DES)
 Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l'autre côté. Le MJ te dira quoi. Lance DES
 * Sur 10+, tu échappes à la mort. Dans un sale état mais toujours vivant
@@ -109,8 +165,7 @@ Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l
 
 > Dans tous les cas, tu dois diminuer de 1 ta DES. D'ailleurs, si tu as déjà 0 en DES au moment de rendre ton dernier soupir, même pas la peine de lancer le dé, c'est bye bye.
 
-### Faire le point : évaluer ses options et poser des questions au MJ
-### Enquêter : trouver des choses ou informations intéressantes
-### Lire l’attitude : permet de poser des questions sur l’état psychologique de quelqu’un
-### Abuser d’un Objet Nae : quand vous utilisez de manière intensive, jetez 1d6. Si vous faites un résultat inférieur ou égal à la Fiabilité de l’Objet, rien ne se passe. Sinon, choisissez entre un Move du MJ ou une perte définitive de 1 de Fiabilité de cet Objet
-### Fin de session : on remet à plein son nombre de points de Destin
+# Fin de session
+Les PJs remettent à plein le nombre de points de Destin.
+
+Ils font le bilan de ce qu'il s'est déroulé et ce qu'ils ont appris.
