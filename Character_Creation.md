@@ -18,7 +18,7 @@ Le joueur choisit ensuite le rang de son personnage : Noble ou Bougre. Il note s
 ### Mon bon (TEM)
 Quand tu souhaites donner un ordre à un Bougre, qu'il soit à ton service ou non mais que cette demande peut lui causer des problèmes ou ne l'arrange pas, lance TEM
 * Sur 10+, le Bougre t'obéira et fera la besogne aussi bien qu'il le peut
-* Sur 7-9, le Bougre t'obéira, mais la mission ne sera pas aussi bien remplie que tu le souhaitais. Un délai plus grand, un résultat moindre, des ennuis collatéraux...
+* Sur 7-9, le Bougre t'obéira, mais la mission ne sera pas aussi bien remplie que tu le souhaitais. Un délai plus grand, un résultat moindre, des ennuis collatéraux... Le MC t'indiquera les difficultés engendrées
 
 > Tu peux utiliser cette action pour des tâches communes et sans danger (en tout cas en apparence). Si le Bougre risque sa vie, celle de ses proches ou si la demande est trop extravagante, cette action ne s'applique pas. Tu devrais plutôt tenter de [Négocier](Basic_moves#négocier-tem)
 
@@ -31,7 +31,7 @@ ESP : si tu veux monter un stratagème ou une embrouille
 
 * Sur 10+, tu parviens à récupérer de quoi ne pas aggraver ta situation
 * Sur 7-9, tu verras le prochain lever de soleil, mais en moins bonne forme que la veille. Le MC t'indiquera comment les choses ont évolué
-* Sur 6-, ton état de santé empire drastiquement
+* Sur 6-, ton état de santé empire dramatiquement
 
 # Rôle
 Il choisit ensuite son rôle parmi ceux accessibles à son rang et note ses Moves de rôle.
