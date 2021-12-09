@@ -1,4 +1,5 @@
 Les Moves sont les actions que peuvent faire les PJs.
+[Sortir la lame](#sortir-la-lame-cel)
 
 # Sortir la lame (CEL)
 Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou quand cet ennemi t'attaque et que tu le vois arriver), lance CEL
