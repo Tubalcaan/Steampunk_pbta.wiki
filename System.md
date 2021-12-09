@@ -1,3 +1,34 @@
 Le jeu est basé sur un système PBTA.
 
-Les PJs peuvent donc agir via des Moves et le MC a aussi des Moves pour réagir et faire avancer l'histoire.
+Les PJs peuvent donc agir via des Moves et le MC a aussi des Moves pour réagir et faire avancer l'histoire.  
+Le MC ne fait pas jet de dés. Il ne fait que réagir à ce qu'il se passe et relance l'action quand nécessaire, souvent en disant `Que fais-tu ?`
+
+# Utiliser les Moves
+Lorsqu'une action est incertaine, le PJ ou le MC propose un Move correspondant à ce qu'il veut faire. Il doit alors, le plus souvent, lancer 2d6 et ajouter l'attribut nécessaire.
+
+> Afin d'améliorer le résultat du lancer, le PJ peut décider, une fois le résultat obtenu, de consommer tout ou partie de ses points de Destin. Le joueur est invité expliquer clairement ce qui se passe et ce que le Destin a fait pour lui.
+
+Le résultat du test est interprété de la manière suivante :
+* Sur 10+ : le résultat est supérieur ou égal à 10. C'est une réussite
+* sur 7-9 : le résultat est compris entre 7 et 9 inclus. C'est une réussite partielle
+* Sur 6- : le résultat est de 6 ou moins. Très souvent, cette partie n'est pas explicitée. C'est un échec
+
+> Il peut arriver que le résultat 12+ soit précisé (12 ou plus). C'est une réussite fracassante !
+
+> Rarement, le MC peut décider d'appliquer un malus de -1 pour des actions extrêmement complexes, mais c'est à éviter.
+
+# Moves du MC
+Le MC peut réagir à des situations ou relancer l'histoire en cas de réussite partielle ou d'échec.
+
+* Montrez des signes d’une menace à venir
+* Révélez une vérité indésirable
+* Indiquez aux PJ les conditions ou les conséquences de leurs actions
+* Offrez une opportunité aux PJ, avec ou sans coût
+* Créez une situation dans laquelle excelle un rôle
+* Déclenchez l’action d’un lieu, d’un danger ou d’un monstre
+* Épuisez les ressources des PJ
+* Mettez quelqu’un dans une situation difficile
+* Utilisez les inconvénients de la classe, du peuple ou de l’équipement des PJ
+* Retournez les actions des PJ contre eux
+* Séparez les PJ
+* Infligez des dégâts
