@@ -22,13 +22,13 @@ Le MC peut réagir à des situations ou relancer l'histoire en cas de réussite 
 
 * Montrez des signes d’une menace à venir
 * Révélez une vérité indésirable
-* Indiquez aux PJ les conditions ou les conséquences de leurs actions
-* Offrez une opportunité aux PJ, avec ou sans coût
+* Indiquez aux PJs les conditions ou les conséquences de leurs actions
+* Offrez une opportunité aux PJs, avec ou sans coût
 * Créez une situation dans laquelle excelle un rôle
 * Déclenchez l’action d’un lieu, d’un danger ou d’un monstre
-* Épuisez les ressources des PJ
+* Épuisez les ressources des PJs
 * Mettez quelqu’un dans une situation difficile
-* Utilisez les inconvénients de la classe, du peuple ou de l’équipement des PJ
-* Retournez les actions des PJ contre eux
-* Séparez les PJ
+* Utilisez les inconvénients du rôle, du peuple ou de l’équipement des PJs
+* Retournez les actions des PJs contre eux
+* Séparez les PJs
 * Infligez des dégâts
