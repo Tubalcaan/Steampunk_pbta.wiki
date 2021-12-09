@@ -2,6 +2,8 @@
 
 * [Ambiance](Ambiance)
 
-* [Creation de personnages](Character_Creation)
+* [Système](System)
+
+* [Création de personnages](Character_Creation)
 
 * [Background](Background) (MJ only)
