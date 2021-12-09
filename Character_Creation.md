@@ -42,20 +42,20 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 | Rôle | Résumé |
 | :---     | :---    |
 | [Elémentaliste]() | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
-| [Ingénieur]() | Blabla |
-| [Gardien]() | Blabla |
-| [Mandataire]() | Blabla |
-| [Aventurier]() | Blabla |
+| [Ingénieur]() | Un spécialiste des objets Nae, capable de fabriquer toutes sortes de gadgets |
+| [Gardien]() | Un membre des forces de sécurité de la ville, pour protéger les citoyens à l'intérieur et à l'extérieur |
+| [Mandataire]() | Un représentant de la ville, avec des responsabilités mais aussi du pouvoir |
+| [Aventurier]() | Un casse-cou capable de se sortir des situations les plus périlleuses |
 
 ## Bougre
 | Rôle | Résumé |
 | :---     | :---    |
-| [Monte en l'air]() | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
-| [Enchanteur]() | Blabla |
-| [Fouineur]() | Blabla |
-| [Mécano]() | Blabla |
-| [Sicaire]() | Blabla |
-| [Elémentueur]() | Blabla |
+| [Monte en l'air]() | Un voleur, coureur de toits, qui s'invite n'importe où |
+| [Enchanteur]() | Un magicien touche-à-tout en accord avec la nature |
+| [Fouineur]() | Un enquêteur chevronné, toujours au courant de tout ce qui se dit |
+| [Mécano]() | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
+| [Sicaire]() | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
+| [Elémentueur]() | Un infatigable chasseur d'élémentaires |
 
 # Richesse
 `Il note ensuite son niveau de richesse : Miséreux, Pauvre, Commun, Aisé, Fortuné, Riche, Crésus.`
