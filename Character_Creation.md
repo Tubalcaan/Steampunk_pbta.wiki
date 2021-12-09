@@ -1,5 +1,5 @@
-# Attributs
-
+# 1. Attributs
+***
 Les attributs sont notés de -2 à +3.
 | Attribut | Domaine |
 | :---     | :---    |
@@ -12,7 +12,8 @@ Les attributs sont notés de -2 à +3.
 A la création, un personnage a les modificateurs suivants à répartir parmi **Célérité**, **Solidité**, **Tempérament** et **Esprit** : 0, 0, +1, +1. Le joueur peut remplace un 0 par un -1 pour remplacer un +1 par un +2.  
 **Destinée** prend la valeur +1. Le PJ a ainsi 1 point de Destin.
 
-# Rang
+# 2. Rang
+***
 Le joueur choisit ensuite le rang de son personnage : Noble ou Bougre. Il note ses Moves de rang.
 ## Noble
 ### Mon bon (TEM)
@@ -33,7 +34,8 @@ ESP : si tu veux monter un stratagème ou une embrouille
 * Sur 7-9, tu verras le prochain lever de soleil, mais en moins bonne forme que la veille. Le MC t'indiquera comment les choses ont évolué
 * Sur 6-, ton état de santé empire dramatiquement
 
-# Rôle
+# 3. Rôle
+***
 Il choisit ensuite son rôle parmi ceux accessibles à son rang et note ses Moves de rôle.
 
 Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
@@ -57,11 +59,14 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 | [Sicaire]() | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
 | [Elémentueur]() | Un infatigable chasseur d'élémentaires |
 
-# Richesse
+# 4. Richesse
+***
 `Il note ensuite son niveau de richesse : Miséreux, Pauvre, Commun, Aisé, Fortuné, Riche, Crésus.`
 
-# Equipement
+# 5. Equipement
+***
 Il note son équipement.
 
-# Liens
+# 6. Liens
+***
 Il remplit les liens avec les autres PJs.
