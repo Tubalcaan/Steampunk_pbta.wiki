@@ -2,7 +2,7 @@
 
 Les attributs sont notés de -2 à +3.
 | Attribut | Domaine |
-| --- | --- |
+| :---     | :---    |
 | Célérité | Vitesse, Agilité, Dextérité, Précision |
 | Solidité | Constitution, Résistance, Force, Dommages |
 | Tempérament | Empathie, Sentiments, Charisme, Psychologie |
@@ -40,7 +40,7 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 
 ## Noble
 | Rôle | Résumé |
-| --- | --- |
+| :---     | :---    |
 | [Elémentaliste]() | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
 | [Ingénieur]() | Blabla |
 | [Gardien]() | Blabla |
@@ -49,7 +49,7 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 
 ## Bougre
 | Rôle | Résumé |
-| --- | --- |
+| :---     | :---    |
 | [Monte en l'air]() | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
 | [Enchanteur]() | Blabla |
 | [Fouineur]() | Blabla |
