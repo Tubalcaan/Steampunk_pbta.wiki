@@ -1,5 +1,17 @@
-Les Moves sont les actions que peuvent faire les PJs.
-[Sortir la lame](#sortir-la-lame-cel)
+Les Moves sont les actions que peuvent faire les PJs.  
+[Sortir la lame](#sortir-la-lame-cel)  
+[Balancer un projectile](#balancer-un-projectile-cel)  
+[Advienne que pourra](#advienne-que-pourra)  
+[Aider ou interférer](#aider-ou-interférer)  
+[Négocier](#negocier-tem)  
+[Gamberger](#gamberger-esp)  
+[En imposer](#en-imposer)  
+[Faire le point](#faire-le-point-esp)  
+[Enquêter](#enqueter-esp)  
+[Lire l'attitude](#lire-lattitude-tem)  
+[Abuser d’un Objet Nae](#abuser-dun-objet-nae)
+[Dernier soupir (DES)](#dernier-soupir-des)
+[Fin de session](#fin-de-session)
 
 # Sortir la lame (CEL)
 Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou quand cet ennemi t'attaque et que tu le vois arriver), lance CEL
