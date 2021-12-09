@@ -1,36 +1,58 @@
+# Attributs
+
 Les attributs sont notés de -2 à +3.
-| Attribut | Elément associé |
+| Attribut | Domaine |
 | --- | --- |
-| Célérité | Air |
-| Solidité | Terre |
-| Tempérament | Feu |
-| Esprit | Eau |
-| Destinée | Ether |
+| Célérité | Vitesse, Agilité, Dextérité, Précision |
+| Solidité | Constitution, Résistance, Force, Dommages |
+| Tempérament | Empathie, Sentiments, Charisme, Psychologie |
+| Esprit | Intelligence, Observation, Connaissances, esprit d'analyse |
+| Destinée | Chance, Destin, Probabilité |
 
-Au départ un personnage a les modificateurs suivants à répartir parmi Vitesse, Carcasse, Tempérament et Jugeote : 0, 0, +1, +1. Le joueur peut remplace un 0 par un -1 pour remplacer un +1 par un +2
+A la création, un personnage a les modificateurs suivants à répartir parmi **Célérité**, **Solidité**, **Tempérament** et **Esprit** : 0, 0, +1, +1. Le joueur peut remplace un 0 par un -1 pour remplacer un +1 par un +2.  
+**Destinée** prend la valeur +1. Le PJ a ainsi 1 point de Destin.
 
-Destinée prend la valeur +1. Il a ainsi 1 point de Destin. A chaque session, il pourra donc dépenser 1 point de Destin.
-Les points de Destin peuvent être dépensés en autant de fois que voulu. On peut donc dépenser tout le stock d’un coup ou découper en plusieurs fois. Le joueur doit expliquer clairement ce qui se passe et ce que le Destin a fait pour lui.
+# Rang
+Le joueur choisit ensuite le rang de son personnage : Noble ou Bougre. Il note ses Moves de rang.
+## Noble
+### Mon bon (TEM)
+Quand tu souhaites donner un ordre à un Bougre, qu'il soit à ton service ou non mais que cette demande peut lui causer des problèmes ou ne l'arrange pas, lance TEM
+* Sur 10+, le Bougre t'obéira et fera la besogne aussi bien qu'il le peut
+* Sur 7-9, le Bougre t'obéira, mais la mission ne sera pas aussi bien remplie que tu le souhaitais. Un délai plus grand, un résultat moindre, des ennuis collatéraux...
 
-Il choisit ensuite son rang : Noble ou Bougre.
+> Tu peux utiliser cette action pour des tâches communes et sans danger (en tout cas en apparence). Si le Bougre risque sa vie, celle de ses proches ou si la demande est trop extravagante, cette action ne s'applique pas. Tu devrais plutôt tenter de [Négocier](Basic_moves#négocier-tem)
 
-Il choisit ensuite son rôle parmi ceux accessibles à son rang et note ses Actions
+## Bougre
+### Voir le lendemain
+Quand tu veux voir le soleil se lever de nouveau et ne pas mourir de faim, de soif ou d'une maladie quelconque due à ton manque de ressources, lance...
 
-Il note ensuite son niveau de richesse : Miséreux, Pauvre, Commun, Aisé, Fortuné, Riche, Crésus.
+CEL : si tu veux profiter de ta dextérité pour récupérer de quoi survivre encore un misérable jour  
+ESP : si tu veux monter un stratagème ou une embrouille
 
+* Sur 10+, tu parviens à récupérer de quoi ne pas aggraver ta situation
+* Sur 7-9, tu verras le prochain lever de soleil, mais en moins bonne forme que la veille. Le MC t'indiquera comment les choses ont évolué
+* Sur 6-, ton état de santé empire drastiquement
+
+# Rôle
+Il choisit ensuite son rôle parmi ceux accessibles à son rang et note ses Moves de rôle.
+
+[Moves du Monte en l'air](Basic_Moves)  
+[Moves de l'Elémentaliste](Basic_Moves)  
+[Moves de l'Enchanteur](Basic_Moves)  
+
+| Rang | Rôle disponible | Résumé |
+| --- | --- | --- |
+| Noble | Blable | Blabla |
+| Noble | Blable | Blabla |
+| Bougre | Blable | Blabla |
+
+Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
+
+# Richesse
+`Il note ensuite son niveau de richesse : Miséreux, Pauvre, Commun, Aisé, Fortuné, Riche, Crésus.`
+
+# Equipement
 Il note son équipement.
 
+# Liens
 Il remplit les liens avec les autres PJs.
-
-# Moves
-Des Moves sont disponibles en fonction de la classe et du rôle
-
-**Noble**
-
-Mon bon : faire faire qqchose à un Bougre
-
-**Bougre**
-
-Voir le lendemain : se débrouiller pour tout juste survivre, ne pas mourir de froid ou de faim
-
-[Liste des Moves basiques](Basic_Moves)
