@@ -28,11 +28,11 @@ Si tu lances quelque chose qui n’a pas de munitions (peut-être as-tu une acti
 # Advienne que pourra
 Quand tu agis malgré une menace imminente ou que tu subis une catastrophe, décris la façon de t'y prendre...
 
-* SOL si tu passes en force
-* CEL si tu agis rapidement ou évites le danger.
-* TEM si tu uses de tes charmes ou de tes talents de société
-* ESP si tu fais preuve d'ingéniosité
-* DES si tu prends le danger de plein fouet et alea jacta est
+SOL si tu passes en force  
+CEL si tu agis rapidement ou évites le danger  
+TEM si tu uses de tes charmes ou de tes talents de société  
+ESP si tu fais preuve d'ingéniosité  
+DES si tu prends le danger de plein fouet et alea jacta est  
 
 
 * Sur 10+ tu parviens à tes fins sans subir le danger
@@ -48,11 +48,11 @@ Attention, en utilisant DES, le PJ s'expose à des risques plus graves qu'avec l
 
 # Aider ou interférer
 Quand tu aides ou gênes quelqu’un avec qui tu as un lien, décris la manière de t'y prendre...
-* SOL si tu le fais par la force pour le gêner physiquement
-* CEL si tu le fais par la vitesse pour le gêner en étant plus rapide ou agile que lui
-* TEM si tu le fais par le charme ou tes talents de société
-* ESP si tu le fais par l'intelligence ou la malice
 
+SOL si tu le fais par la force pour le gêner physiquement  
+CEL si tu le fais par la vitesse pour le gêner en étant plus rapide ou agile que lui  
+TEM si tu le fais par le charme ou tes talents de société  
+ESP si tu le fais par l'intelligence ou la malice  
 
 * Sur 10+, il reçoit, au choix, +1 ou -2 à son prochain jet
 * Sur 7-9, le modificateur est identique mais tu t'exposes également au danger, à une riposte ou à un coût
@@ -77,16 +77,6 @@ Quoi qu’on vous demande, sur un 10+, il vous suffit de le promettre clairement
 Sur un 7-9, ce n’est pas suffisant, il faut aussi donner certaines garanties, dès maintenant, avant que l’on fasse ce que vous voulez.
 Notez bien que vous n’avez pas réellement besoin de tenir votre promesse. Que vous le fassiez ou non, c’est votre choix. Bien sûr, les promesses non tenues conduisent généralement à des soucis. Les gens ne sont pas particulièrement aimables avec les parjures et ne sont pas enclins à leur faire confiance.
 
-# Dernier soupir
-Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l'autre côté. Le MJ te dira quoi. Lance DES
-* Sur 10+, tu échappes à la mort. Dans un sale état mais toujours vivant
-* Sur 7-9, la Mort te propose un marché. Si ne l'acceptes pas, bye bye
-* Sur 6-, bye bye
-
-***
-
-Dans tous les cas, tu dois diminuer de 1 ta DES. D'ailleurs, si tu as déjà 0 en DES au moment de rendre ton dernier soupir, même pas la peine de lancer le dé, c'est bye bye.
-
 # Gamberger
 Quand tu fais appel à ton savoir concernant quelque chose, lance ESP.
 * Sur 10+, le MJ te dira quelque chose d’intéressant et d’utile à ce sujet
@@ -106,10 +96,11 @@ Pour rappel, si un joueur sait quelque chose et que ça se tient au niveau de l'
 
 # En imposer
 Quand tu veux impressionner, montrer que c'est toi le chef, que tu veux prendre l'ascendant psychologique sur une personne ou un groupe ou tout simplement que tu veux montrer que c'est toi le meilleur, décris la manière de t'y prendre...
-* SOL si tu le fais par la force, la carrure ou même par la menace physique
-* CEL si tu le fais par l'agilité, genre démonstration acrobatique
-* TEM si tu le fais par le charme, ou plus insidieusement par la manipulation psychologique
-* ESP si tu le fais par l'intelligence en montrant que tu es intellectuellement supérieur
+
+SOL si tu le fais par la force, la carrure ou même par la menace physique  
+CEL si tu le fais par l'agilité, genre démonstration acrobatique  
+TEM si tu le fais par le charme, ou plus insidieusement par la manipulation psychologique  
+ESP si tu le fais par l'intelligence en montrant que tu es intellectuellement supérieur  
 
 
 * Sur 10+, tu auras montré que c'est toi le boss. Ton audience suivra tes idées dans le domaine dans lequel tu as prouvé ta valeur
@@ -118,6 +109,16 @@ Quand tu veux impressionner, montrer que c'est toi le chef, que tu veux prendre 
 ***
 
 Sur 7-9, les protagonistes les plus insignifiants seront acquis à ta cause, mais les autres voudront de nouveau te mettre à l'épreuve pour se rallier à toi. Certains peuvent demander à en voir davantage ou bien pourront même te défier dans le domaine que tu as choisi. Si tu n'arrives pas à convaincre, les choses peuvent dégénérer. Le MJ se chargera de te faire savoir ce qu'il se passe.
+
+# Dernier soupir
+Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l'autre côté. Le MJ te dira quoi. Lance DES
+* Sur 10+, tu échappes à la mort. Dans un sale état mais toujours vivant
+* Sur 7-9, la Mort te propose un marché. Si ne l'acceptes pas, bye bye
+* Sur 6-, bye bye
+
+***
+
+Dans tous les cas, tu dois diminuer de 1 ta DES. D'ailleurs, si tu as déjà 0 en DES au moment de rendre ton dernier soupir, même pas la peine de lancer le dé, c'est bye bye.
 
 ### Faire le point : évaluer ses options et poser des questions au MJ
 ### Enquêter : trouver des choses ou informations intéressantes
