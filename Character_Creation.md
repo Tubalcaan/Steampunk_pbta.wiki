@@ -43,11 +43,11 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 ## Noble
 | Rôle | Résumé |
 | :---     | :---    |
-| [Elémentaliste]() | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
-| [Ingénieur]() | Un spécialiste des objets Nae, capable de fabriquer toutes sortes de gadgets |
-| [Gardien]() | Un membre des forces de sécurité de la ville, pour protéger les citoyens à l'intérieur et à l'extérieur |
-| [Mandataire]() | Un représentant de la ville, avec des responsabilités mais aussi du pouvoir |
-| [Aventurier]() | Un casse-cou capable de se sortir des situations les plus périlleuses |
+| [Elémentaliste](Elementaliste) | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
+| [Ingénieur](Ingenieur) | Un spécialiste des objets Nae, capable de fabriquer toutes sortes de gadgets |
+| [Gardien](Gardien) | Un membre des forces de sécurité de la ville, pour protéger les citoyens à l'intérieur et à l'extérieur |
+| [Mandataire](Mandataire) | Un représentant de la ville, avec des responsabilités mais aussi du pouvoir |
+| [Aventurier](Aventurier) | Un casse-cou capable de se sortir des situations les plus périlleuses |
 
 ## Bougre
 | Rôle | Résumé |
