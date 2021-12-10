@@ -12,8 +12,6 @@ Quand tu donnes un ordre à un civil en cas de problème ou de crise, lance TEM
 * Sur 10+, le civil fait ce que tu lui demandes autant qu'il puisse malgré les circonstances
 * Sur 7-9, le civil s'exécute, mais il n'y met pas autant d'entrain que nécessaire. Si tu ne fournis pas d'arguments supplémentaires ou que tu n'imposes pas, le MC fera un Move
 
-Street cred : choisissez si vous vous entendez bien avec les Nobles ou les Bougres et vous serez bien reçu au quotidien
-
 ## Les yeux dans les yeux
 Quand tu observes quelqu'un en train d'être interrogé et que tu veux savoir si cette personne ment consciemment, lance TEM
 
@@ -31,8 +29,22 @@ Quand tu observes quelqu'un en train d'être interrogé et que tu veux savoir si
 
 > Les réponses à tes questions seront toujours honnêtes, comme tu devras être honnête. Même si le MC doit les improviser, elles seront désormais gravées dans le marbre
 
+## Street cred
+Quand tu obtiens ce Move, choisis s'il s'applique à la société Noble ou à la communauté des Bougres.  
+Quand tu veux entrer dans la communauté que tu as choisie et que tu veux être reçu avec respect et confiance, lance TEM
+
+* Sur 10+, tu es le bienvenue dans la communauté, les gens te reconnaissent et savent que tu leur veux du bien. Tu gagnes +1 à suivre sur les lancers de TEM pour le temps de ta venue
+* Sur 7-9, tu es le bienvenue, mais il te faudra prouver ta bonne foi pour pouvoir accéder à ce que tu veux, le MC t'indiquera quoi faire
+* Sur 6-, quelque chose s'est passé qui a compromis la confiance et la bienveillance des membres de la communauté. Ce n'est pas forcément de ta faute. Le MC fera un Move
+
+> Ce Move est utilisé au quotidien, pour indiquer le niveau de sympathie de la communauté face au PJ. Un autre PJ pourrait lui aussi entre dans la communauté, mais il devra faire plus d'effort. Le PJ est connu et reconnu, les gens le saluent et le respectent. Il peut marquer une autorité rassurante pour les Nobles et bienveillante pour les Bougres
+
+> Ce Move indique aussi la facilité avec laquelle le personnage peut accéder à certains notables de la communauté
+
 ## Entraîné
-Quand tu infliges des dommages, ajoute +1d4 dommage
+Quand tu infliges des dommages, ajoute +1d4 dommages
+
+> Ces dommages supplémentaires sont appliqués quelque soit le type d'arme que tu utilises. Tu as été entraîné, par de bons profs.
 
 # Equipement de départ
 
