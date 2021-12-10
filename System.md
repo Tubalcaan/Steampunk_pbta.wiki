@@ -6,7 +6,7 @@ Le MC ne fait pas jet de dés. Il ne fait que réagir à ce qu'il se passe et re
 # Utiliser les Moves
 Lorsqu'une action est incertaine, le PJ ou le MC propose un Move correspondant à ce qu'il veut faire. Il doit alors, le plus souvent, lancer 2d6 et ajouter l'attribut nécessaire.
 
-> Afin d'améliorer le résultat du lancer, le PJ peut décider, une fois le résultat obtenu, de consommer tout ou partie de ses points de Destin. Le joueur est invité expliquer clairement ce qui se passe et ce que le Destin a fait pour lui.
+> Afin d'améliorer le résultat du lancer, le PJ peut décider, une fois le résultat obtenu, de consommer tout ou partie de ses points de Destin. Le joueur est invité à expliquer clairement ce qui se passe et ce que le Destin a fait pour lui.
 
 Le résultat du test est interprété de la manière suivante :
 * Sur 10+ : le résultat est supérieur ou égal à 10. C'est une réussite
