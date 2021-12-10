@@ -11,7 +11,7 @@ Lorsqu'une action est incertaine, le PJ ou le MC propose un Move correspondant �
 Le résultat du test est interprété de la manière suivante :
 * Sur 10+ : le résultat est supérieur ou égal à 10. C'est une réussite
 * sur 7-9 : le résultat est compris entre 7 et 9 inclus. C'est une réussite partielle
-* Sur 6- : le résultat est de 6 ou moins. Très souvent, cette partie n'est pas explicitée. C'est un échec
+* Sur 6- : le résultat est de 6 ou moins. Très souvent, cette partie n'est pas explicitée. C'est un échec. Quand tu fais un échec, attends-toi à de sacrées conséquences. Mais console-toi, tu gagnes 1 XP
 
 > Il peut arriver que le résultat 12+ soit précisé (12 ou plus). C'est une réussite fracassante !
 
