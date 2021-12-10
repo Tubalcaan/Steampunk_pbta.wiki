@@ -3,6 +3,7 @@
 Blabla de présentation
 
 ## Points de vie
+Tu as 10 + SOL PV
 
 ## Moves de rôle
 Law and Order : vous pouvez donner un ordre à un PNJ, mais vous devez vous comporter correctement
