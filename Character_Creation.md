@@ -24,11 +24,11 @@ Quand tu souhaites donner un ordre à un Bougre, qu'il soit à ton service ou no
 > Tu peux utiliser cette action pour des tâches communes et sans danger (en tout cas en apparence). Si le Bougre risque sa vie, celle de ses proches ou si la demande est trop extravagante, cette action ne s'applique pas. Tu devrais plutôt tenter de [Négocier](Basic_moves#négocier-tem)
 
 ## Bougre
-### Voir le lendemain
-Quand tu veux voir le soleil se lever de nouveau et ne pas mourir de faim, de soif ou d'une maladie quelconque due à ton manque de ressources, lance...
+### Sholt la débrouille
+Quand tu veux voir le soleil se lever de nouveau, ne pas mourir de faim ou de soif ou tout simplement arriver à survivre au quotidien malgré ton manque de ressources, lance...
 
 CEL : si tu veux profiter de ta dextérité pour récupérer de quoi survivre encore un misérable jour  
-ESP : si tu veux monter un stratagème ou une embrouille
+ESP : si tu veux monter un stratagème ou une embrouille pour arriver à tes fins
 
 * Sur 10+, tu parviens à récupérer de quoi ne pas aggraver ta situation
 * Sur 7-9, tu verras le prochain lever de soleil, mais en moins bonne forme que la veille. Le MC t'indiquera comment les choses ont évolué
