@@ -22,18 +22,24 @@ RIC si tu comptes sur ton argent pour acheter leur loyauté et leur motivation a
   * la corporation des mercenaires t'a à la bonne. Tu as +1 continu pour profiter de leurs services tant que tu fais 10+ en Hommes de confiance pour eux
   * ils te rapportent une information supplémentaire bienvenue pour la suite des opérations
   * ils te rapportent un objet en lien avec leur mission
-  * les autorités lient l'affaire à une valable personne de ton choix
+  * les autorités lient l'affaire à une personne valable de ton choix
 * Sur 10+, tout s'est bien passé, la mission est un franc succès
 * Sur 7-9, la mission est un succès, mais n'a pas été menée sans accroc. Le MC fait un Move
-* Sur 6-, la mission est un échec retentissant. Tout ça va mal finir...
+* Sur 6-, la mission est un échec retentissant. Tout ça va mal finir... Le MC peut faire un Move spécial
 
 TEM si tu comptes sur leur loyauté naturelle envers toi et votre confiance mutuelle pour qu'ils accomplissent leur besogne sans heurt
-* Sur 12+, 
-* Sur 10+, 
-* Sur 7-9,
-* Sur 6-, 
+* Sur 12+, le boulot est fait parfaitement et tu as même droit à un petit avantage circonstanciel. Choisis une option de la liste
+  * la corporation des mercenaires te fait confiance et fait passer le mot que tu es un employeur honnête. Tu as +1 la prochaine fois que tu fais appel à des Hommes de confiance d'une autre corporation
+  * ils te rapportent une information supplémentaire bienvenue pour la suite des opérations
+  * le délai d'exécution a été raccourci au maximum, dans la discrétion la plus totale
+  * l'affaire sera étouffée ou considérée comme un accident par les autorités (pour un meurtre par exemple)
+* Sur 10+, tout s'est bien passé, la mission est un franc succès
+* Sur 7-9, la mission est un succès, mais n'a pas été menée sans accroc. Le MC fait un Move
+* Sur 6-, la mission est un échec retentissant. Tout ça va mal finir... Le MC peut faire un Move spécial
 
 > La _sale besogne_ doit être quelque chose d'accessible à des professionnels, mais les mercenaires ne sont pas des PJs. Demander de tuer une personne gardée 24h sur 24, un très haut dignitaire ou un parrain de la mafia ou de dérober un objet ancestral dont on ne connaît pas la localisation, relève du travail des PJs et pas des sous-fifres. Le MC t'indiquera si ta demande lui paraît hors de propos
+
+> Les Moves du MC seront en rapport avec le type de mission que les Hommes de confiance ont dû effectuer
 
 ## Inventer un objet Nae
 Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à savoir une pierre Nae et un objet commun, lance ESP
