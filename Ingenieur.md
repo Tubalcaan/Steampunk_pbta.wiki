@@ -2,8 +2,11 @@
 
 Blabla de présentation
 
-# Points de vie
-Tu as 8 + SOL PV
+# Richesse
+Tu as +0
+
+# Santé
+Tu as 8 + SOL
 
 # Moves de rôle
 
