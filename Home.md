@@ -10,6 +10,8 @@
 
 * [Matériel](Materiel)
 
-* [Ambiance](Ambiance) (MJ only)
+* [Ambiance](Ambiance) (MC only)
 
-* [Background](Background) (MJ only)
+* [Background](Background) (MC only)
+
+* [Moves spécifiques du MC](MC_Special_Moves) (MC only)
