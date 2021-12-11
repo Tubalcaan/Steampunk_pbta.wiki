@@ -1,5 +1,7 @@
-# 1. Attributs
+# 1. Caractéristiques
 ***
+
+## Attributs
 Les attributs sont notés de -2 à +3.
 | Attribut | Domaine |
 | :---     | :---    |
@@ -11,6 +13,12 @@ Les attributs sont notés de -2 à +3.
 
 A la création, un personnage a les modificateurs suivants à répartir parmi **Célérité**, **Solidité**, **Tempérament** et **Esprit** : 0, 0, +1, +1. Le joueur peut remplace un 0 par un -1 pour remplacer un +1 par un +2.  
 **Destinée** prend la valeur +1. Le PJ a ainsi 1 point de Destin.
+
+## Richesse
+La Richesse traduit la capacité du personnage à posséder des biens mobiliers, immobiliers ou pécuniaires. Il est indiqué en fonction du Rôle du PJ.
+
+## Santé
+Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il effectue son [Dernier soupir](Basic_Moves#dernier-soupir-des)
 
 # 2. Rang
 ***
