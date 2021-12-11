@@ -6,6 +6,7 @@
 
 * [Création de personnages](Character_Creation)
   * [Moves basiques](Basic_Moves)
+  * [Liste des rôles](Character_Creation#3-rôle)
 
 * [Matériel](Materiel)
 
