@@ -14,4 +14,4 @@
 
 * [Background](Background) (MC only)
 
-* [Moves spécifiques du MC](MC_Special_Moves) (MC only)
+* [Moves spéciaux du MC](MC_Special_Moves) (MC only)
