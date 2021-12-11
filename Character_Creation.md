@@ -61,7 +61,7 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 
 # 4. Richesse
 ***
-`Il note ensuite son niveau de richesse : Miséreux, Pauvre, Commun, Aisé, Fortuné, Riche, Crésus.`
+Il note ensuite son niveau de richesse.
 
 # 5. Equipement
 ***
