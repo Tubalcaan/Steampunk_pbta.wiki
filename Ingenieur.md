@@ -10,8 +10,8 @@ Tu as 8 + SOL PV
 ## Inventer un objet Nae
 Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à savoir une pierre Nae et un objet commun, lance ESP
 
-* Sur 10+, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet à le marqueur n-Fiable égal à 3 + ton bonus de CEL
-* Sur 7-9, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet à le marqueur n-Fiable égal à 3 + ton bonus de CEL. Choisis une option dans la liste
+* Sur 10+, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 3 + ton bonus de CEL
+* Sur 7-9, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 3 + ton bonus de CEL. Choisis une option dans la liste
   * L'objet est moins Fiable que prévu, diminue de 1 son marqueur Fiable
   * L'objet sera moins résistant à une utilisation abusive. Si tu rates ton test de Fiabilité, il perd automatiquement 1 de Fiabilité en plus des effets normaux
   * L'objet n'est pas si pratique et tu dois décider d'une contrainte d'utilisation handicapante
@@ -34,7 +34,7 @@ Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconn
   * L'objet gagne le marqueur Dangereux
   * L'objet gagne le marqueur 1d6 Utilisations
   * L'objet gagne le Marqueur Maladroit
-  * L'objet gagne le Marqueur lent
+  * L'objet gagne le Marqueur Lent
 
 > Sur 7-9, il faudra faire des recherches plus approfondies sur l'objet pour pouvoir supprimer les effets négatifs
 
