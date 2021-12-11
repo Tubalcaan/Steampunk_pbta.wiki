@@ -25,12 +25,7 @@ RIC si tu comptes sur ton argent pour acheter leur loyauté et leur motivation a
   * les autorités lient l'affaire à une valable personne de ton choix
 * Sur 10+, tout s'est bien passé, la mission est un franc succès
 * Sur 7-9, la mission est un succès, mais n'a pas été menée sans accroc. Le MC fait un Move
-* Sur 6-, la mission est un échec retentissant. Le MC choisit secrètement deux options dans la liste
-  * la corporation des mercenaires t'en veut à mort. Tu as -1 en continu pour profiter de leurs services tant que tu n'as pas fait 10+ en Hommes de confiance pour eux
-  * les mercenaires ont été capturés par les Gardiens et finiront par parler
-  * les mercenaires ont laissé de traces probantes sur les lieux de la mission, traces qui mènent sans aucun doute vers toi
-  * les mercenaires sont... Des mercenaires. Quelqu'un d'autre a payé plus que toi pour les retourner contre toi
-  * les mercenaires sont revenus en te faisant croire que la mission était un succès. Tu les as crus...
+* Sur 6-, la mission est un échec retentissant. Tout ça va mal finir...
 
 TEM si tu comptes sur leur loyauté naturelle envers toi et votre confiance mutuelle pour qu'ils accomplissent leur besogne sans heurt
 * Sur 12+, 
