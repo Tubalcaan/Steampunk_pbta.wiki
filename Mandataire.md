@@ -14,7 +14,7 @@ A charge de revanche : demander un service pour un service déjà rendu (ou pas 
 Beau discours : se faire bien voir d’une personne ou d’un groupe, à qui vous pouvez vous adresser
 Autorité administrative : peut faire jouer son influence pour faire avancer des dossiers, des affaires, obtenir des informations légales
 
-## Hommes de confiance : peut faire appel à un certain type de profils de personnes pour l’aider
+## Hommes de confiance
 Quand tu dois faire appel à des [mercenaires](Recruitment) de ta connaissance pour exécuter des sales besognes à ta place, lance...
 
 RIC si tu comptes sur ton argent pour acheter leur loyauté et leur motivation au travail bien fait
