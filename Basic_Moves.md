@@ -70,7 +70,7 @@ ESP si tu le fais par l'intelligence ou la malice
 # Négocier (TEM)
 Quand tu négocies avec un PNJ et que tu as une monnaie d’échange, lance TEM
 * Sur 10+, il fera ce que tu demandes à condition que tu promettes d’abord de faire ce qu’il désire
-* Sur 7-9, il fera ce que tu demandes si tu apporte immédiatement la preuve que tu tiendras parole.
+* Sur 7-9, il fera ce que tu demandes si tu apportes immédiatement la preuve que tu tiendras parole.
 
 > Négocier couvre une grande quantité de situations y compris la classique intimidation ou la diplomatie.
 Vous négociez lorsque vous tentez d’obtenir que quelqu’un fasse quelque chose pour vous en usant d’une promesse ou d’une menace. Votre moyen de pression peut être vil ou aimable, c’est sans importance.
