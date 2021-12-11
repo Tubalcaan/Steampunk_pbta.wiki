@@ -169,7 +169,7 @@ Quand tu interagis avec cette personne, utilise ton crédit pour poser une quest
 Quand tu vas acheter quelque chose de spécial, d'inhabituel ou de rare, qui sort de ton niveau de vie normal, lance RIC
 * Sur 10+, tu trouves l'objet à un prix convenable
 * Sur 7-9, l'objet est à toi si tu le veux, mais avec quelques déconvenues. Le MC choisit une option dans la liste
-  * l'objet est plus cher que prévu, ta RIC baisse de 1
+  * l'objet est plus cher que prévu, ta RIC baisse de 1 tant que tu n'as pas reçu une substantielle quantité d'argent
   * l'objet n'est pas exactement ce que tu voulais, mais il faudra faire avec
   * l'objet est abîmé et fonctionnera moins bien tant qu'il ne sera pas réparé
   * tu as demandé de l'argent à des relations, tu as maintenant une dette envers eux. Indique qui t'a prêté de l'argent
@@ -189,7 +189,5 @@ Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l
 > Dans tous les cas, tu dois diminuer de 1 ta DES. D'ailleurs, si tu as déjà 0 en DES au moment de rendre ton dernier soupir, même pas la peine de lancer le dé, c'est bye bye.
 
 # Fin de session
-Les PJs remettent à plein le nombre de points de Destin.  
-Les PJs peuvent de nouveau utiliser leur Richesse.
-
+Les PJs remettent à plein le nombre de points de Destin.
 Ils font le bilan de ce qu'il s'est déroulé et ce qu'ils ont appris.
