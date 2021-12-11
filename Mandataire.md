@@ -1,0 +1,76 @@
+# Le mandataire
+
+Blabla de présentation
+
+# Richesse
+Tu as +1
+
+# Santé
+Tu as 5 + SOL
+
+# Moves de rôle
+
+A charge de revanche : demander un service pour un service déjà rendu (ou pas encore) inventé par le joueur
+Beau discours : se faire bien voir d’une personne ou d’un groupe, à qui vous pouvez vous adresser
+Autorité administrative : peut faire jouer son influence pour faire avancer des dossiers, des affaires, obtenir des informations légales
+
+## Hommes de confiance : peut faire appel à un certain type de profils de personnes pour l’aider
+Quand tu dois faire appel à des [mercenaires](Recruitment) de ta connaissance pour exécuter des sales besognes à ta place, lance...
+
+RIC si tu comptes sur ton argent pour acheter leur loyauté et leur motivation au travail bien fait
+* Sur 12+, le boulot est fait parfaitement et tu as même droit à un petit avantage circonstanciel. Choisis une option de la liste
+  * la corporation des mercenaires t'a à la bonne. Tu as +1 continu pour profiter de leurs services tant que tu fais 10+ en Hommes de confiance pour eux
+  * ils te rapportent une information supplémentaire bienvenue pour la suite des opérations
+  * ils te rapportent un objet en lien avec leur mission
+  * les autorités lient l'affaire à une valable personne de ton choix
+* Sur 10+, tout s'est bien passé, la mission est un franc succès
+* Sur 7-9, la mission est un succès, mais n'a pas été menée sans accroc. Le MC fait un Move
+* Sur 6-, la mission est un échec retentissant. Le MC choisit secrètement deux options dans la liste
+  * la corporation des mercenaires t'en veut à mort. Tu as -1 en continu pour profiter de leurs services tant que tu n'as pas fait 10+ en Hommes de confiance pour eux
+  * les mercenaires ont été capturés par les Gardiens et finiront par parler
+  * les mercenaires ont laissé de traces probantes sur les lieux de la mission, traces qui mènent sans aucun doute vers toi
+  * les mercenaires sont... Des mercenaires. Quelqu'un d'autre a payé plus que toi pour les retourner contre toi
+  * les mercenaires sont revenus en te faisant croire que la mission était un succès. Tu les as crus...
+
+TEM si tu comptes sur leur loyauté naturelle envers toi et votre confiance mutuelle pour qu'ils accomplissent leur besogne sans heurt
+* Sur 12+, 
+* Sur 10+, 
+* Sur 7-9,
+* Sur 6-, 
+
+> La _sale besogne_ doit être quelque chose d'accessible à des professionnels, mais les mercenaires ne sont pas des PJs. Demander de tuer une personne gardée 24h sur 24, un très haut dignitaire ou un parrain de la mafia ou de dérober un objet ancestral dont on ne connaît pas la localisation, relève du travail des PJs et pas des sous-fifres. Le MC t'indiquera si ta demande lui paraît hors de propos
+
+## Inventer un objet Nae
+Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à savoir une pierre Nae et un objet commun, lance ESP
+
+* Sur 10+, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 3 + ton bonus de CEL
+* Sur 7-9, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 3 + ton bonus de CEL. Choisis une option dans la liste
+  * L'objet est moins Fiable que prévu, diminue de 1 son marqueur Fiable
+  * L'objet sera moins résistant à une utilisation abusive. Si tu rates ton test de Fiabilité, il perd automatiquement 1 de Fiabilité en plus des effets normaux
+  * L'objet n'est pas si pratique et tu dois décider d'une contrainte d'utilisation handicapante
+
+> Ce Move englobe tout le processus  de conception et de fabrication. Il ne prend pas en compte l'approvisionnement en ressources nécessaires à la fabrication elle-même, à savoir la pierre Nae et l'objet commun.
+
+## Atelier
+Tu possèdes un atelier à l'abri des regards indiscrets pour fabriquer/étudier des objets Nae. Tu as +1 quand tu y Inventes un Objet Nae.
+
+## Doué avec la technologie
+Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconnu, commun ou Nae, lance ESP
+
+* Sur 12+, tu connais l'objet comme si tu l'avais conçu toi-même. Choisis une option dans la liste
+  * La prochaine utilisation de cet objet aura des conséquences bénéfiques inattendues
+  * Tu es capable de reproduire l'objet, avec les bonnes ressources et du temps
+  * Cet objet est, pour une raison à définir, unique ou très spécial. Il vaut 2 fois sont prix normal
+  * Si c'est un objet Nae, tu as +1 lors des tests de Fiabilité
+* Sur 10+, tu sais comment l'objet fonctionne, ses effets et comment l'utiliser à pleine capacité
+* Sur 7-9, tu sais déterminer à quoi sert l'objet et comment l'utiliser correctement. Mais certains points sont encore flous, choisis deux options dans la liste tant que tu n'en sais pas plus
+  * L'objet gagne le marqueur Dangereux
+  * L'objet gagne le marqueur 1d6 Utilisations
+  * L'objet gagne le Marqueur Maladroit
+  * L'objet gagne le Marqueur Lent
+
+> Sur 7-9, il faudra faire des recherches plus approfondies sur l'objet pour pouvoir supprimer les effets négatifs
+
+# Equipement de départ
+
+# Liens
