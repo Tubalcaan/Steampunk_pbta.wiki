@@ -47,8 +47,10 @@ ESP : si tu veux monter un stratagème ou une embrouille pour arriver à tes fin
 
 ### Basse cour (ESP)
 Quand tu souhaites comprendre le fonctionnement de la communauté Bougre et l'utiliser sans te mettre dans de sales draps, lance ESP
-* Sur 10+, tu parviens à tes fins sans encombre. Tu peux rencontrer un Bougre sans risquer ta peau, tu peux naviguer dans les rues sans ta faire trancher la gorge, etc.
+* Sur 10+, tu parviens à tes fins sans encombre. Tu peux rencontrer un Bougre sans risquer ta peau, tu peux naviguer dans les rues sans te faire trancher la gorge, etc.
 * Sur 7-9, ta compréhension des forces en présence est encore incomplète. Tu parviens à tes fins, mais tu es maintenant vu par certains comme une victime potentielle plutôt que comme un membre débrouillard de la communauté
+
+> Ce Move est utilisé régulièrement, pour pouvoir vivre dans la communauté Bougre, connaître les bons plans et savoir qui est qui, au quotidien. Il te permet de connaître les principaux lieux et les personnes à éviter, de savoir où on trouve les bonnes personnes et les lieux fréquentables
 
 # 3. Rôle
 ***
