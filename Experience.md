@@ -11,3 +11,5 @@ Lorsque la session a été un succès ou si les PJs ont résolu des affaires de 
 | Gagner un Move avancé | 4 XP | Certains Moves ont les marqueurs Requiert ou Remplace, il faut respecter ces contraintes. Par défaut, il faut avoir tous les Moves de rôle d'un rôle pour prétendre à un Move avancé |
 | Gagner un Move de rôle d'un autre rôle dans ta communauté | 6 XP | Tu dois justifier au MC par quel biais tu peux prétendre à ce Move |
 | Gagner un Move de rôle d'un autre rôle hors de ta communauté | 8 XP | Tu dois justifier au MC par quel biais tu peux prétendre à ce Move |
+
+Que faire avec la magie ?
