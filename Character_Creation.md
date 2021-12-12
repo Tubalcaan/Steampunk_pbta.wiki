@@ -24,12 +24,15 @@ Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il e
 ***
 Le joueur choisit ensuite le rang de son personnage : Noble ou Bougre. Il note ses Moves de rang.
 ## Noble
-### Mon bon (TEM)
+### Holà Mon bon (TEM)
 Quand tu souhaites donner un ordre à un Bougre, qu'il soit à ton service ou non mais que cette demande peut lui causer des problèmes ou ne l'arrange pas, lance TEM
 * Sur 10+, le Bougre t'obéira et fera la besogne aussi bien qu'il le peut
 * Sur 7-9, le Bougre t'obéira, mais la mission ne sera pas aussi bien remplie que tu le souhaitais. Un délai plus grand, un résultat moindre, des ennuis collatéraux... Le MC t'indiquera les difficultés engendrées
 
-> Tu peux utiliser cette action pour des tâches communes et sans danger (en tout cas en apparence). Si le Bougre risque sa vie, celle de ses proches ou si la demande est trop extravagante, cette action ne s'applique pas. Tu devrais plutôt tenter de [Négocier](Basic_moves#négocier-tem)
+### Bonnes manières (TEM)
+Quand tu souhaites savoir comment réagir et ne pas commettre d'impair en bonne société, lance TEM
+* Sur 10+, tu réagis correctement, flairant les pièges courtisans dans lesquels ne pas tomber
+* Sur 7-9, ta réaction est hésitante, tu ne commets pas de faute grave, mais la situation ne tourne pas à ton avantage. Le MC réagira en fonction de la situation
 
 ## Bougre
 ### Sholt la débrouille
