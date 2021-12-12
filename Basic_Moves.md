@@ -191,4 +191,6 @@ Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l
 
 # Fin de session
 Les PJs remettent à plein le nombre de points de Destin.
-Ils font le bilan de ce qu'il s'est déroulé et ce qu'ils ont appris.
+Ils font le bilan de ce qu'il s'est déroulé et ce qu'ils ont appris. Le MC distribue les XP en conséquence.
+
+Les PJs peuvent ensuite dépender l'expérience acquise s'ils le veulent et le peuvent.
