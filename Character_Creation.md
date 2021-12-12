@@ -45,6 +45,11 @@ ESP : si tu veux monter un stratagème ou une embrouille pour arriver à tes fin
 * Sur 7-9, tu verras le prochain lever de soleil, mais en moins bonne forme que la veille. Le MC t'indiquera comment les choses ont évolué
 * Sur 6-, ton état de santé empire dramatiquement
 
+### Basse cour (TEM)
+Quand tu souhaites comprendre le fonctionnement de la communauté Bougre et l'utiliser sans te mettre dans de sales draps, lance ESP
+* Sur 10+, tu parviens à tes fins sans encombre. Tu peux rencontrer un Bougre sans risquer ta peau, tu peux naviguer dans les rues sans ta faire trancher la gorge, etc.
+* Sur 7-9, ta compréhension des forces en présence est encore incomplète. Tu parviens à tes fins, mais tu es maintenant vu par certains comme une victime potentielle plutôt que comme un membre débrouillard de la communauté
+
 # 3. Rôle
 ***
 Il choisit ensuite son rôle parmi ceux accessibles à son rang et note ses Moves de rôle.
