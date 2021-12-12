@@ -59,7 +59,7 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 ## Noble
 | Rôle | Résumé |
 | :---     | :---    |
-| [Elémentaliste](Elementaliste) | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
+| [Elémentaliste](Elementaliste) | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément [Liste des sorts](Elementaliste#liste-des-sorts) |
 | [Ingénieur](Ingenieur) | Un spécialiste des objets Nae, capable de fabriquer toutes sortes de gadgets |
 | [Gardien](Gardien) | Un membre des forces de sécurité de la ville, pour protéger les citoyens à l'intérieur et à l'extérieur |
 | [Mandataire](Mandataire) | Un représentant de la ville, avec des responsabilités mais aussi du pouvoir |
