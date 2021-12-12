@@ -1,0 +1,72 @@
+# L'Elémentaliste
+
+Blabla de présentation
+
+# Richesse
+Tu as +0
+
+# Santé
+Tu as 5 + SOL
+
+# Spécialité
+Choisis un élément qui sera ton élément favori.
+* Air
+* Terre
+* Feu
+* Eau
+
+# Moves de rôle
+
+## Logique
+Quand tu Enquêtes ou que tu Fais le point, tu as +1
+
+## Spécialité élémentaire
+Quand tu crées le personnage, choisis un élément qui sera ta spécialité.
+
+Quand tu Lances un sortilège de ta spécialité, tu as +1.  
+Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
+* L'Air et la Terre sont opposés
+* L'Eau et le Feu sont opposés
+
+# Energie élémentaire
+Tu as 4 points d'énergie. Lorsque tu n'as plus de point, tu ne peux plus Lancer un sort.  
+Tu refais le plein d'énergie chaque jour.
+
+## Etude académique
+Choisis 3 sorts de ta spécialité et 1 sort de chaque autre élément non opposé.
+
+## Lancer un sort
+Quand tu lances un sortilège, lance...  
+SOL pour un sort de Terre  
+CEL pour un sort d'Air  
+TEM pour un sort de Feu  
+ESP pour un sort d'Eau  
+
+* Sur 10+, le sort est lancé avec succès
+* Sur 7-9, le sort est lancé, mais choisis une option dans la liste
+  * tu perds un point d'énergie
+  * tu n'es plus en phase avec les éléments, tu as -1 en continu pour Lancer un sort jusqu'au lendemain
+  * tu attires l'attention ou tu t'exposes. Le MC t'indiquera comment
+
+# Equipement de départ
+
+# Liens
+
+# Moves avancés
+## Plus d'énergie
+_Requiert Energie élémentaire_
+
+## Recyclage d'élément (par ex pour Terre, certains sorts l'indiquent)
+
+# Liste des sorts
+
+Créer  
+Détruire  
+Transformer  
+Déplacer  
+Percevoir
+
+## Terre
+## Feu
+## Air
+## Eau
