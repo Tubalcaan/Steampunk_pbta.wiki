@@ -51,21 +51,21 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 ## Noble
 | Rôle | Résumé |
 | :---     | :---    |
-| [Elémentaliste](Elementaliste) | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
+| Elémentaliste | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément |
 | [Ingénieur](Ingenieur) | Un spécialiste des objets Nae, capable de fabriquer toutes sortes de gadgets |
 | [Gardien](Gardien) | Un membre des forces de sécurité de la ville, pour protéger les citoyens à l'intérieur et à l'extérieur |
 | [Mandataire](Mandataire) | Un représentant de la ville, avec des responsabilités mais aussi du pouvoir |
-| [Aventurier](Aventurier) | Un casse-cou capable de se sortir des situations les plus périlleuses |
+| Aventurier | Un casse-cou capable de se sortir des situations les plus périlleuses |
 
 ## Bougre
 | Rôle | Résumé |
 | :---     | :---    |
-| [Monte en l'air]() | Un voleur, coureur de toits, qui s'invite n'importe où |
-| [Enchanteur]() | Un magicien généraliste en accord avec la nature |
-| [Fouineur]() | Un enquêteur chevronné, toujours au courant de ce qui se dit dans la rue |
-| [Mécano]() | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
-| [Sicaire]() | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
-| [Elémentueur]() | Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles |
+| Monte en l'air | Un voleur, coureur de toits, qui s'invite n'importe où |
+| Enchanteur | Un magicien généraliste en accord avec la nature |
+| Fouineur | Un enquêteur chevronné, toujours au courant de ce qui se dit dans la rue |
+| Mécano | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
+| Sicaire | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
+| Elémentueur | Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles |
 
 # 4. Richesse
 ***
