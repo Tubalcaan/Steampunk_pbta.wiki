@@ -10,7 +10,7 @@ Tu as 8 + SOL
 
 # Moves de rôle
 
-## Inventer un objet Nae
+## Inventer un objet Nae (ESP)
 Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à savoir une pierre Nae et un objet commun, lance ESP
 
 * Sur 10+, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 3 + ton bonus de CEL
@@ -24,7 +24,7 @@ Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à s
 ## Atelier
 Tu possèdes un atelier à l'abri des regards indiscrets pour fabriquer/étudier des objets Nae. Tu as +1 quand tu y Inventes un Objet Nae.
 
-## Doué avec la technologie
+## Doué avec la technologie (ESP)
 Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconnu, commun ou Nae, lance ESP
 
 * Sur 12+, tu connais l'objet comme si tu l'avais conçu toi-même. Choisis une option dans la liste
