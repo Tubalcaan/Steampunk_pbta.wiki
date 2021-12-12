@@ -9,7 +9,7 @@ Les attributs sont notés de -2 à +3.
 | Solidité | Constitution, Résistance, Force, Dommages |
 | Tempérament | Empathie, Sentiments, Charisme, Psychologie |
 | Esprit | Intelligence, Observation, Connaissances, esprit d'analyse |
-| Destinée | Chance, Destin, Probabilité |
+| Destinée | Chance, Destin |
 
 A la création, un personnage a les modificateurs suivants à répartir parmi **Célérité**, **Solidité**, **Tempérament** et **Esprit** : 0, 0, -1, +1. Il peut ensuite ajouter +1 à un des attributs.  
 **Destinée** prend la valeur +1. Le PJ a ainsi 1 point de Destin.
