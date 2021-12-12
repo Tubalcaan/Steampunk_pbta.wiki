@@ -13,12 +13,12 @@ Tu as 5 + SOL
 ## Politicien
 Quand tes Bonnes manières sont mises à l'épreuve, tu as +1
 
-## Autorité administrative
+## Autorité administrative (ESP)
 Quand tu veux utiliser l'administration a tes propres fins, obtenir des informations légales, faire avancer des dossiers, lance ESP
 * sur 10+, tu obtiens ce que tu voulais
 * Sur 7-9, tu obtiens à peu près ce que tu voulais, mais avec quelques soucis annexes (l'administration quoi) que le MC t'expliquera
 
-# A charge de revanche
+# A charge de revanche (TEM)
 Quand tu veux demander un service ou une faveur à quelqu'un que tu connais, contre un autre service, lance TEM
 * Sur 12+, tu obtiens ce service, car la personne t'était déjà redevable (à toi d'expliquer la situation)
 * Sur 10+, tu obtiens ce service, contre une petite faveur tout-à-fait convenable que tu promets d'honorer. Tu peux faire une proposition au MC ou bien celui-ci t'indiquera la nature de la faveur
