@@ -64,6 +64,7 @@ Créer
 Détruire  
 Transformer  
 Déplacer  
+Protéger  
 Percevoir
 
 ## Terre
