@@ -9,6 +9,7 @@
   * [Liste des rôles](Character_Creation#3-rôle)
   * [Expérience](Experience)
 
+* [Sorts](Sorts)
 * [Matériel](Materiel)
 
 * [Ambiance](Ambiance) (MC only)
