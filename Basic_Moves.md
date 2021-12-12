@@ -9,6 +9,7 @@ Les Moves sont les actions que peuvent faire les PJs.
 [Faire le point](#faire-le-point-esp)  
 [Enquêter](#enquêter-esp)  
 [Lire l'attitude](#lire-lattitude-tem)  
+[Acheter](#acheter)  
 [Abuser d’un Objet Nae](#abuser-dun-objet-nae)  
 [Dernier soupir (DES)](#dernier-soupir-des)  
 [Fin de session](#fin-de-session)
