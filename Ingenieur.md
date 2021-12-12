@@ -3,7 +3,7 @@
 Blabla de présentation
 
 # Richesse
-Tu as +0
+Tu as +1
 
 # Santé
 Tu as 8 + SOL
