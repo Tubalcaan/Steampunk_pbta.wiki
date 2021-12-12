@@ -35,7 +35,7 @@ Quand tu souhaites savoir comment réagir et ne pas commettre d'impair en bonne 
 * Sur 7-9, ta réaction est hésitante, tu ne commets pas de faute grave, mais la situation ne tourne pas à ton avantage. Le MC réagira en fonction de la situation
 
 ## Bougre
-### Sholt la débrouille
+### Tenir jusqu'au lendemain
 Quand tu veux voir le soleil se lever de nouveau, ne pas mourir de faim ou de soif ou tout simplement arriver à survivre au quotidien malgré ton manque de ressources, lance...
 
 CEL : si tu veux profiter de ta dextérité pour récupérer de quoi survivre encore un misérable jour  
