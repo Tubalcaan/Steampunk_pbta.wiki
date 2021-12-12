@@ -9,13 +9,13 @@ Tu as +0
 Tu as 15 + SOL
 
 # Moves de rôle
-## Law and Order
+## Law and Order (TEM)
 Quand tu donnes un ordre à un civil en cas de problème ou de crise, lance TEM
 
 * Sur 10+, le civil fait ce que tu lui demandes autant qu'il puisse malgré les circonstances
 * Sur 7-9, le civil s'exécute, mais il n'y met pas autant d'entrain que nécessaire. Si tu ne fournis pas d'arguments supplémentaires ou que tu n'imposes pas, le MC fera un Move
 
-## Les yeux dans les yeux
+## Les yeux dans les yeux (TEM)
 Quand tu observes quelqu'un en train d'être interrogé et que tu veux savoir si cette personne ment consciemment, lance TEM
 
 * Sur 10+, tu sais immédiatement si la personne dit la vérité ou non. Si elle ment, pose 1 question dans la liste suivante au MC
@@ -32,7 +32,7 @@ Quand tu observes quelqu'un en train d'être interrogé et que tu veux savoir si
 
 > Les réponses à tes questions seront toujours honnêtes, comme tu devras être honnête. Même si le MC doit les improviser, elles seront désormais gravées dans le marbre
 
-## Street cred
+## Street cred (TEM)
 Quand tu obtiens ce Move, choisis s'il s'applique à la société Noble ou à la communauté des Bougres.  
 Quand tu veux entrer dans la communauté que tu as choisie et que tu veux être reçu avec respect et confiance, lance TEM
 
