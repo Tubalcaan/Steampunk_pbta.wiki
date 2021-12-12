@@ -57,17 +57,3 @@ ESP pour un sort d'Eau
 _Requiert Energie élémentaire_
 
 ## Recyclage d'élément (par ex pour Terre, certains sorts l'indiquent)
-
-# Liste des sorts
-
-Créer  
-Détruire  
-Transformer  
-Déplacer  
-Protéger  
-Percevoir
-
-## Terre
-## Feu
-## Air
-## Eau
