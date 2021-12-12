@@ -11,7 +11,7 @@ Les attributs sont notés de -2 à +3.
 | Esprit | Intelligence, Observation, Connaissances, esprit d'analyse |
 | Destinée | Chance, Destin, Probabilité |
 
-A la création, un personnage a les modificateurs suivants à répartir parmi **Célérité**, **Solidité**, **Tempérament** et **Esprit** : 0, 0, +1, +1. Le joueur peut remplace un 0 par un -1 pour remplacer un +1 par un +2.  
+A la création, un personnage a les modificateurs suivants à répartir parmi **Célérité**, **Solidité**, **Tempérament** et **Esprit** : 0, 0, -1, +1. Il peut ensuite ajouter +1 à un des attributs.  
 **Destinée** prend la valeur +1. Le PJ a ainsi 1 point de Destin.
 
 ## Richesse
