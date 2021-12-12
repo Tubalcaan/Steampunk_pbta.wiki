@@ -10,7 +10,9 @@ Tu as 5 + SOL
 
 # Moves de rôle
 
-Beau discours : se faire bien voir d’une personne ou d’un groupe, à qui vous pouvez vous adresser
+## Politicien
+Quand tes Bonnes manières sont mises à l'épreuve, tu as +1
+
 ## Autorité administrative
 Quand tu veux utiliser l'administration a tes propres fins, obtenir des informations légales, faire avancer des dossiers, lance ESP
 * sur 10+, tu obtiens ce que tu voulais
@@ -51,37 +53,6 @@ TEM si tu comptes sur leur loyauté naturelle envers toi et votre confiance mutu
 > La _sale besogne_ doit être quelque chose d'accessible à des professionnels, mais les mercenaires ne sont pas des PJs. Demander de tuer une personne gardée 24h sur 24, un très haut dignitaire ou un parrain de la mafia ou de dérober un objet ancestral dont on ne connaît pas la localisation, relève du travail des PJs et pas des sous-fifres. Le MC t'indiquera si ta demande lui paraît hors de propos
 
 > Les Moves du MC seront en rapport avec le type de mission que les Hommes de mains ont dû effectuer et de la manière dont tu les as recrutés
-
-## Inventer un objet Nae
-Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à savoir une pierre Nae et un objet commun, lance ESP
-
-* Sur 10+, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 3 + ton bonus de CEL
-* Sur 7-9, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 3 + ton bonus de CEL. Choisis une option dans la liste
-  * L'objet est moins Fiable que prévu, diminue de 1 son marqueur Fiable
-  * L'objet sera moins résistant à une utilisation abusive. Si tu rates ton test de Fiabilité, il perd automatiquement 1 de Fiabilité en plus des effets normaux
-  * L'objet n'est pas si pratique et tu dois décider d'une contrainte d'utilisation handicapante
-
-> Ce Move englobe tout le processus  de conception et de fabrication. Il ne prend pas en compte l'approvisionnement en ressources nécessaires à la fabrication elle-même, à savoir la pierre Nae et l'objet commun.
-
-## Atelier
-Tu possèdes un atelier à l'abri des regards indiscrets pour fabriquer/étudier des objets Nae. Tu as +1 quand tu y Inventes un Objet Nae.
-
-## Doué avec la technologie
-Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconnu, commun ou Nae, lance ESP
-
-* Sur 12+, tu connais l'objet comme si tu l'avais conçu toi-même. Choisis une option dans la liste
-  * La prochaine utilisation de cet objet aura des conséquences bénéfiques inattendues
-  * Tu es capable de reproduire l'objet, avec les bonnes ressources et du temps
-  * Cet objet est, pour une raison à définir, unique ou très spécial. Il vaut 2 fois sont prix normal
-  * Si c'est un objet Nae, tu as +1 lors des tests de Fiabilité
-* Sur 10+, tu sais comment l'objet fonctionne, ses effets et comment l'utiliser à pleine capacité
-* Sur 7-9, tu sais déterminer à quoi sert l'objet et comment l'utiliser correctement. Mais certains points sont encore flous, choisis deux options dans la liste tant que tu n'en sais pas plus
-  * L'objet gagne le marqueur Dangereux
-  * L'objet gagne le marqueur 1d6 Utilisations
-  * L'objet gagne le Marqueur Maladroit
-  * L'objet gagne le Marqueur Lent
-
-> Sur 7-9, il faudra faire des recherches plus approfondies sur l'objet pour pouvoir supprimer les effets négatifs
 
 # Equipement de départ
 
