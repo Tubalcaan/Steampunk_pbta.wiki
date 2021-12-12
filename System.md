@@ -18,14 +18,14 @@ Le résultat du test est interprété de la manière suivante :
 > Rarement, le MC peut décider d'appliquer un malus de -1 pour des actions extrêmement complexes, mais c'est à éviter.
 
 # Probas
-| Bonus | Proba 7+ | Proba 10+ |
-| :--- | :--- | :--- |
-| -2 | 28% | 2,7% |
-| -1 | 41% | 8,3% |
-| 0 | 58% | 16,7% |
-| +1 | 72% | 27,8% |
-| +2 | 83% | 41,7% |
-| +3 | 91% | 58,3% |
+| Bonus | Proba 7+ | Proba 10+ | Proba 12+ |
+| :--- | :--- | :--- | :--- |
+| -2 | 28% | 3% | 0% |
+| -1 | 42% | 8% | 0% |
+| 0 | 58% | 17% | 3% |
+| +1 | 72% | 28% | 8% |
+| +2 | 83% | 42% | 17% |
+| +3 | 91% | 58,3% | 28% |
 
 # Moves du MC
 Le MC peut réagir à des situations ou relancer l'histoire en cas de réussite partielle ou d'échec.
