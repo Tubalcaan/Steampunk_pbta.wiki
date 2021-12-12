@@ -15,6 +15,10 @@ Percevoir
 Détection élémentaire
 Banissement élémentaire
 
+# Marqueurs des sorts
+## Continu : le sort continue jusqu'à la fin de la scène, jusqu'au lancement d'un autre sort ou jusqu'à ce que le magicien le stoppe
+## Instantané
+
 ## Novice
 ### Terre (SOL)
 | Nom | Marqueur | Effet |
@@ -35,7 +39,7 @@ Banissement élémentaire
 | Nom | Marqueur | Effet |
 | :--- | :--- | :--- |
 | Déflagration |  | 1d6 dommages à une cible |
-| Vent porteur |  |  |
+| Vent porteur | Continu | Permet de transporter des objets à côté de soi |
 |  |  |  |
 |  |  |  |
 ### Eau (ESP)
