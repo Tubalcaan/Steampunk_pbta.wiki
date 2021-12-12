@@ -42,3 +42,28 @@ Le MC peut réagir à des situations ou relancer l'histoire en cas de réussite 
 * Retournez les actions des PJs contre eux
 * Séparez les PJs
 * Infligez des dégâts
+
+# Les pierres Nae
+Un pierre Nae doit être enchâssée dans un objet pour lui permettre d'acquérir des capacités hors du commun. L'expérience a prouvé qu'il n'est nul besoin de la tailler, la forme brute étant plus efficace qu'une forme modelée.  
+La taille de la pierre influe sur la puissance de l'effet. Mais cela dépend aussi de la taille de l'objet modifié.
+
+Il existe plusieurs types de pierres :
+
+| Couleur | Nom | Influence |
+| :--- | :--- | :--- |
+| Blanc | Ecume | Vitesse, Accélération, Gravité |
+| Vert | Bourgeon | Structure, Densité, Magnétisme |
+| Rouge | Escarbille | Energie, Electricité, Chaleur |
+| Bleu | Goutte | Optique, Son, Goût, Odeur, Surface |
+| Noir | Gailletin | Effets étranges, incompris et dangereux |
+
+Il est donc possible, en partant d'un objet commun et d'une pierre Nae de taille adéquate, de fabriquer un objet Nae.
+
+Il y a quelques contraintes :
+* Le Gailletin est encore incompris des fabricants. Ses effets sont aléatoires, inconstants et mal maîtrisés. Ce ne sont pas des objets illégaux, mais très peu de fabricants en font, car cela se retourne souvent contre eux.
+  * Fabriquer un objet Nae à partir de Gailletin est plus compliqué et donne un malus de -2
+  * La Fiabilité d'un objet fait avec un Gailletin est toujours baissée de 1 et les effets sont étranges
+  * Lorsque la Fiabilité est mise à l'épreuve, un échec a des conséquences imprévisibles et souvent inexplicables
+* Modifier un objet avec plusieurs types de pierres est compliqué et sujet à incertitudes (et à problèmes)
+  * Fabriquer un objet Nae à partir de plusieurs types de pierres donne un malus de -2 par type de pierre au-delà du premier
+  * Lorsque la Fiabilité est mise à l'épreuve, un échec a des conséquences plus dramatiques qu'avec un objet plus simple
