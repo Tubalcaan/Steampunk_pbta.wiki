@@ -38,9 +38,9 @@ Choisis 3 sorts de ta spécialité et 1 sort de chaque autre élément non oppos
 ## Lancer un sort
 Quand tu lances un sortilège, lance...  
 SOL pour un sort de Terre  
-CEL pour un sort d'Air  
+CEL pour un sort d'Eau  
 TEM pour un sort de Feu  
-ESP pour un sort d'Eau  
+ESP pour un sort d'Air  
 
 * Sur 10+, le sort est lancé avec succès
 * Sur 7-9, le sort est lancé, mais choisis une option dans la liste
