@@ -51,10 +51,10 @@ Il existe plusieurs types de pierres :
 
 | Couleur | Nom | Influence |
 | :--- | :--- | :--- |
-| Blanc | Ecume | Vitesse, Accélération, Gravité |
+| Bleu | Goutte | Vitesse, Accélération, Gravité |
 | Vert | Bourgeon | Structure, Densité, Magnétisme |
 | Rouge | Escarbille | Energie, Electricité, Chaleur |
-| Bleu | Goutte | Optique, Son, Goût, Odeur, Surface |
+| Blanc | Ecume | Optique, Son, Goût, Odeur, Surface |
 | Noir | Gailletin | Effets étranges, incompris et dangereux |
 
 Il est donc possible, en partant d'un objet commun et d'une pierre Nae de taille adéquate, de fabriquer un objet Nae.
