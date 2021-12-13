@@ -1,0 +1,41 @@
+# Le Monte en l'air
+
+Blabla de présentation
+
+# Richesse
+Tu as +0
+
+# Santé
+Tu as 8 + SOL
+
+# Moves de rôle
+## Chat perché (CEL)
+Quand tu veux te déplacer de toit en toit, de branche en branche ou en mode parkour, discrètement, rapidement ou pour le simple plaisir d'admirer la ville d'en haut, lance CEL
+* Sur 10+, tout va bien pour toi, profite de la vue
+* Sur 7-9, tu arrives à bon port, mais un incident malencontreux s'est déroulé en route. Laisse le MC t'expliquer de quoi il retourne
+
+> Chat perché fonctionne aussi bien en ville qu'en pleine nature. Cependant, le Monte en l'air est un animal urbain. Le MC aura la main plus lourde sur les échecs en milieu naturel
+
+## Mi casa es su casa (ESP)
+Quand tu veux pénétrer chez quelqu'un sans son autorisation et de préférence d'une manière discrète, lance ESP
+* Sur 10+, tu parviens à rentrer sans problème. Personne n'est au courant que tu as là
+* Sur 7-9, tu es à l'intérieur, mais tout ne s'est pas passé parfaitement. Le MC t'en dira plus
+
+> Ce Move fonctionne pour tout type de bâtiment, fermé, protégé ou bien gardé. Seule une protection magique t'empêchera de rentrer. Dans ce cas et sur 7+, tu sauras simplement que c'était au-dessus de tes capacités
+
+## Faire les poches (CEL)
+Quand tu veux alléger une personne de certains de ses possessions, argent, bijoux, objet divers, lance CEL
+* Sur 10+, tu parviens à récupérer ce que tu voulais, sans te faire prendre
+* Sur 7-9, l'objet de ta convoitise est bien dans ta main, mais tu n'as pas été assez discret... Le MC prend la main
+
+> L'objet que tu convoites doit pouvoir être tenu d'une seule main et ne pas être trop évident. Si ta victime porte un seau d'eau, tu ne peux pas t'en saisir sans qu'elle ne le sache.
+
+## Underground (ESP)
+Quand tu veux des renseignements illégaux ou faire jouer tes relations dans le milieu, lance ESP
+* Sur 10+, tu obtiens ton information, tu contactes la bonne personne, etc.
+* Sur 7-9, tu obtiens quelque chose d'approchant, mais pas tout-à-fait ce que tu voulais. Un renseignement à la véracité douteuse, le bras droit plutôt que le chef de gang, etc.
+* Sur 6-, tu te grilles pour un temps, les gens te trouvent un peu trop fouineur à leur goût
+
+# Equipement de départ
+
+# Liens
