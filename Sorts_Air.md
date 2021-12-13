@@ -1,11 +1,27 @@
 # Liste des sorts d'Air
 
-Créer  
-Détruire  
-Transformer  
-Déplacer  
-Protéger  
+Créer
+* vent
+* tornade
+* illusion
+* son
+
+Détruire
+* Dépression
+
+Transformer
+* changer l'apparence d'un objet
+
+Déplacer
+
+Protéger
+* Mur d'air
+* Glyphe de protection
+* Silence
+
 Percevoir
+* Entendre de loin
+* Comprendre
 
 # Liste idées
 * Armure élémentaire
