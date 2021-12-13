@@ -5,6 +5,11 @@ Pour choisir un sort d'un niveau supérieur, il faut avoir au moins 3 sorts du n
 * Expert
 * Maître
 
+[Sorts de Terre](Sorts_Terre)
+[Sorts d'Eau](Sorts_Eau)
+[Sorts de Feu](Sorts_Feu)
+[Sorts d'Air](Sorts_Air)
+
 Créer  
 Détruire  
 Transformer  
@@ -16,20 +21,26 @@ Percevoir
 ## Continu : le sort continue jusqu'à la fin de la scène, jusqu'au lancement d'un autre sort ou jusqu'à ce que le magicien le stoppe
 
 # Liste idées
-Armure élémentaire
-Mur élémentaire
-Détection élémentaire  
-Vide élémentaire
-Projectile
-Divination (Eau)
-Boule de feu
+* Armure élémentaire
+* Mur élémentaire
+* Détection élémentaire  
+* Vide élémentaire
+* Projectile
+* Divination (Eau)
+* Boule de feu
+### Air
+* Déflagration
+* Propulsion / Saut
+* +1 CEL
+* Focus
+* Dépression (peut infliger des dommages)
 
 ## Novice
 ### Terre (SOL)
 
 ### Feu (TEM)
 
-### Air (CEL)
+### Air (ESP)
 * Illusion autour d'un objet / Ôter un objet de la vue
 * Illusion de son
 * Détecter mensonge / pensées superficielles
@@ -51,17 +62,18 @@ Boule de feu
 * Missile d'air
 * Vent porteur (transporter des trucs)
 
-### Eau (ESP)
+### Eau (CEL)
 
 ## Avancé
 ### Terre
 ### Feu
 ### Air
-Calme (méditation) qui donne bonus pour actions positives
-Vol pendant un temps court (et atterrissage en douceur)
-Illusion de faux visage (?)
-Bulle de silence
-Apaiser une cible
+* Calme (méditation) qui donne bonus pour actions positives
+* Vol pendant un temps court (et atterrissage en douceur)
+* Illusion de faux visage (?)
+* Bulle de silence
+* Apaiser une cible
+* Rendre un objet plus léger
 
 ### Eau
 
@@ -69,19 +81,30 @@ Apaiser une cible
 ### Terre
 ### Feu
 ### Air
-Purification (donne un bonus à certains lancers)
-Devenir éthéré
-Rendre un objet éthéré
-Rendre incompréhensible une conversation entre 2 personnes
-Gagner de l'armure
-Empêcher une attaque à distance
-Brouillard
+* Purification (donne un bonus à certains lancers)
+* Devenir éthéré
+* Rendre un objet éthéré
+* Rendre incompréhensible une conversation entre 2 personnes
+* Gagner de l'armure
+* Empêcher une attaque à distance
+* Brouillard
+* Lames d'air
 
 ### Eau
-Vision en biais
+* Vision en biais
 
 ## Maître
 ### Terre
 ### Feu
 ### Air
+* Super grosse illusion
+* Devenir invisible
+* Créer un faux petit objet fonctionnel
+* Alarme à créer sur une porte
+* Sensation liée à un objet
+* +1 au prochain lancer de ESP
+* Inverser / Contrer un sort déjà lancé
+* Envoyer sa voix très très loin
+* Rendre un bâtiment invisible
+
 ### Eau
