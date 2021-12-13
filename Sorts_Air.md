@@ -11,8 +11,13 @@ Détruire
 
 Transformer
 * changer l'apparence d'un objet
+* changer la nature de l'air
+* contracter / dilater
 
 Déplacer
+* voler
+* sauter
+* bouger un objet
 
 Protéger
 * Mur d'air
