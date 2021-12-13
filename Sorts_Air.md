@@ -29,8 +29,8 @@ Percevoir
 * Comprendre
 
 # Liste idées
-* Armure élémentaire
-* Mur élémentaire
+* Armure élémentaire (pas dans la nature de l'air d'être costaud)
+* Mur élémentaire (idem)
 * Détection élémentaire  
 * Vide élémentaire
 * Projectile
