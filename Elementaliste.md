@@ -48,6 +48,8 @@ ESP pour un sort d'Eau
   * tu n'es plus en phase avec les éléments, tu as -1 en continu pour Lancer un sort jusqu'au lendemain
   * tu attires l'attention ou tu t'exposes. Le MC t'indiquera comment
 
+[Liste des Sorts](Sorts)
+
 # Equipement de départ
 
 # Liens
