@@ -6,8 +6,11 @@ Pour choisir un sort d'un niveau supérieur, il faut avoir au moins 3 sorts du n
 * Maître
 
 [Sorts de Terre](Sorts_Terre)
+
 [Sorts d'Eau](Sorts_Eau)
+
 [Sorts de Feu](Sorts_Feu)
+
 [Sorts d'Air](Sorts_Air)
 
 Créer  
