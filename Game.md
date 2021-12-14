@@ -2,7 +2,7 @@ La civilisation a découvert l'existence des pierres de Nae il y a environ 70 an
 Il y a 50 ans, du jour au lendemain, la magie est devenue moins puissante. Les mages avaient perdu de leurs capacités, sans même savoir pourquoi.
 
 Des savants ont découvert que les pierres de Nae pouvaient être utilisées comme sources d'énergie, mais modifiaient aussi les propriétés physiques des objets.  
-A partir de là, une nouvelle magie apparut. Une magie technologique, accessible à tous (ou presque) et améliorant la vie du quotidien.
+A partir de là, une nouvelle "magie" apparut. Une magie technologique, accessible à tous (ou presque) et améliorant la vie du quotidien.
 
 La nature est devenue plus hostile qu’avant. Les gens continuent à sortir des villes, à cultiver et à se déplacer, mais plus difficilement à cause d’attaques grandissantes de créatures agressives, les élémentaires.
 Les villes sont aussi touchées, avec des rumeurs qui courent sur des attaques, des ravages ou bien simplement sur des formes aperçues dans les rues.
