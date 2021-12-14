@@ -21,7 +21,7 @@ Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou qu
 * Sur 10+, tu infliges tes dommages à l'ennemi, en évitant une riposte. Tu peux décider de t'exposer à sa riposte pour infliger plus de dommages
 * Sur 7-9, tu infliges tes dommages à l'ennemi, mais tu subis une riposte de sa part
 
-> Sortir la lame sert lorsqu’on attaque un ennemi sur ses gardes, c’est tout. Si l’ennemi ne s’attend pas à ton attaque, s’il ne sait pas que tu es là, ou alors s’il est entravé ou sans défense, il ne faut pas utiliser cette action. Tu infligeras tes dommages d’office ou tu l'éliminera aussitôt selon la situation. Comme ça, directement.
+> Sortir la lame sert lorsqu’on attaque un ennemi sur ses gardes, c’est tout. Si l’ennemi ne s’attend pas à ton attaque, s’il ne sait pas que tu es là, ou alors s’il est entravé ou sans défense, il ne faut pas utiliser cette action. Tu infligeras tes dommages d’office ou tu l'élimineras aussitôt selon la situation. Comme ça, directement.
 
 > La contre-attaque de l’ennemi peut être n’importe quelle action du MJ en rapport avec l’adversaire.
 
