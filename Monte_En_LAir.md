@@ -18,7 +18,7 @@ Quand tu veux te déplacer de toit en toit, de branche en branche ou en mode par
 
 ## Mi casa es su casa (ESP)
 Quand tu veux pénétrer chez quelqu'un sans son autorisation et de préférence d'une manière discrète, lance ESP
-* Sur 10+, tu parviens à rentrer sans problème. Personne n'est au courant que tu as là
+* Sur 10+, tu parviens à rentrer sans problème. Personne n'est au courant que tu es là
 * Sur 7-9, tu es à l'intérieur, mais tout ne s'est pas passé parfaitement. Le MC t'en dira plus
 
 > Ce Move fonctionne pour tout type de bâtiment, fermé, protégé ou bien gardé. Seule une protection magique t'empêchera de rentrer. Dans ce cas et sur 7+, tu sauras simplement que c'était au-dessus de tes capacités
