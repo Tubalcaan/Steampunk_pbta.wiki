@@ -47,6 +47,7 @@ ESP pour un sort d'Air
   * tu perds un point d'énergie
   * tu n'es plus en phase avec les éléments, tu as -1 en continu pour Lancer un sort jusqu'au lendemain
   * tu attires l'attention ou tu t'exposes. Le MC t'indiquera comment
+* Sur 6-, le sort est raté, tu perds un point d'énergie et ton sort a des conséquences incontrôlables
 
 [Liste des Sorts](Sorts)
 
