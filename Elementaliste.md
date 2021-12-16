@@ -28,7 +28,7 @@ Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
 * L'Air et la Terre sont opposés
 * L'Eau et le Feu sont opposés
 
-# Energie élémentaire
+## Energie élémentaire
 Tu as 4 points d'énergie. Lorsque tu n'as plus de point, tu ne peux plus Lancer un sort.  
 Tu refais le plein d'énergie chaque jour.
 
