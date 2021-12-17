@@ -1,6 +1,7 @@
 # L'Elémentaliste
 
 Blabla de présentation
+La magie est basé sur la force du mage pour faire plier à sa volonté les forces élémentaires. Pour cela, il doit apprendre des sorts, qui sont en fait des moyens de forcer la nature sans qu'elle puisse se rebeller et demander contrepartie.
 
 # Richesse
 Tu as +0
@@ -44,7 +45,7 @@ ESP pour un sort d'Air
 
 * Sur 10+, le sort est lancé avec succès
 * Sur 7-9, le sort est lancé, mais choisis une option dans la liste
-  * tu perds un point d'énergie
+  * tu prends sur toi pour maîtriser les forces élémentaires, tu perds un point d'énergie
   * tu n'es plus en phase avec les éléments, tu as -1 en continu pour Lancer un sort jusqu'au lendemain
   * tu attires l'attention ou tu t'exposes. Le MC t'indiquera comment
 * Sur 6-, le sort est raté, tu perds un point d'énergie et ton sort a des conséquences incontrôlables
