@@ -13,13 +13,18 @@ Tu as 8 + SOL
 ## Inventer un objet Nae (ESP)
 Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à savoir une pierre Nae et un objet commun, lance ESP
 
-* Sur 10+, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 3 + ton bonus de CEL
-* Sur 7-9, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 3 + ton bonus de CEL. Choisis une option dans la liste
+* Sur 10+, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL
+* Sur 7-9, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL. Choisis une option dans la liste
   * L'objet est moins Fiable que prévu, diminue de 1 son marqueur Fiable
   * L'objet sera moins résistant à une utilisation abusive. Si tu rates ton test de Fiabilité, il perd automatiquement 1 de Fiabilité en plus des effets normaux
-  * L'objet n'est pas si pratique et tu dois décider d'une contrainte d'utilisation handicapante
+  * L'objet n'est pas si pratique que prévu et tu dois décider d'une contrainte d'utilisation handicapante
 
 > Ce Move englobe tout le processus  de conception et de fabrication. Il ne prend pas en compte l'approvisionnement en ressources nécessaires à la fabrication elle-même, à savoir la pierre Nae et l'objet commun.
+
+> Le Gailletin est encore incompris des fabricants. Ses effets sont aléatoires, inconstants et mal maîtrisés. Ce ne sont pas des objets illégaux, mais très peu de fabricants en font, car cela se retourne souvent contre eux.
+>  * Fabriquer un objet Nae à partir de Gailletin est plus compliqué et donne un malus de -1
+>  * La Fiabilité d'un objet fait avec un Gailletin est toujours baissée de 1 et les effets sont étranges
+>  * Lorsque la Fiabilité est mise à l'épreuve, un échec a des conséquences imprévisibles et souvent inexplicables
 
 ## Atelier
 Tu possèdes un atelier à l'abri des regards indiscrets pour fabriquer/étudier des objets Nae. Tu as +1 quand tu y Inventes un Objet Nae.
@@ -45,3 +50,13 @@ Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconn
 Tu as un objet Nae
 
 # Liens
+
+# Moves avancés
+## Inventer un objet Nae complexe
+Quand tu souhaites fabriquer un objet Nae comportant plusieurs pierres Nae, en ayant les matériaux de base, à savoir les pierres Nae et un objet commun, lance ESP
+* Sur 10+, 
+* Sur 7-9, 
+
+> Les objets Nae complexes sont compliqués et sujets à incertitudes (et à problèmes)
+>  * Tu as -1 par pierre supplémentaire au lancer de _Inventer un objet Nae complexe_
+>  * Lorsque la Fiabilité de l'objet est mise à l'épreuve, un échec a des conséquences plus dramatiques qu'avec un objet simple
