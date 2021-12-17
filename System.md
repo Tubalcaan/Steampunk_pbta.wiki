@@ -57,13 +57,4 @@ Il existe plusieurs types de pierres :
 | Blanc | Ecume | Optique, Son, Goût, Odeur, Surface |
 | Noir | Gailletin | Effets étranges, incompris et dangereux |
 
-Il est donc possible, en partant d'un objet commun et d'une pierre Nae de taille adéquate, de fabriquer un objet Nae.
-
-Il y a quelques contraintes :
-* Le Gailletin est encore incompris des fabricants. Ses effets sont aléatoires, inconstants et mal maîtrisés. Ce ne sont pas des objets illégaux, mais très peu de fabricants en font, car cela se retourne souvent contre eux.
-  * Fabriquer un objet Nae à partir de Gailletin est plus compliqué et donne un malus de -2
-  * La Fiabilité d'un objet fait avec un Gailletin est toujours baissée de 1 et les effets sont étranges
-  * Lorsque la Fiabilité est mise à l'épreuve, un échec a des conséquences imprévisibles et souvent inexplicables
-* Modifier un objet avec plusieurs types de pierres est compliqué et sujet à incertitudes (et à problèmes)
-  * Fabriquer un objet Nae à partir de plusieurs types de pierres donne un malus de -2 par type de pierre au-delà du premier
-  * Lorsque la Fiabilité est mise à l'épreuve, un échec a des conséquences plus dramatiques qu'avec un objet plus simple
+Il est donc possible, en partant d'un objet commun et d'une pierre Nae de taille adéquate, de fabriquer un objet Nae. [L'Ingénieur](Ingenieur) est notamment capable de cette prouesse.
