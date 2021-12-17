@@ -14,11 +14,8 @@ Tu as 5 + SOL
 La nature est ton amie : tout espace naturel, végétal, animal est plus enclin à vous faire confiance et vous vous y sentez bien
 Mentor : quelqu’un qui a appris certains sortilèges à l’enchanteur
 Sanctuaire : créer un lieu naturel protégé
-Changeforme ? Transformation en élément ? Au moins partie du corps ?
-Chimère
-Communion avec la nature pour savoir ce qu'il s'est passé sous forme de visions plus ou moins claires
 
-# Equilibre élémentaire
+## Equilibre élémentaire
 Tes capacités sont basées sur l'équilibre entre ton utilisation des forces élémentaires et le respect que tu leurs dois.
 L'équilibre est représenté par une échelle de -1 à +2. Si tu es à -1, un résultat de 7-9 de Maîtrise élémentaire est un échec
 
@@ -58,3 +55,8 @@ Quand tu fais souhaites que les forces du Feu, de l'Eau, de la Terre ou de l'Air
 # Liens
 
 # Moves avancés
+Changeforme ? Transformation en élément ? Au moins partie du corps ?
+
+Chimère
+
+Communion avec la nature pour savoir ce qu'il s'est passé sous forme de visions plus ou moins claires
