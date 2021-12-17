@@ -15,6 +15,7 @@ La nature est ton amie : tout espace naturel, végétal, animal est plus enclin 
 Mentor : quelqu’un qui a appris certains sortilèges à l’enchanteur
 Sanctuaire : créer un lieu naturel protégé
 Changeforme ? Transformation en élément ? Au moins partie du corps ?
+Chimère
 Communion avec la nature pour savoir ce qu'il s'est passé sous forme de visions plus ou moins claires
 
 # Equilibre élémentaire
