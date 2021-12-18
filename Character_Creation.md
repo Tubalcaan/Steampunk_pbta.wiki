@@ -73,9 +73,9 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 | [Monte en l'air](Monte_En_LAir) | Un voleur, coureur de toits, qui s'invite n'importe où |
 | [Enchanteur](Enchanteur) | Un magicien généraliste en accord avec la nature |
 | [Fouineur](Fouineur) | Un enquêteur chevronné, toujours au courant de ce qui se dit dans la rue |
-| Mécano | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
-| Sicaire | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
-| Elémentueur | Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles |
+| [Mécano](Mecano) | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
+| [Sicaire](Sicaire) | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
+| ~~Elémentueur~~ | Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles |
 
 # 4. Richesse
 ***
