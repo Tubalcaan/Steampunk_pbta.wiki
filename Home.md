@@ -11,7 +11,7 @@
 
 * [Sorts](Sorts)
 
-* [Matériel](Materiel) `PENSER A LA TECHNO STEAMPUNK CLASSIQUE`
+* Matériel
   * [Marqueurs d'objets](Marqueurs_Objets)
   * Matériel commun
   * matériel technologique
