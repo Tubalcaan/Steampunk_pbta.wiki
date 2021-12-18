@@ -11,15 +11,18 @@ Tu as +0
 Tu as 5 + SOL
 
 # Moves de rôle
-La nature est ton amie : tout espace naturel, végétal, animal est plus enclin à vous faire confiance et vous vous y sentez bien
-Mentor : quelqu’un qui a appris certains sortilèges à l’enchanteur
-Sanctuaire : créer un lieu naturel protégé
 
 ## Equilibre élémentaire
 Tes capacités sont basées sur l'équilibre entre ton utilisation des forces élémentaires et le respect que tu leurs dois.
 L'équilibre est représenté par une échelle de -1 à +2. Si tu es à -1, un résultat de 7-9 de Maîtrise élémentaire est un échec
 
 Tu gagnes 1 point d'équilibre par heure passée à méditer dans un lieu naturel
+
+## La nature est mon amie
+Quand tu es dans un espace naturel, tu es à l'aise. Tu reconnais les plantes les plus communes, tu es capable de te nourrir, les animaux sauvages ont un comportement neutre avec toi, tant que tu ne déranges pas l'ordre établi.
+
+## Mentor
+Tu as un Lien avec une personne qui t'a guidé dans ton apprentissage des forces élémentaires et du subtil équilibre entre toi et la nature. C'est peut-être cette personne qui a découvert tes capacités et c'est certainement elle aussi une Enchanteresse. A toi de décider de son identité et de ton Lien avec elle
 
 ## Appel aux forces élémentaires
 Quand tu fais souhaites que les forces du Feu, de l'Eau, de la Terre ou de l'Air se manifestent en exécutant une tâche pour toi, lance TEM
@@ -60,3 +63,5 @@ Changeforme ? Transformation en élément ? Au moins partie du corps ?
 Chimère
 
 Communion avec la nature pour savoir ce qu'il s'est passé sous forme de visions plus ou moins claires
+
+Sanctuaire : créer un lieu naturel protégé
