@@ -183,6 +183,8 @@ Quand tu utilises de manière intensive un objet Nae, au-delà de son utilisatio
 * Un Move du MJ
 * Une perte définitive de 1 de Fiabilité de cet Objet
 
+> un résultat de 6 sur le d6 est toujours un échec de Fiabilité
+
 # Dernier soupir (DES)
 Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l'autre côté. Le MJ te dira quoi. Lance DES
 * Sur 10+, tu échappes à la mort. Dans un sale état mais toujours vivant
