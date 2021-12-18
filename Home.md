@@ -13,10 +13,10 @@
 
 * Matériel
   * [Marqueurs d'objets](Marqueurs_Objets)
-  * Matériel commun
-  * matériel technologique
-  * Matériel Nae mineur
-  * Matériel Nae majeur
+  * Matériel commun : tous les objets du quotidien qui n'ont pas besoin d'énergie ou qui n'ont pas de fonctionnement spécifique
+  * Matériel technologique : tous les objets mus par de l'énergie ou qui sont plus complexes que la moyenne
+  * Matériel Nae mineur : tous les objets transformés par une pierre Nae, communs ou technologiques
+  * Matériel Nae majeur : tous les objets transformés par plusieurs pierres Nae, communs ou technologiques
 
 * [Ambiance](Ambiance) (MC only)
 
