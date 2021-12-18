@@ -13,6 +13,8 @@ Tu as 12 + SOL
 
 ## Faire cracher le morceau : poser des questions à un ennemi clairement déterminé à ne rien dire
 
+## Empoisonneur
+
 ## Attaque sournoise
 Quand tu attaques un ennemi sans défense ou par surprise avec une arme de mêlée, inflige tes dommages directement ou lance CEL
 * Sur 10+, choisis deux options dans la liste
