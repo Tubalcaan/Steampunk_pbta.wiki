@@ -65,3 +65,6 @@ Quand tu souhaites fabriquer un objet Nae comportant plusieurs pierres Nae, en a
 >  * Si l'objet n'est pas Fiable, sa Fiabilité diminue de 1 par pierre au-delà de la première
 >  * Si l'objet n'est pas résistant, il se brise si on le manipule sans précautions
 >  * Si l'objet n'est pas contrôlable, lorsque sa Fiabilité est mise à l'épreuve, un échec a des conséquences plus dramatiques qu'avec un objet Nae mineur
+
+## Commerce florissant
+Tu gagnes 1 en RIC
