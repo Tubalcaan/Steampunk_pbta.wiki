@@ -10,7 +10,8 @@
   * [Expérience](Experience)
 
 * [Sorts](Sorts)
-* [Matériel](Materiel)
+
+* [Matériel](Materiel) <span style="background-color: #FFFF00">PENSER A LA TECHNO STEAMPUNK CLASSIQUE</span>
 
 * [Ambiance](Ambiance) (MC only)
 
