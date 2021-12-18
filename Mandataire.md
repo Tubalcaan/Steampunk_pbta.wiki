@@ -57,3 +57,8 @@ TEM si tu comptes sur leur loyauté naturelle envers toi et votre confiance mutu
 # Equipement de départ
 
 # Liens
+
+# Moves avancés
+
+## Carrièriste
+TU as un poste plus élevé dans la hiérarchie, tu gagnes 1 en RIC
