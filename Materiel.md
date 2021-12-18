@@ -6,6 +6,8 @@
 * Appliquer : à utiliser précautionneusement sur une personne ou une nourriture/boisson qu’elle absorbe.
 * Dangereux : il est facile de s’attirer des ennuis avec. Si vous l’utilisez sans les précautions nécessaires, le MJ est libre de vous faire subir les conséquences de votre imprudence.
 * 2 mains : il faut les deux mains pour s’en servir efficacement.
+* Instantané : cela met une ou deux secondes maximum à utiliser.
+* Rapide : cela met une dizaines de secondes à utiliser.
 * Lent : cela met quelques minutes, voire plus, à utiliser.
 * Maladroit : peu maniable et difficile à utiliser.
 * n Couronnes : prix de l’objet en pièces d’or. Si le prix indique aussi « -Charisme », un marchandage (pour la forme) permet de soustraire son score de charisme au prix.
