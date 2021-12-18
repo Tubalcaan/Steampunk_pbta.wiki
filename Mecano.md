@@ -28,10 +28,10 @@ Quand tu as besoin d'un petit gadget qui pourrait t'aider, lance DES
 
 > Le PJ devrait expliquer pour quelle raison il avait justement cet objet sur lui. Il n'est pas obligé de le faire, mais c'est rigolo
 
-## Atelier : vous possédez un endroit avec tout le matériel pour pouvoir travailler
+## Atelier
 Tu possèdes un atelier à l'abri des regards indiscrets pour réparer tes objets. Tu as +1 quand tu y fais _Der grüne Punkt_.
 
-## Marché noir : obtenir des objets prohibés ou des renseignements underground
+## Marché noir
 Réparer c'est bien, mais encore faut-il avoir accès à du matériel d'occasion. Quand tu veux savoir où trouver un objet neuf ou d'occasion qui t'intéresse, lance ESP
 * Sur 10+, tu sais où trouver ce que tu cherches. Il te reste encore à _Négocier_ pour l'obtenir
 * Sur 7-9, tu sais où trouver ton bonheur, mais... Choisis une option dans la liste
