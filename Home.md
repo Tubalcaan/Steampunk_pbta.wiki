@@ -11,7 +11,10 @@
 
 * [Sorts](Sorts)
 
-* [Matériel](Materiel) <span style="background-color: #FFFF00">PENSER A LA TECHNO STEAMPUNK CLASSIQUE</span>
+* [Matériel](Materiel)
+```
+PENSER A LA TECHNO STEAMPUNK CLASSIQUE
+```
 
 * [Ambiance](Ambiance) (MC only)
 
