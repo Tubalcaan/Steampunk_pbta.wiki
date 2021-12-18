@@ -10,7 +10,7 @@ Tu as 8 + SOL
 
 # Moves de rôle
 
-## Inventer un objet Nae (ESP)
+## Inventer un objet Nae mineur (ESP)
 Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à savoir une pierre Nae et un objet commun, lance ESP
 
 * Sur 10+, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL
@@ -52,11 +52,16 @@ Tu as un objet Nae
 # Liens
 
 # Moves avancés
-## Inventer un objet Nae complexe
+## Inventer un objet Nae majeur (ESP)
 Quand tu souhaites fabriquer un objet Nae comportant plusieurs pierres Nae, en ayant les matériaux de base, à savoir les pierres Nae et un objet commun, lance ESP
-* Sur 10+, 
-* Sur 7-9, 
+* Sur 10+, tu as fabriqué ton objet, choisis trois options dans la liste. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL
+* Sur 7-9, tu as fabriqué ton objet, choisis deux options dans la liste. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL.
+  * L'objet produit l'effet voulu
+  * L'objet est Fiable
+  * L'objet est résistant
+  * L'objet est contrôlable
 
-> Les objets Nae complexes sont compliqués et sujets à incertitudes (et à problèmes)
->  * Tu as -1 par pierre supplémentaire au lancer de _Inventer un objet Nae complexe_
->  * Lorsque la Fiabilité de l'objet est mise à l'épreuve, un échec a des conséquences plus dramatiques qu'avec un objet simple
+>  * Si l'objet ne produit pas l'effet voulu, il produira un effet ressemblant, mais plus erratique et difficile à prévoir
+>  * Si l'objet n'est pas Fiable, sa Fiabilité diminue de 1 par pierre au-delà de la première
+>  * Si l'objet n'est pas résistant, il se brise si on le manipule sans précautions
+>  * Si l'objet n'est pas contrôlable, lorsque sa Fiabilité est mise à l'épreuve, un échec a des conséquences plus dramatiques qu'avec un objet Nae mineur
