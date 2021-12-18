@@ -4,12 +4,12 @@
 
 * [Système](System)
 
-* [Création de personnages](Character_Creation)
+* Personnages
+  * [Création de personnages](Character_Creation)
   * [Moves basiques](Basic_Moves)
   * [Liste des rôles](Character_Creation#3-rôle)
+  * [Sorts](Sorts)
   * [Expérience](Experience)
-
-* [Sorts](Sorts)
 
 * Matériel
   * [Marqueurs d'objets](Marqueurs_Objets)
