@@ -11,9 +11,7 @@
 
 * [Sorts](Sorts)
 
-* [Matériel](Materiel)
-
-`PENSER A LA TECHNO STEAMPUNK CLASSIQUE`
+* [Matériel](Materiel) `PENSER A LA TECHNO STEAMPUNK CLASSIQUE`
 
 * [Ambiance](Ambiance) (MC only)
 
