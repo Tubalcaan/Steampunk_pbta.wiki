@@ -11,23 +11,33 @@ Tu as 8 + SOL
 # Moves de rôle
 
 ## Der grüne Punkt
-Quand tu veux faire de la récup' et remettre en état un objet, qu'il soit normal ou Nae, en ayant les composants nécessaires, lance ESP
+Quand tu veux faire de la récup' et remettre en état un objet, qu'il soit normal ou Nae mineur, en ayant les composants nécessaires, lance ESP
 * Sur 12+, tu as remis l'objet en état, il est quasi comme neuf. Un objet Nae aura un marqueur n-Fiable d'une valeur de 2 + CEL, comme si un Ingénieur l'avait fabriqué lui-même
-* Sur 10+, tu as remis l'objet en état. Il fonctionne correctement. Pas neuf, mais c'est tout comme. Un objet Nae aura un marqueur n-Fiable d'une valeur de 1 + CEL
+* Sur 10+, l'objet fonctionne correctement. Pas neuf, mais c'est tout comme. Un objet Nae aura un marqueur n-Fiable d'une valeur de 1 + CEL
 * Sur 7-9, l'objet est fonctionnel, mais pas plus. On voit immédiatement que c'est de la seconde main, mais ça marche. Un objet Nae aura un marqueur n-Fiable d'une valeur de 0 + CEL
 
 > Le MC indiquera quels matériels sont nécessaires à la réparation. Ce Move n'inclut pas l'obtention de ces composants
 
-## Gadget : vous avez toujours 1 Objet Nae commun de petite taille et de Fiabilité 1 + ESP à disposition. Soit choisi, soit tiré au hasard. Au joueur d’expliquer pourquoi il a ça sur lui
-Quand tu as besoin d'un petit gadget Nae qui pourrait t'aider, lance DES
-* Sur 10+, prévoyant, tu l'as dans ta poche !
-* Sur 7-9, tu as sur toi un objet utile, mais pas exactement celui qu'il te faut
+## Gadget
+Quand tu as besoin d'un petit gadget qui pourrait t'aider, lance DES
+* Sur 10+, prévoyant, tu l'as dans ta poche ! Choisis deux options dans la liste
+* Sur 7-9, tu as sur toi un objet utile, mais pas exactement celui qu'il te faut. Choisis une option dans la liste
+  * l'objet n'est pas _Dangereux_ lorsque tu l'utilises
+  * l'objet est un objet commun
+  * l'objet résiste à sa première utilisation
 
 > Le PJ devrait expliquer pour quelle raison il avait justement cet objet sur lui. Il n'est pas obligé de le faire, mais c'est rigolo
 
 ## Atelier : vous possédez un endroit avec tout le matériel pour pouvoir travailler
+Tu possèdes un atelier à l'abri des regards indiscrets pour réparer tes objets. Tu as +1 quand tu y fais _Der grüne Punkt_.
 
 ## Marché noir : obtenir des objets prohibés ou des renseignements underground
+Réparer c'est bien, mais encore faut-il avoir accès à du matériel d'occasion. Quand tu veux savoir où trouver un objet neuf ou d'occasion qui t'intéresse, lance ESP
+* Sur 10+, tu sais où trouver ce que tu cherches. Il te reste encore à _Négocier_ pour l'obtenir
+* Sur 7-9, tu sais où trouver ton bonheur, mais... Choisis une option dans la liste
+  * l'objet est difficile à trouver en ce moment, donc coûteux en argent ou en service
+  * l'objet est convoité par d'autres personnes
+  * l'objet appartient à un PNJ important, et il n'est pas à vendre
 
 # Equipement de départ
 
