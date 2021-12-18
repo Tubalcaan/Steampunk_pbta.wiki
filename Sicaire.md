@@ -9,11 +9,44 @@ Tu as +0
 Tu as 12 + SOL
 
 # Moves de rôle
-## Passer entre les gouttes : se déplacer ou se cacher sans se faire détecter par des ennemis sur leurs gardes
+## Passer entre les gouttes
+Quand tu veux te faufiler ou te cacher sans te faire détecter par des ennemis sur leurs gardes, lance CEL
+* Sur 10+, tu passes inaperçu, tu as +1 à suivre sur ta prochaine action dans ce lieu
+* Sur 7-9, tu es discret, mais la situation se complique pour toi. Le MC t'indiquera ce qu'il se passe
 
-## Faire cracher le morceau : poser des questions à un ennemi clairement déterminé à ne rien dire
+## Faire cracher le morceau
+Quand tu veux soutirer des renseignements à une personne récalcitrante, pose une question claire et lance...
+
+TEM si tu veux la travailler psychologiquement  
+CEL si tu veux la travailler physiquement
+
+* Sur 12+, tu as brisé sa volonté, elle répond honnêtement à toutes tes questions
+* Sur 10+, tu l'as convaincue de te parler, elle répond honnêtement. Choisis une question à laquelle elle répondra de la même manière
+  * Pour qui travailles-tu ?
+  * Pourquoi ne parles-tu pas ?
+  * Quels sont tes objectifs immédiats ?
+  * Que veux-tu contre... ?
+* Sur 7-9, tu as ta réponse, mais... Choisis une option de la liste
+  * elle est prête à tout pour garder ses secrets, elle tentera de s'échapper par tous les moyens, même les plus extrêmes
+  * elle souhaite ta protection, tu dois lui prouver que tu la protègeras des conséquences de ses révélations
+  * elle jure qu'elle sera vengée de ce que tu lui as fait subit. Le MC s'en assurera
 
 ## Empoisonneur
+Tu es capable d'utiliser des poisons et d'en fabriquer, si tu as les bons ingrédients.
+
+Tu commences avec 3 doses d'un poison au choix dans la liste :
+* Poison qui endort (Appliquer)
+* Poison qui fait un peu halluciner (Appliquer)
+* Poison qui rend malade (Appliquer)
+* Poison qui affaiblit (Toucher)
+* Poison qui paralyse un peu (Toucher)
+* Poison qui gêne la magie (Toucher)
+
+Ce poison n'est pas _Dangereux_ pour toi
+
+> Un poison est toujours considéré comme _Dangereux_
+
+> Note que certains poisons sont appliqués, ce qui requiert de les administrer précautionneusement à la cible, dans une nourriture ou boisson qu’elle absorbera. D’autres poisons nécessiteront simplement de toucher la victime, ce qui peut notamment se faire en enduisant une lame
 
 ## Attaque sournoise
 Quand tu attaques un ennemi sans défense ou par surprise avec une arme de mêlée, inflige tes dommages directement ou lance CEL
