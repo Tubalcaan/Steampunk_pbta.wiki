@@ -1,4 +1,4 @@
-# Matériel technologique
+# Matériel Nae mineur
 
 De manière générale, un objet Nae mineur a une RIC supérieure de 1 au même objet classique.
 
