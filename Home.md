@@ -1,8 +1,8 @@
 # Steam & Stone punk pbta
 
-* [Le jeu](Game)
-
-* [Système](System)
+* Le jeu
+  * [Histoire](Game)
+  * [Système](System)
 
 * Personnages
   * [Création de personnages](Character_Creation)
