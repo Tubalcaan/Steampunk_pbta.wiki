@@ -2,7 +2,6 @@
 
 ## Armes
 ### Armes à feu
-
 -1 RIC
 | Objet | Marqueurs |
 | :--- | :--- |
@@ -17,9 +16,13 @@
 +1 RIC
 | Objet | Marqueurs |
 | :--- | :--- |
-| Fusil rotatif | longue, +6 dommages, 2 mains, maladroit |
+| Fusil rotatif | longue, +6 dommages, 2 mains, maladroit, motorisé |
 
 ## Armures
++2 RIC
+| Objet | Marqueurs |
+| :--- | :--- |
+| Plaques automobiles | 3 armure, porté, motorisé, lent |
 
 ## Véhicule
 +0 RIC
