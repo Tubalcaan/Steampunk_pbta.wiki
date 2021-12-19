@@ -15,6 +15,9 @@ A la création, un personnage a les modificateurs suivants à répartir parmi **
 
 ## Richesse
 La Richesse traduit la capacité du personnage à posséder des biens mobiliers, immobiliers ou pécuniaires. Il est indiqué en fonction du Rôle du PJ.
+Un personnage peut s'acheter tout objet ou service d'un prix inférieur à sa RIC. Il ne peut posséder qu'un ou deux objets dont le prix est égal à sa RIC. Pour payer un objet ou service d'un prix supérieur à sa RIC, choisis une option dans la liste
+  * ta RIC baisse de 1 tant que tu n'as pas reçu une substantielle quantité d'argent
+  * tu as emprunté de l'argent, tu as maintenant une dette. Indique qui t'a prêté de l'argent
 
 ## Santé
 Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il effectue son [Dernier soupir](Basic_Moves#dernier-soupir-des)
