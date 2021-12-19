@@ -1,6 +1,7 @@
 # Marqueur d’objets
 
 ## Objets communs
+* +n RIC : indique le prix de l'objet en RIC
 * +Bonus : cela modifie vos capacités dans la situation désignée. Ce peut être « +1 à suivre sur étaler sa science » ou « -1 continu sur tailler en pièces ».
 * Appliquer : à utiliser précautionneusement sur une personne ou une nourriture/boisson qu’elle absorbe.
 * Dangereux : il est facile de s’attirer des ennuis avec. Si vous l’utilisez sans les précautions nécessaires, le MJ est libre de vous faire subir les conséquences de votre imprudence.
@@ -9,8 +10,6 @@
 * Rapide : cela met une dizaines de secondes à utiliser.
 * Lent : cela met quelques minutes, voire plus, à utiliser.
 * Maladroit : peu maniable et difficile à utiliser.
-* n Couronnes : prix de l’objet en pièces d’or. Si le prix indique aussi « -Charisme », un marchandage (pour la forme) permet de soustraire son score de charisme au prix.
-* n Poids : poids de l’objet dont on tient compte pour calculer l’encombrement. Tout objet sans poids indiqué (ou 0) n’entre pas dans ce calcul. 100 Po pèsent environ 1 poids. La même valeur en pierres précieuses ou en objets d’art peut être plus légère ou plus lourde.
 * n Utilisations : vous pouvez vous en servir n fois.
 * Portée : vous devez le porter pour vous en servir.
 * Ration : ça se mange, plus ou moins.
