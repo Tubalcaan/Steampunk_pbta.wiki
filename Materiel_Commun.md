@@ -54,8 +54,8 @@ La réparation d'un objet est le prix de l'objet -1
 
 ## Services
 -1 RIC
-| Service | Marqueurs |
-| :--- | :--- |
+| Service |
+| :--- |
 | Une semaine de travail non qualifié |
 | Une semaine dans une auberge pour paysans |
 | Un meurtre banal |
@@ -63,8 +63,8 @@ La réparation d'un objet est le prix de l'objet -1
 | Un mois de prière pour les disparus |
 
 +0 RIC
-| Service | Marqueurs |
-| :--- | :--- |
+| Service |
+| :--- |
 | Une semaine dans une auberge civilisée |
 | Une semaine dans la meilleure auberge de la ville |
 | La solde d’un mois dans l’armée |
