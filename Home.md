@@ -18,8 +18,7 @@
   * Matériel Nae mineur : tous les objets transformés par une pierre Nae, communs ou technologiques
   * Matériel Nae majeur : tous les objets transformés par plusieurs pierres Nae, communs ou technologiques
 
-* [Ambiance](Ambiance) (MC only)
-
-* [Background](Background) (MC only)
-
-* [Moves spéciaux du MC](MC_Special_Moves) (MC only)
+* MC only
+  * [Ambiance](Ambiance)
+  * [Background](Background)
+  * [Moves spéciaux du MC](MC_Special_Moves)
