@@ -1,5 +1,4 @@
 # 1. Caractéristiques
-***
 
 ## Attributs
 Les attributs sont notés de -2 à +3.
@@ -21,7 +20,6 @@ La Richesse traduit la capacité du personnage à posséder des biens mobiliers,
 Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il effectue son [Dernier soupir](Basic_Moves#dernier-soupir-des)
 
 # 2. Rang
-***
 Le joueur choisit ensuite le rang de son personnage : Noble ou Bougre. Il note ses Moves de rang.
 ## Noble
 ### Holà Mon bon (TEM)
@@ -53,7 +51,6 @@ Quand tu souhaites comprendre le fonctionnement de la communauté Bougre et l'ut
 > Ce Move est utilisé régulièrement, pour pouvoir vivre dans la communauté Bougre, connaître les bons plans et savoir qui est qui, au quotidien. Il te permet de connaître les principaux lieux et les personnes à éviter, de savoir où on trouve les bonnes personnes et les lieux fréquentables
 
 # 3. Rôle
-***
 Il choisit ensuite son rôle parmi ceux accessibles à son rang et note ses Moves de rôle.
 
 Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
@@ -78,13 +75,10 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 | ~~Elémentueur~~ | Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles |
 
 # 4. Richesse
-***
 Il note ensuite son niveau de richesse.
 
 # 5. Equipement
-***
 Il note son équipement.
 
 # 6. Liens
-***
 Il remplit les liens avec les autres PJs.
