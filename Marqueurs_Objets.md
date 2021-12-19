@@ -17,6 +17,7 @@
 * Toucher : par contact avec la peau de la cible.
 * Rare : cet objet est complexe à trouver sur le marché et est très cher
 * Introuvable : cet objet est peut-être unique ou fabriqué en quelques exemplaires, à des prix exorbitants. Se trimballer avec ce genre d'objets au su de tous peut avoir des conséquences
+* Motorisé : fonctionne avec un moteur à charbon
 
 ## Objets Nae
 n-Fiable : cet objet, s'il est utilisée de manière abusive, peut se détériorer
