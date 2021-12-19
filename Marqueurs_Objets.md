@@ -47,6 +47,6 @@ n-Fiable : cet objet, s'il est utilisée de manière abusive, peut se détérior
 * Epaule : se tient à deux mains, efficace tant que votre cible est dans votre champ de vision.
 
 ### Armes Nae
-Les Armes Nae ont toujours le marqueur Introuvable.  
+Les Armes Nae ont toujours le marqueur Rare.  
 Elles ont les mêmes marqueurs que les Armes à feu.
 * Effet : les Armes Nae infligent des dommages aux êtres vivants, mais ont aussi un effet sur la matière quand elles touchent au but
