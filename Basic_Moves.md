@@ -169,13 +169,11 @@ Quand tu interagis avec cette personne, utilise ton crédit pour poser une quest
 > Lire l'attitude demande à interagir au moins quelques minutes avec la personne, en la voyant et en discutant avec elle. Tu traduis son comportement physique, mais aussi son intonation ou les mots qu'elle dit pour arriver à tes fins.
 
 # Acheter
-Quand tu vas acheter quelque chose de spécial, d'inhabituel ou de rare, qui sort de ton niveau de vie normal, lance RIC
+Quand tu vas acheter quelque chose de spécial, d'inhabituel ou de rare et que tu as assez d'argent, lance RIC
 * Sur 10+, tu trouves l'objet à un prix convenable
 * Sur 7-9, l'objet est à toi si tu le veux, mais avec quelques déconvenues. Le MC choisit une option dans la liste
-  * l'objet est plus cher que prévu, ta RIC baisse de 1 tant que tu n'as pas reçu une substantielle quantité d'argent
   * l'objet n'est pas exactement ce que tu voulais, mais il faudra faire avec
   * l'objet est abîmé et fonctionnera moins bien tant qu'il ne sera pas réparé
-  * tu as demandé de l'argent à des relations, tu as maintenant une dette envers eux. Indique qui t'a prêté de l'argent
   * l'origine de l'objet est floue, tu risques un retour de bâton d'ici peu
 
 # Abuser d’un Objet Nae
