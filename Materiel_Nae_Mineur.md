@@ -4,14 +4,6 @@ De manière générale, un objet Nae mineur a une RIC supérieure de 1 au même 
 
 Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le MC. Seule restriction, pour les objets à base de Gailletin, c'est le MC qui choisit l'effet.
 
-| Couleur | Nom | Influence |
-| :--- | :--- | :--- |
-| 🔵 | Goutte | Vitesse, Accélération, Gravité |
-| 🟢 | Bourgeon | Structure, Densité, Magnétisme |
-| 🔴 | Escarbille | Energie, Electricité, Chaleur |
-| ⚪ | Ecume | Optique, Son, Goût, Odeur, Surface |
-| ⚫ | Gailletin | Effets étranges, incompris et dangereux |
-
 ## Armes
 ### Mêlée
 | Objet | Pierre Nae | Effet | Fiabilité |
@@ -31,12 +23,29 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 | Arc multiplicateur | 🔴 | n'a plus de portée maximum | 4 |
 | Arbalète auto rechargeable | 🟢 | n'a plus le marqueur recharge | 4 |
 |  | 🔵 | XXX | 4 |
-| Arc de distortion | ⚫ | Ne tire pas toujours droit | 3 |
+| Arc de distorsion | ⚫ | Ne tire pas toujours droit | 3 |
 
 ## Armes à feu
 Rappel : les armes à feu Nae ont toutes le marqueur Rare
 
 ## Armures
+| Couleur | Nom | Influence |
+| :--- | :--- | :--- |
+| 🔵 | Goutte | Vitesse, Accélération, Gravité |
+| 🟢 | Bourgeon | Structure, Densité, Magnétisme |
+| 🔴 | Escarbille | Energie, Electricité, Chaleur |
+| ⚪ | Ecume | Optique, Son, Goût, Odeur, Surface |
+| ⚫ | Gailletin | Chance, probabilité, temps, espace |
+
+
+| Objet | Pierre Nae | Effet | Fiabilité |
+| :--- | :--- | :--- | :--- |
+| Bouclier magnétique | 🟢 | +1 armure contre les armes métalliques | 3 |
+| Bouclier sinusoïdal | 🟢 | 1-3 sur 1d6 que l'adversaire perde son arme | 3 |
+| Plumes | 🔵 | Plaques3 armure, porté | 4 |
+| Ecu discoplane | 🔵 | lancé, usage non unique, jusqu'à 2 cibles | 4 |
+| Armure nauséabonde | ⚪ | +1 armure contre des humains | 4 |
+| Mailles mouvantes | ⚫ | s'adapte à n'importe quelle morphologie | 3 |
 
 ## Véhicule
 
@@ -44,4 +53,4 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Objet | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- | :--- |
 | Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent | 5 |
-| Sac d'opulence | ⚫ | une chance d'en sortir un objet utile | 3 |
+| Sac aléatoire | ⚫ | une chance d'en sortir un objet utile | 3 |
