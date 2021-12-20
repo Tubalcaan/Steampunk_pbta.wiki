@@ -44,3 +44,4 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Objet | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- | :--- |
 | Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent | 5 |
+| Sac d'opulence | ⚫ | une chance d'en sortir un objet utile | 3 |
