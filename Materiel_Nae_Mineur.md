@@ -12,25 +12,24 @@ De manière générale, un objet Nae mineur a une RIC supérieure de 1 au même 
 
 ## Armes
 ### Mêlée
-| Pierre Nae | Effet | Fiabilité |
-| :--- | :--- | :--- |
-| 🔵 | si précis, +1 | 4 |
-| 🔵 | si lancé, boomerang | 3 |
-| 🟢 | +1d4 dommages | 3 |
-| 🟢 | 1 main | 3 |
-| 🟢 | si contact, proche | 4 |
-| 🔴 | +1d4 dommages d'électricité | 4 |
-| ⚪ | si contact, +1 pour dissimuler | 4 |
-| ⚫ | le MC choisit un effet exotique | 2 |
+| Objet | Pierre Nae | Effet | Fiabilité |
+| :--- | :--- | :--- | :--- |
+| Rapière auto équilibrée | 🔵 | +1 pour _Sortir la lame_ | 4 |
+| Dague de lancer boomerang | 🔵 | la dague revient par le même chemin jusqu'à son envoyeur | 3 |
+| Epée densifiée | 🟢 | +1d4 dommages | 4 |
+| Couteau extensible | 🟢 | gagne le marqueur proche | 4 |
+| Marteau d'éclairs | 🔴 | +1d4 dommages d'électricité | 4 |
+| Dague dissimulatoire | ⚪ | personne ne la trouve sur vous tant que vous êtes habillé | 4 |
+| | ⚫ | le MC choisit un effet exotique | 2 |
 
 ### Distance
-| Pierre Nae | Effet | Fiabilité |
-| :--- | :--- | :--- |
-| ⚪ | XXX | 4 |
-| 🔴 | XXX | 4 |
-| 🟢 | XXX | 4 |
-| 🔵 | XXX | 4 |
-| ⚫ | le MC choisit un effet exotique | 4 |
+| Objet | Pierre Nae | Effet | Fiabilité |
+| :--- | :--- | :--- | :--- |
+|  | ⚪ | XXX | 4 |
+|  | 🔴 | XXX | 4 |
+|  | 🟢 | XXX | 4 |
+|  | 🔵 | XXX | 4 |
+|  | ⚫ | le MC choisit un effet exotique | 4 |
 
 ## Armes à feu
 Rappel : les armes à feu Nae ont toutes le marqueur Rare
@@ -42,4 +41,4 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 ## Objets communs
 | Objet | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- | :--- |
-| Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en glace, lent | 5 |
+| Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent | 5 |
