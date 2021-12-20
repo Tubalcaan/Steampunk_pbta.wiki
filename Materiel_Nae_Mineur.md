@@ -2,6 +2,8 @@
 
 De manière générale, un objet Nae mineur a une RIC supérieure de 1 au même objet classique.
 
+Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le MC. Seule restriction, pour les objets à base de Gailletin, c'est le MC qui choisit l'effet.
+
 | Couleur | Nom | Influence |
 | :--- | :--- | :--- |
 | 🔵 | Goutte | Vitesse, Accélération, Gravité |
@@ -20,7 +22,7 @@ De manière générale, un objet Nae mineur a une RIC supérieure de 1 au même 
 | Couteau extensible | 🟢 | gagne le marqueur proche | 4 |
 | Marteau d'éclairs | 🔴 | +1d4 dommages d'électricité | 4 |
 | Dague dissimulatoire | ⚪ | personne ne la trouve sur vous tant que vous êtes habillé | 4 |
-| | ⚫ | le MC choisit un effet exotique | 2 |
+|  | ⚫ | le MC choisit un effet exotique | 2 |
 
 ### Distance
 | Objet | Pierre Nae | Effet | Fiabilité |
@@ -29,7 +31,7 @@ De manière générale, un objet Nae mineur a une RIC supérieure de 1 au même 
 |  | 🔴 | XXX | 4 |
 |  | 🟢 | XXX | 4 |
 |  | 🔵 | XXX | 4 |
-|  | ⚫ | le MC choisit un effet exotique | 4 |
+| Arc de distortion | ⚫ | Ne tire pas toujours droit | 3 |
 
 ## Armes à feu
 Rappel : les armes à feu Nae ont toutes le marqueur Rare
