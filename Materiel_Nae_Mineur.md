@@ -17,11 +17,11 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 | Objet | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- | :--- |
 | Rapière auto équilibrée | 🔵 | +1 pour _Sortir la lame_ | 4 |
-| Dague de lancer boomerang | 🔵 | la dague revient par le même chemin jusqu'à son envoyeur | 3 |
+| Dague de lancer boomerang | 🔵 | la dague revient par le même chemin qu'elle a été envoyée | 3 |
 | Epée densifiée | 🟢 | +1d4 dommages | 4 |
 | Couteau extensible | 🟢 | gagne le marqueur proche | 4 |
 | Marteau d'éclairs | 🔴 | +1d4 dommages d'électricité | 4 |
-| Dague dissimulatoire | ⚪ | personne ne la trouve sur vous tant que vous êtes habillé | 4 |
+| Dague dissimulatoire | ⚪ | personne ne la trouve sur toi | 4 |
 |  | ⚫ | le MC choisit un effet exotique | 2 |
 
 ### Distance
