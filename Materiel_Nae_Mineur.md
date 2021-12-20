@@ -14,13 +14,15 @@ De manière générale, un objet Nae mineur a une RIC supérieure de 1 au même 
 ### Mêlée
 | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- |
-| ⚪ | si précis, +1 | 4 |
-| ⚪ | si lancé, boomerang | 3 |
+| 🔵 | si précis, +1 | 4 |
+| 🔵 | si lancé, boomerang | 3 |
 | 🟢 | +1d4 dommages | 3 |
 | 🟢 | 1 main | 3 |
-| 🔴 | XXX | 4 |
-| 🔵 | si contact, proche | 4 |
+| 🟢 | si contact, proche | 4 |
+| 🔴 | +1d4 dommages d'électricité | 4 |
+| ⚪ | si contact, +1 pour dissimuler | 4 |
 | ⚫ | le MC choisit un effet exotique | 2 |
+
 ### Distance
 | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- |
@@ -37,5 +39,5 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 
 ## Véhicule
 
-## Outils
+## Objets communs
 | 🔴 | XXX | 4 |
