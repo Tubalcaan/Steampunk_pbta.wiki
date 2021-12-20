@@ -39,6 +39,11 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Mailles mouvantes | ⚫ | s'adapte à n'importe quelle morphologie | 3 |
 
 ## Véhicule
+| Objet | Pierre Nae | Effet | Fiabilité |
+| :--- | :--- | :--- | :--- |
+| Léviathan | 🔵 | dirigeable de frêt rapide comme un dirigeable classique, motorisé | 4 |
+| Zéphyr | 🔵 | dirigeable classique plus rapide et moins consommateur de charbon, motorisé | 5 |
+| Le majestueux | 🔴 | dirigeable de transport à température constante, motorisé | 5 |
 
 | Couleur | Nom | Influence |
 | :--- | :--- | :--- |
