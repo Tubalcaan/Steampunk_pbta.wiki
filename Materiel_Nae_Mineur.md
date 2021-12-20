@@ -33,7 +33,7 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | :--- | :--- | :--- | :--- |
 | Bouclier magnétique | 🟢 | +1 armure contre les armes métalliques | 3 |
 | Bouclier sinusoïdal | 🟢 | 1-3 sur 1d6 que l'adversaire perde son arme | 3 |
-| Plumes | 🔵 | Plaques3 armure, porté | 4 |
+| Plumes | 🔵 | 3 armure, porté | 4 |
 | Ecu discoplane | 🔵 | lancé, usage non unique, jusqu'à 2 cibles | 4 |
 | Armure nauséabonde | ⚪ | +1 armure contre des humains | 4 |
 | Mailles mouvantes | ⚫ | s'adapte à n'importe quelle morphologie | 3 |
