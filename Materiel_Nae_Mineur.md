@@ -13,7 +13,7 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 | Couteau extensible | 🟢 | gagne le marqueur proche | 4 |
 | Marteau d'éclairs | 🔴 | +1d4 dommages d'électricité | 4 |
 | Dague dissimulatoire | ⚪ | personne ne la trouve sur toi | 4 |
-|  | ⚫ | le MC choisit un effet exotique | 2 |
+| Hache miroir | ⚫ | tape à gauche et à droite, lance tes dommages 2 fois et prends le meilleur | 2 |
 
 ### Distance
 | Objet | Pierre Nae | Effet | Fiabilité |
@@ -29,15 +29,6 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 Rappel : les armes à feu Nae ont toutes le marqueur Rare
 
 ## Armures
-| Couleur | Nom | Influence |
-| :--- | :--- | :--- |
-| 🔵 | Goutte | Vitesse, Accélération, Gravité |
-| 🟢 | Bourgeon | Structure, Densité, Magnétisme |
-| 🔴 | Escarbille | Energie, Electricité, Chaleur |
-| ⚪ | Ecume | Optique, Son, Goût, Odeur, Surface |
-| ⚫ | Gailletin | Chance, probabilité, temps, espace |
-
-
 | Objet | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- | :--- |
 | Bouclier magnétique | 🟢 | +1 armure contre les armes métalliques | 3 |
@@ -48,6 +39,15 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Mailles mouvantes | ⚫ | s'adapte à n'importe quelle morphologie | 3 |
 
 ## Véhicule
+
+| Couleur | Nom | Influence |
+| :--- | :--- | :--- |
+| 🔵 | Goutte | Vitesse, Accélération, Gravité |
+| 🟢 | Bourgeon | Structure, Densité, Magnétisme |
+| 🔴 | Escarbille | Energie, Electricité, Chaleur |
+| ⚪ | Ecume | Optique, Son, Goût, Odeur, Surface |
+| ⚫ | Gailletin | Chance, probabilité, temps, espace |
+
 
 ## Objets communs
 | Objet | Pierre Nae | Effet | Fiabilité |
