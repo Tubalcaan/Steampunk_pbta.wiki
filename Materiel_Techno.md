@@ -36,4 +36,9 @@
 | Motocyclette | requiert |
 | Guimbarde | requiert |
 
++3 RIC
+| Objet | Marqueurs |
+| :--- | :--- |
+| Dirigeable | requiert |
+
 ## Outils
