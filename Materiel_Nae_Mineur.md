@@ -2,13 +2,13 @@
 
 De manière générale, un objet Nae mineur a une RIC supérieure de 1 au même objet classique.
 
-| Pierre Nae | Domaine |
-| :---     | :---    |
-| ⚪ | Vitesse, Agilité, Dextérité, Précision |
-| 🟢 | Constitution, Résistance, Force, Dommages |
-| 🔴 | Empathie, Sentiments, Charisme, Psychologie |
-| 🔵 | Intelligence, Observation, Connaissances, esprit d'analyse |
-| ⚫ | Chance, Destin |
+| Couleur | Nom | Influence |
+| :--- | :--- | :--- |
+| 🔵 | Goutte | Vitesse, Accélération, Gravité |
+| 🟢 | Bourgeon | Structure, Densité, Magnétisme |
+| 🔴 | Escarbille | Energie, Electricité, Chaleur |
+| ⚪ | Ecume | Optique, Son, Goût, Odeur, Surface |
+| ⚫ | Gailletin | Effets étranges, incompris et dangereux |
 
 ## Armes
 ### Mêlée
