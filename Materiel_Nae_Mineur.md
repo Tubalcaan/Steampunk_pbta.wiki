@@ -40,4 +40,6 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 ## Véhicule
 
 ## Objets communs
-| 🔴 | XXX | 4 |
+| Objet | Pierre Nae | Effet | Fiabilité |
+| :--- | :--- | :--- | :--- |
+| Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en glace, lent | 5 |
