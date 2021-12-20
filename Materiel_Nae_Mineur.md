@@ -13,7 +13,7 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 | Couteau extensible | 🟢 | gagne le marqueur proche | 4 |
 | Marteau d'éclairs | 🔴 | +1d4 dommages d'électricité | 4 |
 | Dague dissimulatoire | ⚪ | personne ne la trouve sur toi | 4 |
-| Hache miroir | ⚫ | tape à gauche et à droite, lance tes dommages 2 fois et prends le meilleur | 2 |
+| Hache miroir | ⚫ | lance tes dommages 2 fois et prends le meilleur | 2 |
 
 ### Distance
 | Objet | Pierre Nae | Effet | Fiabilité |
