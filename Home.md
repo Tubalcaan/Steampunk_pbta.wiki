@@ -1,6 +1,6 @@
 # Steam & Stone punk pbta
 
-Penser à
+[Penser à](Idees) MC only
 
 * Le jeu
   * [Histoire](Game)
