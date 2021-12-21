@@ -1,5 +1,7 @@
 # Steam & Stone punk pbta
 
+Penser à
+
 * Le jeu
   * [Histoire](Game)
   * [Système](System)
