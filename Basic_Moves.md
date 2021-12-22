@@ -177,11 +177,13 @@ Quand tu vas acheter quelque chose de spécial, d'inhabituel ou de rare et que t
   * l'origine de l'objet est floue, tu risques un retour de bâton d'ici peu
 
 # Abuser d’un Objet Nae
-Quand tu utilises de manière intensive un objet Nae, au-delà de son utilisation normale, soit en temps, soit en capacité et qu'il surcharge, jette 1d6. Si tu fais un résultat inférieur ou égal à la Fiabilité de l’Objet, rien ne se passe. Sinon, choisis entre
+Quand tu utilises de manière intensive un objet Nae, au-delà de son utilisation normale, soit en temps, soit en capacité ou bien si tu fais un échec en l'utilisant, jette 1d6. Si tu fais un résultat strictement supérieur à la Fiabilité de cet objet, choisis entre
 * Un Move du MJ
 * Une perte définitive de 1 de Fiabilité de cet Objet
 
 > un résultat de 6 sur le d6 est toujours un échec de Fiabilité
+
+> Si tu Abuses d'un Objet Nae à cause d'un échec, les conséquences habituelles de l'échec se produisent aussi, bien sûr...
 
 # Dernier soupir (DES)
 Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l'autre côté. Le MJ te dira quoi. Lance DES
