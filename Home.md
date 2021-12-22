@@ -24,9 +24,13 @@
 # Matériel
 [Marqueurs d'objets](Marqueurs_Objets)
 
+## Matériel classique
 [Matériel commun](Materiel_Commun) : tous les objets du quotidien qui n'ont pas besoin d'énergie ou qui n'ont pas de fonctionnement spécifique
 
 [Matériel technologique](Materiel_Techno) : tous les objets mus par de l'énergie ou qui sont plus complexes que la moyenne
+
+## Les objets Nae
+[Les Pierres Nae](Pierres_Nae)
 
 [Matériel Nae mineur](Materiel_Nae_Mineur) : tous les objets transformés par une pierre Nae, communs ou technologiques
 
