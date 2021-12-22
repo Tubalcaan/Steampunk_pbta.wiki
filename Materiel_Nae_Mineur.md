@@ -48,5 +48,5 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 ## Objets communs
 | Objet | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- | :--- |
-| Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent | 5 |
+| Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent, motorisé | 5 |
 | Sac aléatoire | ⚫ | une chance d'en sortir un objet utile | 3 |
