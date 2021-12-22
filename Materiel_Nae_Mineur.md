@@ -44,9 +44,19 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Léviathan | 🔵 | dirigeable de frêt rapide comme un dirigeable classique, motorisé | 4 |
 | Zéphyr | 🔵 | dirigeable classique plus rapide et moins consommateur de charbon, motorisé | 5 |
 | Le majestueux | 🔴 | dirigeable de transport à température constante, motorisé | 5 |
+| Précipice Express | 🔴 | équipé d'un moteur Nae, motorisé | 5 |
 
-## Objets communs
+## Objets et outils communs
+| Couleur | Nom | Influence |
+| :--- | :--- | :--- |
+| 🔵 | Goutte | Vitesse, Accélération, Gravité |
+| 🟢 | Bourgeon | Structure, Densité, Magnétisme |
+| 🔴 | Escarbille | Energie, Electricité, Chaleur |
+| ⚪ | Ecume | Optique, Son, Goût, Odeur, Surface |
+| ⚫ | Gailletin | Chance, probabilité, temps, espace |
+
 | Objet | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- | :--- |
+| Moteur Nae | 🔴 | multiplie l'énergie dégagée par le charbon pour plus de puissance et moins de consommation | 5 |
 | Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent, motorisé | 5 |
 | Sac aléatoire | ⚫ | une chance d'en sortir un objet utile | 3 |
