@@ -27,6 +27,24 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 
 ## Armes à feu
 Rappel : les armes à feu Nae ont toutes le marqueur Rare
+| Pistolet | courte, +4 dommages |
+| Fusil | longue, +4 dommages, recharge, 2 mains |
+| Fusil rotatif | longue, +6 dommages, 2 mains, maladroit, motorisé |
+
+| Couleur | Nom | Influence |
+| :--- | :--- | :--- |
+| 🔵 | Goutte | Vitesse, Accélération, Gravité |
+| 🟢 | Bourgeon | Structure, Densité, Magnétisme |
+| 🔴 | Escarbille | Energie, Electricité, Chaleur |
+| ⚪ | Ecume | Optique, Son, Goût, Odeur, Surface |
+| ⚫ | Gailletin | Chance, probabilité, temps, espace |
+
+| Objet | Pierre Nae | Effet | Fiabilité |
+| :--- | :--- | :--- | :--- |
+| Pistolet rétrécisseur | 🟢 | la cible matérielle garde son poids mais est 2 fois plus petite | 3 |
+| Pistolet ondeur | ⚪ | la cible matériel émet des ondes très bruyantes, d'une puissance relative à sa taille et à sa masse | 4 |
+| Fusil à flammes | 🔴 | n'inflige aucun dommage par balle, mais génère une gerbe de flammes, dommages 1d8 | 4 |
+| Fusil véloce | ⚫ | envoie une balle à très grande vitesse, dommages +1d6 | 2 |
 
 ## Armures
 | Objet | Pierre Nae | Effet | Fiabilité |
