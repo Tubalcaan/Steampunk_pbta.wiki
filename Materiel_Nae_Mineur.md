@@ -23,7 +23,7 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 | Arc multiplicateur | 🔴 | n'a plus de portée maximum | 4 |
 | Arbalète auto rechargeable | 🟢 | n'a plus le marqueur recharge | 4 |
 |  | 🔵 | XXX | 4 |
-| Arc de distorsion | ⚫ | Ne tire pas toujours droit | 3 |
+| Arc de distorsion | ⚫ | Ne tire pas toujours droit mais cela peut être pratique | 3 |
 
 ## Armes à feu
 Rappel : les armes à feu Nae ont toutes le marqueur Rare
