@@ -37,6 +37,8 @@
 [Matériel Nae majeur](Materiel_Nae_Majeur) : tous les objets transformés par plusieurs pierres Nae, communs ou technologiques
 
 # MC only
+[Pierres Nae](Pierres_Nae_MC)
+
 [Ambiance](Ambiance)
 
 [Background](Background)
