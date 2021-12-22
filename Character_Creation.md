@@ -13,14 +13,6 @@ Les attributs sont notés de -2 à +3.
 A la création, un personnage a les modificateurs suivants à répartir parmi **Célérité**, **Solidité**, **Tempérament** et **Esprit** : 0, 0, -1, +1. Il peut ensuite ajouter +1 à un des attributs.  
 **Destinée** prend la valeur +1. Le PJ a ainsi 1 point de Destin.
 
-## Richesse
-La Richesse traduit la capacité du personnage à posséder des biens mobiliers, immobiliers ou pécuniaires. Il est indiqué en fonction du Rôle du PJ.
-Un personnage peut s'acheter tout objet ou service d'un prix inférieur à sa RIC. Il ne peut posséder qu'un ou deux objets dont le prix est égal à sa RIC. Pour payer un objet ou service d'un prix supérieur à sa RIC, choisis une option dans la liste
-  * ta RIC baisse de 1 tant que tu n'as pas reçu une substantielle quantité d'argent
-  * tu as emprunté de l'argent à une personne ou un groupe qui a une RIC au moins égale à la tienne, tu as maintenant une dette. Indique qui t'a prêté de l'argent
-
-> A moins d'emprunter à quelqu'un qui a la RIC nécessaire, tu ne peux rien t'offrir dont le prix est supérieur à ta RIC de 2 ou plus. (ta RIC de +0 ne te permet pas d'acheter un objet dont le prix est de +2 ou supérieur)
-
 ## Santé
 Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il effectue son [Dernier soupir](Basic_Moves#dernier-soupir-des)
 
@@ -81,6 +73,13 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 
 # 4. Richesse
 Il note ensuite son niveau de richesse.
+
+La Richesse traduit la capacité du personnage à posséder des biens mobiliers, immobiliers ou pécuniaires. Il est indiqué en fonction du Rôle du PJ.
+Un personnage peut s'acheter tout objet ou service d'un prix inférieur à sa RIC. Il ne peut posséder qu'un ou deux objets dont le prix est égal à sa RIC. Pour payer un objet ou service d'un prix supérieur à sa RIC, choisis une option dans la liste
+  * ta RIC baisse de 1 tant que tu n'as pas reçu une substantielle quantité d'argent
+  * tu as emprunté de l'argent à une personne ou un groupe qui a une RIC au moins égale à la tienne, tu as maintenant une dette. Indique qui t'a prêté de l'argent
+
+> A moins d'emprunter à quelqu'un qui a la RIC nécessaire, tu ne peux rien t'offrir dont le prix est supérieur à ta RIC de 2 ou plus. (ta RIC de +0 ne te permet pas d'acheter un objet dont le prix est de +2 ou supérieur)
 
 # 5. Equipement
 Il note son équipement.
