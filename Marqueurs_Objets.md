@@ -1,7 +1,7 @@
 # Marqueur d’objets
 
 ## Objets communs
-* `+n RIC` : indique le prix de l'objet en RIC
+* `RIC +n` : indique le prix de l'objet en RIC
 * `+Bonus` : cela modifie vos capacités dans la situation désignée. Ce peut être « +1 à suivre sur étaler sa science » ou « -1 continu sur tailler en pièces ».
 * `Appliquer` : à utiliser précautionneusement sur une personne ou une nourriture/boisson qu’elle absorbe.
 * `Dangereux` : il est facile de s’attirer des ennuis avec. Si vous l’utilisez sans les précautions nécessaires, le MJ est libre de vous faire subir les conséquences de votre imprudence.
