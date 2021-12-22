@@ -12,7 +12,7 @@ La réparation d'un objet est le prix de l'objet -1
 
 ## Armes
 
--1 RIC
+RIC -1
 | Objet | Marqueurs |
 | :--- | :--- |
 | Arc Rudimentaire | courte |
@@ -26,7 +26,7 @@ La réparation d'un objet est le prix de l'objet -1
 | Epée Longue, Hache de Bataille, Fléau | proche, +1 dégâts |
 | Arme d’Hast | allonge, +1 dégâts, 2 mains |
 
-+0 RIC
+RIC +0
 | Objet | Marqueurs |
 | :--- | :--- |
 | Arc Fin | courte, longue |
@@ -36,24 +36,24 @@ La réparation d'un objet est le prix de l'objet -1
 | Rapière de duel | proche, 1 perforant, précis |
 
 ## Armures
--1 RIC
+RIC -1
 | Objet | Marqueurs |
 | :--- | :--- |
 | Cuir, Cotte de Mailles | 1 armure, porté |
 
-+0 RIC
+RIC +0
 | Objet | Marqueurs |
 | :--- | :--- |
 | Ecailles | 2 armure, porté, encombrant |
 | Bouclier | +1 armure |
 
-+1 RIC
+RIC +1
 | Objet | Marqueurs |
 | :--- | :--- |
 | Plaques | 3 armure, porté, encombrant |
 
 ## Services
--1 RIC
+RIC -1
 | Service |
 | :--- |
 | Une semaine de travail non qualifié |
@@ -62,7 +62,7 @@ La réparation d'un objet est le prix de l'objet -1
 | Les soins d’un chirurgien |
 | Un mois de prière pour les disparus |
 
-+0 RIC
+RIC +0
 | Service |
 | :--- |
 | Une semaine dans une auberge civilisée |
@@ -73,38 +73,38 @@ La réparation d'un objet est le prix de l'objet -1
 | Une escorte sur une route infestée de bandits (par jour)
 | Une escorte sur une route infestée de monstres (par jour)
 
-+1 RIC
+RIC +1
 | Service |
 | :--- |
 | Un assassinat |
 
 ## Immobilier
-+0 RIC
+RIC +0
 | Propriété |
 | :--- |
 | Une chaumière | 20 Po
 
-+1 RIC
+RIC +1
 | Propriété |
 | :--- |
 | Une petite maison | 500 Po
 
-+2 RIC
+RIC +2
 | Propriété |
 | :--- |
 | Une maison | 2 500 Po
 
-+3 RIC
+RIC +3
 | Propriété |
 | :--- |
 | Un manoir | 50 000 Po
 
-+4 RIC
+RIC +4
 | Propriété |
 | :--- |
 | Un château | 250 000 Po
 
-+5 RIC
+RIC +5
 | Propriété |
 | :--- |
 | Un grand château | 1 000 000 Po
