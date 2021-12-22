@@ -45,15 +45,6 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Zéphyr | 🔵 | dirigeable classique plus rapide et moins consommateur de charbon, motorisé | 5 |
 | Le majestueux | 🔴 | dirigeable de transport à température constante, motorisé | 5 |
 
-| Couleur | Nom | Influence |
-| :--- | :--- | :--- |
-| 🔵 | Goutte | Vitesse, Accélération, Gravité |
-| 🟢 | Bourgeon | Structure, Densité, Magnétisme |
-| 🔴 | Escarbille | Energie, Electricité, Chaleur |
-| ⚪ | Ecume | Optique, Son, Goût, Odeur, Surface |
-| ⚫ | Gailletin | Chance, probabilité, temps, espace |
-
-
 ## Objets communs
 | Objet | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- | :--- |
