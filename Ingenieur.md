@@ -24,7 +24,7 @@ Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à s
 > Le Gailletin est encore incompris des fabricants. Ses effets sont aléatoires, inconstants et mal maîtrisés. Ce ne sont pas des objets illégaux, mais très peu de fabricants en font, car cela se retourne souvent contre eux.
 >  * Fabriquer un objet Nae à partir de Gailletin est plus compliqué et donne un malus de -1
 >  * La Fiabilité d'un objet fait avec un Gailletin est toujours baissée de 1 et les effets sont étranges
->  * Lorsque la Fiabilité est mise à l'épreuve, un échec a des conséquences imprévisibles et souvent inexplicables
+>  * Un échec en utilisant ce type d'objet a des conséquences imprévisibles et souvent inexplicables
 
 ## Atelier
 Tu possèdes un atelier à l'abri des regards indiscrets pour fabriquer/étudier des objets Nae. Tu as +1 quand tu y Inventes un Objet Nae.
