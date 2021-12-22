@@ -15,7 +15,6 @@
     * [Equipement](Character_Creation#5-équipement)
     * [Liens](Character_Creation#6-liens)
   * [Moves basiques](Basic_Moves)
-  * 
   * [Sorts](Sorts)
   * [Expérience](Experience)
 
