@@ -47,14 +47,6 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Précipice Express | 🔴 | équipé d'un moteur Nae, motorisé | 5 |
 
 ## Objets et outils communs
-| Couleur | Nom | Influence |
-| :--- | :--- | :--- |
-| 🔵 | Goutte | Vitesse, Accélération, Gravité |
-| 🟢 | Bourgeon | Structure, Densité, Magnétisme |
-| 🔴 | Escarbille | Energie, Electricité, Chaleur |
-| ⚪ | Ecume | Optique, Son, Goût, Odeur, Surface |
-| ⚫ | Gailletin | Chance, probabilité, temps, espace |
-
 | Objet | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- | :--- |
 | Moteur Nae | 🔴 | multiplie l'énergie dégagée par le charbon pour plus de puissance et moins de consommation | 5 |
