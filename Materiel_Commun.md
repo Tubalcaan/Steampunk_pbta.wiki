@@ -1,6 +1,6 @@
 # Matériel commun
 
-Tous les objets et services communs ont le marqueur -1 RIC
+Tous les objets et services communs ont le marqueur RIC -1
 * de quoi vivre simplement une journée
 * un bon repas
 * un vêtement simple
@@ -11,7 +11,6 @@ Un objet fabriqué sur mesure a un RIC augmenté de 1.
 La réparation d'un objet est le prix de l'objet -1
 
 ## Armes
-
 RIC -1
 | Objet | Marqueurs |
 | :--- | :--- |
