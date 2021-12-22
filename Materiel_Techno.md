@@ -33,12 +33,11 @@
 +2 RIC
 | Objet | Marqueurs |
 | :--- | :--- |
-| Motocyclette | requiert |
-| Guimbarde | requiert |
+| Guimbarde | requiert, motorisé |
 
 +3 RIC
 | Objet | Marqueurs |
 | :--- | :--- |
-| Dirigeable | requiert |
+| Dirigeable | requiert, motorisé |
 
 ## Outils
