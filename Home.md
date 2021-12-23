@@ -5,7 +5,9 @@
 # Le jeu
 * [Histoire](Game)
 * [Système](System)
+* [La société](Societe)
 * [Précipice](Precipice)
+* [Ailleurs](Ailleurs]
 
 # Personnages
 [Création de personnages](Character_Creation)
