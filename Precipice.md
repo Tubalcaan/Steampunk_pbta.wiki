@@ -14,3 +14,7 @@ Sur les parties les plus en hauteurs, les Nobles séjournent, dans des grandes m
 En bas vivent les Bougres, soit dans des petites maisons, soit à l'intérieur de la colline, soit à l'extérieur de Précipice.
 
 Il y a aux alentours de 300 000 personnes à Précipice
+
+* Citadelle
+* Port fluvial
+* Jardins
