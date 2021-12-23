@@ -2,7 +2,7 @@
 
 De manière générale, un objet Nae mineur a une RIC supérieure de 1 au même objet classique.
 
-Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le MC. Seule restriction, pour les objets à base de Gailletin, c'est le MC qui choisit l'effet.
+Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le MC. Seule restriction, pour les objets à base de Gailletin, c'est le MC qui a le dernier mot sur l'effet précis.
 
 ## Armes
 ### Mêlée
