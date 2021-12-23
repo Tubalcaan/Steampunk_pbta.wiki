@@ -1,6 +1,5 @@
 Les Moves sont les actions que peuvent faire les PJs.
 
-
 [Sortir la lame](#sortir-la-lame-cel)  
 [Balancer un projectile](#balancer-un-projectile-cel)  
 [Advienne que pourra](#advienne-que-pourra)  
@@ -8,7 +7,7 @@ Les Moves sont les actions que peuvent faire les PJs.
 [Négocier](#négocier-tem)  
 [Gamberger](#gamberger-esp)  
 [En imposer](#en-imposer)  
-[Faire le point](#faire-le-point-esp)  
+[Révéler](#révéler-esp)  
 [Enquêter](#enquêter-esp)  
 [Lire l'attitude](#lire-lattitude-tem)  
 [Acheter](#acheter)  
@@ -23,19 +22,19 @@ Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou qu
 
 > Sortir la lame sert lorsqu’on attaque un ennemi sur ses gardes, c’est tout. Si l’ennemi ne s’attend pas à ton attaque, s’il ne sait pas que tu es là, ou alors s’il est entravé ou sans défense, il ne faut pas utiliser cette action. Tu infligeras tes dommages d’office ou tu l'élimineras aussitôt selon la situation. Comme ça, directement.
 
-> La contre-attaque de l’ennemi peut être n’importe quelle action du MJ en rapport avec l’adversaire.
+> La contre-attaque de l’ennemi peut être n’importe quelle action du MC en rapport avec l’adversaire.
 
 # Balancer un projectile (CEL)
 Quand tu vises ou attaques un ennemi à distance, lance CEL
 * Sur 10+, c’est un coup au but, inflige tes dommages
 * Sur 7-9, inflige tes dommages et choisis une option :
-  * Tu t'exposes au danger pour tirer (au choix du MJ).
+  * Tu t'exposes au danger pour tirer (au choix du MC).
   * Tu tires au jugé : -1d6 dégâts.
   * Tu dois t'y reprendre à plusieurs fois : épuise 1 munition.
 
 > Balancer un projectile correspond à une séquence de tir complète, à savoir, préparer une arme de jet ou de lancer, viser puis tirer. L’avantage d’utiliser une arme à distance, c’est que l’attaquant est moins susceptible de prendre des coups en retour. Évidemment, il faut quand même avoir une ligne de tir et des munitions.
 
-> Sur un 7-9, il faut lire « danger » au sens large. Cela peut être une chute ou se trouver sur la trajectoire d’une épée ou encore révéler sa cachette à ses ennemis. Quoi qu’il en soit, ce danger est imminent et obligera toujours le MJ à demander : « Que fais-tu ? ». Assez souvent, cela t'amènera à défier le danger pour l’éviter.
+> Sur un 7-9, il faut lire « danger » au sens large. Cela peut être une chute ou se trouver sur la trajectoire d’une épée ou encore révéler sa cachette à ses ennemis. Quoi qu’il en soit, ce danger est imminent et obligera toujours le MC à demander : « Que fais-tu ? ». Assez souvent, cela t'amènera à défier le danger pour l’éviter.
 
 > Si tu lances quelque chose qui n’a pas de munitions (peut-être as-tu une action qui te permet de lancer ton bouclier), tu ne peux pas choisir d’en effacer une. Dans ce cas tu n’as accès qu’aux deux autres options.
 
@@ -50,14 +49,14 @@ DES si tu prends le danger de plein fouet et alea jacta est
 
 
 * Sur 10+ tu parviens à tes fins sans subir le danger
-* Sur 7-9 tu trébuches, hésites ou flanches : le MJ te présente une situation qui empire, un marché pénible ou un choix désagréable
+* Sur 7-9 tu trébuches, hésites ou flanches : le MC te présente une situation qui empire, un marché pénible ou un choix désagréable
 
 > Tu te dis Advienne que pourra lorsque tu fais quelque chose face à un péril imminent. Cela ressemble à une action fourre-tout et ça l’est ! Cette action est faite pour les situations où tu sens bien qu’il faut jeter les dés mais où aucune autre action ne paraît correspondre.
 Elle s’applique également lorsque tu effectues une autre action en dépit de risques non prévus par cette action.  
 Par risques, il faut comprendre ici toute chose qui nécessite de la résistance, de la concentration ou de l’équilibre.
-Cette action est généralement sollicitée par le MJ qui te dira en quoi consiste le danger au moment où tu accomplis l’action.
+Cette action est généralement sollicitée par le MC qui te dira en quoi consiste le danger au moment où tu accomplis l’action.
 
-> Attention, en utilisant DES, le PJ s'expose à des risques plus graves qu'avec les autres attributs. En effet, il compte sur son destin pour réussir. Le MJ en profitera pour corser l'histoire.
+> Attention, en utilisant DES, le PJ s'expose à des risques plus graves qu'avec les autres attributs. En effet, il compte sur son destin pour réussir. Le MC en profitera pour corser l'histoire.
 
 # Aider ou interférer
 Quand tu aides ou gênes quelqu’un avec qui tu as un lien, décris la manière de t'y prendre et lance...
@@ -90,16 +89,16 @@ Notez bien que vous n’avez pas réellement besoin de tenir votre promesse. Que
 
 # Gamberger (ESP)
 Quand tu fais appel à ton savoir concernant quelque chose, lance ESP
-* Sur 10+, le MJ te dira quelque chose d’intéressant et d’utile à ce sujet
-* Sur 7-9, le MJ t'indiquera juste quelque chose d’intéressant ; à toi de le rendre utile. Le MJ peut te demander « comment le sais-tu ? ». Dis-lui tout de suite la vérité
+* Sur 10+, le MC te dira quelque chose d’intéressant et d’utile à ce sujet
+* Sur 7-9, le MC t'indiquera juste quelque chose d’intéressant ; à toi de le rendre utile. Le MC peut te demander « comment le sais-tu ? ». Dis-lui tout de suite la vérité
 
 > Tu gamberges à chaque fois que tu cherches à te rappeler d’informations ou de faits à propos de quelque chose.
 Tu obtiens des connaissances comme si tu avais consulté un bestiaire, un guide de voyage, voire une bibliothèque. Tu obtiens des faits sur le sujet.
 
-> Sur un 10 + le MJ va t'indiquer comment ces faits peuvent être immédiatement utiles alors que sur un 7-9 il se contentera juste de te les révéler.
-Sur un échec, l’action du MJ prendra souvent compte du temps que tu as passé à réfléchir. C’est aussi une belle occasion de révéler une vérité indésirable.
+> Sur un 10 + le MC va t'indiquer comment ces faits peuvent être immédiatement utiles alors que sur un 7-9 il se contentera juste de te les révéler.
+Sur un échec, l’action du MC prendra souvent compte du temps que tu as passé à réfléchir. C’est aussi une belle occasion de révéler une vérité indésirable.
 
-> Juste au cas où cela ne serait pas clair, les réponses sont toujours vraies, même si le MJ a dû les improviser sur le moment.
+> Juste au cas où cela ne serait pas clair, les réponses sont toujours vraies, même si le MC a dû les improviser sur le moment.
 
 > Pour rappel, si un joueur sait quelque chose et que ça se tient au niveau de l'histoire, on considère que le PJ le sait aussi, pas besoin de gamberger.
 
@@ -114,13 +113,13 @@ ESP si tu le fais par l'intelligence en montrant que tu es intellectuellement su
 * Sur 10+, tu auras montré que c'est toi le boss. Ton audience suivra tes idées dans le domaine dans lequel tu as prouvé ta valeur
 * Sur 7-9, ton audience sera captée, mais certains esprits forts demanderont à être convaincus
 
-> Sur 7-9, les protagonistes les plus insignifiants seront acquis à ta cause, mais les autres voudront de nouveau te mettre à l'épreuve pour se rallier à toi. Certains peuvent demander à en voir davantage ou bien pourront même te défier dans le domaine que tu as choisi. Si tu n'arrives pas à convaincre, les choses peuvent dégénérer. Le MJ se chargera de te faire savoir ce qu'il se passe.
+> Sur 7-9, les protagonistes les plus insignifiants seront acquis à ta cause, mais les autres voudront de nouveau te mettre à l'épreuve pour se rallier à toi. Certains peuvent demander à en voir davantage ou bien pourront même te défier dans le domaine que tu as choisi. Si tu n'arrives pas à convaincre, les choses peuvent dégénérer. Le MC se chargera de te faire savoir ce qu'il se passe.
 
-# Faire le point (ESP)
-Quand tu observes une situation dans son ensemble, contexte, lieu, personnes, relations entre différentes choses ou protagonistes, lance TEM
+# Révéler (ESP)
+Quand tu observes une situation ou une personne, lance ESP
 
-* Sur 10+, pose 3 questions de la liste au MJ
-* Sur 7-9, pose 1 question de la liste au MJ
+* Sur 10+, pose 3 questions de la liste au MC
+* Sur 7-9, pose 1 question de la liste au MC
 
 Tu as +1 sur ta prochaine action en relation avec les réponses que tu as obtenues
 * Que s'est-il passé ici récemment ?
@@ -129,17 +128,11 @@ Tu as +1 sur ta prochaine action en relation avec les réponses que tu as obtenu
 * Qu'est-ce qui pourrait m’être utile ou précieux ?
 * Qui est vraiment maître de la situation ?
 * Qu'est-ce qui n’est pas ce qu’il paraît être ?
-* Qu'est ce que je ne devrais pas faire ?
 
-> Faire le point demande à passer du temps à analyser ce sur quoi on fait le point.
-Si c'est une situation, il faut rassembler les éléments connus. Si c'est un lieu, il faut l'observer et pas juste jeter un coup d'oeil. Si c'est une personne, il faut l'observer voire interagir avec elle.
+> Les réponses que tu obtiens sont toujours franches, même si le MC doit les improviser sur le moment. Une fois la réponse obtenue, elle est gravée dans le marbre.
 
-> Les réponses que tu obtiens sont toujours franches, même si le MJ doit les improviser sur le moment. Une fois la réponse obtenue, elle est gravée dans le marbre.
-
-> À moins que le texte d’une action n’indique le contraire, les joueurs ne peuvent poser des questions qu’à partir de la liste. Si un joueur pose une question qui ne se trouve pas dans la liste, le MJ peut soit lui dire d’essayer de nouveau, soit répondre à une question de la liste qui semble équivalente.  
-Bien sûr, certaines questions peuvent avoir une réponse négative, c’est possible. Si vraiment il n’y a rien d’utile ou de précieux ici, le MJ répondra sans doute à cette question en disant « Rien, désolé. »
-
-> Evidemment, c'est toujours mieux si les joueurs arrivent à comprendre tout d'eux-mêmes...
+> À moins que le texte d’une action n’indique le contraire, les joueurs ne peuvent poser des questions qu’à partir de la liste. Si un joueur pose une question qui ne se trouve pas dans la liste, le MC peut soit lui dire d’essayer de nouveau, soit répondre à une question de la liste qui semble équivalente.  
+Bien sûr, certaines questions peuvent avoir une réponse négative, c’est possible. Si vraiment il n’y a rien d’utile ou de précieux ici, le MC répondra sans doute à cette question en disant « Rien, désolé. »
 
 # Enquêter (ESP)
 Quand tu veux obtenir des informations ou des preuves tangibles sur un mystère, lance ESP
@@ -178,7 +171,7 @@ Quand tu vas acheter quelque chose de spécial, d'inhabituel ou de rare et que t
 
 # Abuser d’un Objet Nae
 Quand tu utilises de manière intensive un objet Nae, au-delà de son utilisation normale, soit en temps, soit en capacité ou bien si tu fais un échec en l'utilisant, jette 1d6. Si tu fais un résultat strictement supérieur à la Fiabilité de cet objet, choisis entre
-* Un Move du MJ
+* Un Move du MC
 * Une perte définitive de 1 de Fiabilité de cet Objet
 
 > un résultat de 6 sur le d6 est toujours un échec de Fiabilité
@@ -186,7 +179,7 @@ Quand tu utilises de manière intensive un objet Nae, au-delà de son utilisatio
 > Si tu Abuses d'un Objet Nae à cause d'un échec, les conséquences habituelles de l'échec se produisent aussi, bien sûr...
 
 # Dernier soupir (DES)
-Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l'autre côté. Le MJ te dira quoi. Lance DES
+Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l'autre côté. Le MC te dira quoi. Lance DES
 * Sur 10+, tu échappes à la mort. Dans un sale état mais toujours vivant
 * Sur 7-9, la Mort te propose un marché. Si ne l'acceptes pas, bye bye
 * Sur 6-, bye bye
