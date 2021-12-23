@@ -69,7 +69,7 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 | [Fouineur](Fouineur) | Un enquêteur chevronné, toujours au courant de ce qui se dit dans la rue |
 | [Mécano](Mecano) | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
 | [Sicaire](Sicaire) | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
-| ~~Elémentueur~~ | Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles (Chasseur élémentaire, Bestiaire élémentaire, Pour la cause, Spécialité élémentaire) |
+| ~~Elémentueur~~ | ~~Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles (Chasseur élémentaire, Bestiaire élémentaire, Pour la cause, Spécialité élémentaire)~~ |
 
 # 4. Richesse
 Il note ensuite son niveau de richesse.
