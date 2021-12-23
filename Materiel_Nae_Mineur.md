@@ -31,14 +31,6 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Fusil | longue, +4 dommages, recharge, 2 mains |
 | Fusil rotatif | longue, +6 dommages, 2 mains, maladroit, motorisé |
 
-| Couleur | Nom | Influence |
-| :--- | :--- | :--- |
-| 🔵 | Goutte | Vitesse, Accélération, Gravité |
-| 🟢 | Bourgeon | Structure, Densité, Magnétisme |
-| 🔴 | Escarbille | Energie, Electricité, Chaleur |
-| ⚪ | Ecume | Optique, Son, Goût, Odeur, Surface |
-| ⚫ | Gailletin | Chance, probabilité, temps, espace |
-
 | Objet | Pierre Nae | Effet | Fiabilité |
 | :--- | :--- | :--- | :--- |
 | Pistolet rétrécisseur | 🟢 | la cible matérielle garde son poids mais est 2 fois plus petite | 3 |
