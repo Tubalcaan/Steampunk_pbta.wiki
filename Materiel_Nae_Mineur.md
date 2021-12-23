@@ -69,4 +69,4 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | :--- | :--- | :--- | :--- |
 | Moteur Nae | 🔴 | multiplie l'énergie dégagée par le charbon pour plus de puissance et moins de consommation | 5 |
 | Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent, motorisé | 5 |
-| Sac aléatoire | ⚫ | une chance d'en sortir un objet utile | 3 |
+| Sac sans fond | ⚫ | quand tu as besoin d’un objet, lance DES. Sur 10+, tu as un objet utile. Sur 7-9, tu as autre chose | 3 |
