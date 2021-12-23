@@ -19,7 +19,7 @@ Choisis un élément qui sera ton élément favori.
 # Moves de rôle
 
 ## Logique
-Quand tu Enquêtes ou que tu Fais le point, tu as +1
+Quand tu _Enquêtes_ ou que tu _Révèles_, tu as +1
 
 ## Spécialité élémentaire
 Quand tu crées le personnage, choisis un élément qui sera ta spécialité.
