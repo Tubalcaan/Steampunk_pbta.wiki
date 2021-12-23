@@ -13,7 +13,6 @@ Leur but est de ramener les pierres Nae à la nature, pour rétablir la force pr
 | ⚪ | ESP | Air | Ecume | Optique, Son, Goût, Odeur, Surface |
 | ⚫ | DES | Ether | Gailletin | Chance, probabilité, temps, espace |
 
-
 # Air
 ## Oiseau trouble
 ## Brise asphyxiante
