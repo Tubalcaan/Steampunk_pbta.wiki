@@ -42,6 +42,8 @@
 # MC only
 [Pierres Nae](Pierres_Nae_MC)
 
+[Les élémentaires](Elementaires_MC)
+
 [Ambiance](Ambiance)
 
 [Background](Background)
