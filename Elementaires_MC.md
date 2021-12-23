@@ -6,6 +6,7 @@ Elles sont parfois seulement sauvages, d’autres fois intelligentes, mais sont 
 Leur but est de ramener les pierres Nae à la nature, pour rétablir la force primordiale.
 
 # Air
+Oiseau
 
 # Terre
 
