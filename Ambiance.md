@@ -6,3 +6,7 @@ Ils devront faire face à différents problèmes
 - Les héritiers des mages qui ont causé le cataclysme et qui veulent de nouveau tenter de prendre le pouvoir
 - Les adversaires de ces mages, qui veulent éviter un nouveau cataclysme et qui sont pour une plus grande égalité
 - Comprendre que ce sont les pierres de Nae qui sont à l’origine des attaques
+
+Les PJs peuvent sortir de la ville et aller loin. Ils peuvent découvrir de vraies merveilles, fabriquées par l'homme ou bien naturelles.
+- anciennes cités perdues
+- miracles élémentaires
