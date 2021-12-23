@@ -13,4 +13,4 @@ Leur but est de ramener les pierres Nae à la nature, pour rétablir la force pr
 
 # Eau
 
-# Destin
+# Ether
