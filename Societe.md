@@ -1,0 +1,12 @@
+Décrire la vie au quotidien
+- niveau technologique
+  - modes de déplacement : chevaux, véhicules, aérien, train, etc.
+  - communications ?
+- culture
+  - mode de vie Noble : bals, influence
+  - mode de vie Bougre : communauté, mafia, pauvreté
+  - magiciens
+  - ingénieurs stars
+- justice : duels ?
+- style d'administration
+- les élémentaires
