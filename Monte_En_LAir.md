@@ -6,7 +6,7 @@ Blabla de présentation
 Choisis un prénom. Choisis aussi un nom de famille ou un surnom
 
 # Aspect
-Choisissez un de chaque :
+Choisis un de chaque :
 * Regard mobile, regard en biais, regard rassurant
 * Encapuchonné, cheveux en pétard, cheveux en brosse
 * Habits sombres, vêtements chics, vêtements ordinaires
