@@ -4,6 +4,16 @@ Blabla de présentation
 
 L'Enchanteur est en accord avec la nature et c'est de là qu'il tire ses capacités. Il sait la respecter et utilise les énergies élémentaires sans contrainte.
 
+# Nom
+Choisis un prénom. Choisis aussi un nom de famille ou un surnom
+
+# Aspect
+Choisis un de chaque :
+* Regard sage, yeux sauvages, regard perçant
+* Capuchon de fourrure, cheveux en bataille, tresses
+* Cape, vêtements de daim confortables, robe colorée
+* Corps souple, allure sauvage, corps sec
+
 # Richesse
 Tu as +0
 
@@ -56,6 +66,10 @@ Quand tu fais souhaites que les forces du Feu, de l'Eau, de la Terre ou de l'Air
 # Equipement de départ
 
 # Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+* __________ ne respecte pas la nature, par conséquent, je ne le respecte pas non plus.
+* __________ ne comprend pas les forces qui nous entourent ; je me dois de lui apprendre.
+* __________ me doit un service en retour de mon aide.
 
 # Moves avancés
 Changeforme ? Transformation en élément ? Au moins partie du corps ?
