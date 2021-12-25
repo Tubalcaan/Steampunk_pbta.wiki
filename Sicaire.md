@@ -67,8 +67,6 @@ Quand tu attaques un ennemi sans défense ou par surprise avec une arme de mêl�
   * Tu obtiens un avantage de +1 à suivre pour un allié ou toi-même pour la durée du combat
   * Tu réduis son armure de 1
 
-# Equipement de départ
-
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 * __________ n'a pas le courage d'aller jusqu'au bout ; il va falloir qu'il apprenne.
