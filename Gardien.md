@@ -2,6 +2,16 @@
 
 Blabla de présentation
 
+# Nom
+Choisis un prénom et un nom de famille
+
+# Aspect
+Choisissez un de chaque :
+- Regard dur, regard bienveillant, yeux impatients
+- Coupe militaire, cheveux hirsutes, casque usé
+- Peau calleuse, peau bronzée, cicatrices
+- Costaud, corps souple, corps abîmé
+
 # Richesse
 Tu as +0
 
@@ -52,3 +62,9 @@ Quand tu infliges des dommages, ajoute +1d4 dommages
 # Equipement de départ
 
 # Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+- __________ me doit la vie qu’il l’admette ou pas.
+- J'ai juré de protéger __________.
+- __________ est un mollasson, mais je vais en faire un dur à cuire, comme moi.
+- __________ est dans des affaires louches.
+
