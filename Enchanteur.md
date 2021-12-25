@@ -63,8 +63,6 @@ Quand tu fais souhaites que les forces du Feu, de l'Eau, de la Terre ou de l'Air
 > * Percevoir
 >   * Détecter et localiser un incendie, un cours d'eau, etc.
 
-# Equipement de départ
-
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 * __________ ne respecte pas la nature, par conséquent, je ne le respecte pas non plus.
