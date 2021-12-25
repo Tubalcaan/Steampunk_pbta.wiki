@@ -2,6 +2,16 @@
 
 Blabla de présentation
 
+# Nom
+Choisis un prénom. Choisis aussi un nom de famille ou un surnom
+
+# Aspect
+Choisis un de chaque :
+* Regard scrutateur, regard accusateur, regard malin
+* Cheveux gras, cheveux en pétard, coiffure de dandy
+* Habits sombres, vêtements tape-à-l'oeil, vêtements pratiques
+* Stature imposante, maigrelet, rondelet
+
 # Richesse
 Tu as +0
 
@@ -31,3 +41,7 @@ Quand tu veux connaître les rumeurs et les ragots actuels concernant un milieu,
 # Equipement de départ
 
 # Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+* J'ai des informations compromettantes sur __________.
+* __________ cherche la vérité et n'a pas peur de la divulguer ; j'apprécie son comportement
+* __________ couvre mes arrières au cas où.
