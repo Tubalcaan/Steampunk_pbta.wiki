@@ -7,7 +7,7 @@ La magie est basé sur la force du mage pour faire plier à sa volonté les forc
 Choisis un prénom et un nom de famille
 
 # Aspect
-Choisissez un de chaque :
+Choisis un de chaque :
 - Yeux interrogateurs, yeux perçants, regard hautain
 - Coiffure apprêtée, cheveux longs, capuche de cuir
 - Vêtements passe-partout, vêtements élégants, vêtements étranges
