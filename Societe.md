@@ -1,12 +1,40 @@
+# Les castes
+Chaque membre de la société naît Noble ou Bougre.
+
+La Noblesse se transmet par le sang. Les bâtards sont mal vus et peuvent être éliminés si besoin.
+
+Un Bougre ne pourra jamais devenir officiellement un Noble. Certains Bougres peuvent obtenir des richesses (commerces, argent, titre de propriétés), mais ne peuvent pas entre dans la classe dirigeante.
+
+## Les Nobles
+La Noblesse est la classe dirigeante. Les principales corporations appartiennent à des familles majeures ou à des associations de familles mineures.
+
+La vie d'un Noble est généralement partagée entre ses activités familiales professionnelles, des luttes d'influence et des bals organisés afin de sceller des accords.
+
+## Les Bougres
+Les Bougres sont soit au service direct de la Noblesse, employés de maison ou d'une corporation, soit indépendants, mais ils paient un impôt.
+
+Leur quotidien est épuisant et il est très difficile d'arriver à monter dans la communauté Bougre. La communauté est la proie de la pauvreté, de la fin, et de la menace constante des différentes mafias.
+
+Les relations entre Nobles et Bougres sont majoritairement professionnelles. Il n'est pas interdit à un Noble de se lier d'amitié avec un Bougre. Une relation amoureuse sera très mal vue, surtout pour des membres des familles majeures.
+
+# La justice
+La justice est appliquée dans les tribunaux. Les familles nobles ont très souvent à leur services des juristes et avocats. Les Bougres, eux, sont jugés de manière plus expéditive. Les preuves les plus évidentes sont souvent les meilleures, si l'on met à part les juges corrompus.
+
+Un Bougre, même riche et influent, a peu de chances de gagner un procès contre un Noble, même de basse ascendance.
+
+A ceci s'ajoute l'utilisation du duel, en quasi-totalité par les Nobles.
+
+
+
 Décrire la vie au quotidien
 - niveau technologique
   - modes de déplacement : chevaux, véhicules, aérien, train, etc.
   - communications ?
 - culture
-  - mode de vie Noble : bals, influence
-  - mode de vie Bougre : communauté, mafia, pauvreté
   - magiciens
   - ingénieurs stars
-- justice : duels ?
 - style d'administration
 - les élémentaires
+
+# Le conseil de Précipice
+Précipice est dirigée par 
