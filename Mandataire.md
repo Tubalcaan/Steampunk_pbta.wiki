@@ -6,7 +6,7 @@ Blabla de présentation
 Choisis un prénom et un nom de famille
 
 # Aspect
-Choisissez un de chaque :
+Choisis un de chaque :
 - Regard aimable, regard austère, yeux profonds
 - Cheveux bouclés, chevelure étrange, chauve
 - Vêtements drapés, vêtements ostentatoires, costume simple
