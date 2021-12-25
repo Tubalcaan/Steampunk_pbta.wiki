@@ -49,8 +49,6 @@ Réparer c'est bien, mais encore faut-il avoir accès à du matériel. Quand tu 
   * l'objet est convoité par d'autres personnes
   * l'objet appartient à un PNJ important, et il n'est pas à vendre
 
-# Equipement de départ
-
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 * __________ est débrouillard, je vais le prendre sous mon aile.
