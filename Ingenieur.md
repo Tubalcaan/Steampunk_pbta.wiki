@@ -2,6 +2,16 @@
 
 Blabla de présentation
 
+# Nom
+Choisis un prénom et un nom de famille
+
+# Aspect
+Choisissez un de chaque :
+- Regard absent, regard ardent, regard joyeux
+- Coiffure sophistiquée, chauve, casquette
+- Uniforme immaculé, bleu de travail, vêtements rapiécés
+- Trapu, bien nourri, maigre
+
 # Richesse
 Tu as +1
 
@@ -50,6 +60,10 @@ Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconn
 Tu as un objet Nae
 
 # Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+- __________ et moi sommes en affaires ; je dois l'impressionner.
+- __________ ne m'inspire pas confiance.
+- __________ sait des choses compromettantes sur moi.
 
 # Moves avancés
 ## Inventer un objet Nae majeur (ESP)
