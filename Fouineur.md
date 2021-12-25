@@ -37,9 +37,6 @@ Quand tu veux connaître les rumeurs et les ragots actuels concernant un milieu,
 > Plus la communauté sur laquelle tu veux des rumeurs est précise, plus les rumeurs seront elles aussi précises et sûres
 > Il se peut qu'il n'y ait aucune rumeur concernant ta recherche. Le MC te le fera savoir
 
-
-# Equipement de départ
-
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 * J'ai des informations compromettantes sur __________.
