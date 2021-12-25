@@ -62,8 +62,6 @@ ESP pour un sort d'Air
 
 [Liste des Sorts](Sorts)
 
-# Equipement de départ
-
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 - __________ me trouve inutile et dépassé ; je vais lui montrer qu'il a tort
