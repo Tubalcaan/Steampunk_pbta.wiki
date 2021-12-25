@@ -59,8 +59,6 @@ Quand tu infliges des dommages, ajoute +1d4 dommages
 
 > Ces dommages supplémentaires sont appliqués quelque soit le type d'arme que tu utilises. Tu as été entraîné, par de bons profs.
 
-# Equipement de départ
-
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 - __________ me doit la vie qu’il l’admette ou pas.
