@@ -38,8 +38,6 @@ Aussi longtemps que tu combats cet adversaire, tu peux dépenser 1
   * +2 dommages contre cet adversaire
   * -2 dommages de cet adversaire
 
-# Equipement de départ
-
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 - Je me fais du souci quant à la capacité de __________ à tenir en cas de problème.
