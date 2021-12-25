@@ -2,6 +2,16 @@
 
 Blabla de présentation
 
+# Nom
+Choisis un prénom. Choisis aussi un nom de famille ou un surnom
+
+# Aspect
+Choisissez un de chaque :
+* Regard mobile, regard en biais, regard rassurant
+* Encapuchonné, cheveux en pétard, cheveux en brosse
+* Habits sombres, vêtements chics, vêtements ordinaires
+* Corps svelte, corps noueux, dégingandé
+
 # Richesse
 Tu as +0
 
@@ -39,3 +49,8 @@ Quand tu veux des renseignements illégaux ou faire jouer tes relations dans le 
 # Equipement de départ
 
 # Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+* J’ai volé quelque chose à __________.
+* __________ couvre mes arrières.
+* __________ connaît des détails compromettants sur moi.
+* Moi et __________ sommes tous les deux sur un « coup ».
