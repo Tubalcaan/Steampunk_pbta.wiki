@@ -56,9 +56,6 @@ Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconn
 
 > Sur 7-9, il faudra faire des recherches plus approfondies sur l'objet pour pouvoir supprimer les effets négatifs
 
-# Equipement de départ
-Tu as un objet Nae
-
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 - __________ et moi sommes en affaires ; je dois l'impressionner.
