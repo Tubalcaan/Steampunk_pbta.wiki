@@ -46,8 +46,6 @@ Quand tu veux des renseignements illégaux ou faire jouer tes relations dans le 
 * Sur 7-9, tu obtiens quelque chose d'approchant, mais pas tout-à-fait ce que tu voulais. Un renseignement à la véracité douteuse, le bras droit plutôt que le chef de gang, etc.
 * Sur 6-, tu te grilles pour un temps, les gens te trouvent un peu trop fouineur à leur goût
 
-# Equipement de départ
-
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 * J’ai volé quelque chose à __________.
