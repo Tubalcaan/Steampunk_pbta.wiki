@@ -6,7 +6,7 @@ Blabla de présentation
 Choisis un prénom et un nom de famille
 
 # Aspect
-Choisissez un de chaque :
+Choisis un de chaque :
 - Regard dur, regard bienveillant, yeux impatients
 - Coupe militaire, cheveux hirsutes, casque usé
 - Peau calleuse, peau bronzée, cicatrices
