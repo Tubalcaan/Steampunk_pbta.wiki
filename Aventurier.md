@@ -6,7 +6,7 @@ Blabla de présentation
 Choisis un prénom et un nom de famille
 
 # Aspect
-Choisissez un de chaque :
+Choisis un de chaque :
 - Regard séducteur, regard dédaigneux, regard protecteur
 - Coiffure exotique, coiffure sage, chapeau
 - Poilu, peau bronzée, cicatrices
