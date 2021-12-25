@@ -3,6 +3,16 @@
 Blabla de présentation
 La magie est basé sur la force du mage pour faire plier à sa volonté les forces élémentaires. Pour cela, il doit apprendre des sorts, qui sont en fait des moyens de forcer la nature sans qu'elle puisse se rebeller et demander contrepartie.
 
+# Nom
+Choisis un prénom et un nom de famille
+
+# Aspect
+Choisissez un de chaque :
+- Yeux interrogateurs, yeux perçants, regard hautain
+- Coiffure apprêtée, cheveux longs, capuche de cuir
+- Vêtements passe-partout, vêtements élégants, vêtements étranges
+- Bien en chair, allure effrayante, maigre
+
 # Richesse
 Tu as +0
 
@@ -55,6 +65,10 @@ ESP pour un sort d'Air
 # Equipement de départ
 
 # Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+- __________ me trouve inutile et dépassé ; je vais lui montrer qu'il a tort
+- __________ me cache un secret important.
+- __________ manque cruellement de connaissances sur ce monde ; je vais lui apprendre tout ce que je pourrai.
 
 # Moves avancés
 ## Plus d'énergie
