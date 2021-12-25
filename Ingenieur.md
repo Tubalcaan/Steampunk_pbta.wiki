@@ -6,7 +6,7 @@ Blabla de présentation
 Choisis un prénom et un nom de famille
 
 # Aspect
-Choisissez un de chaque :
+Choisis un de chaque :
 - Regard absent, regard ardent, regard joyeux
 - Coiffure sophistiquée, chauve, casquette
 - Uniforme immaculé, bleu de travail, vêtements rapiécés
