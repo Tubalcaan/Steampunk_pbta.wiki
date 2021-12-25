@@ -2,6 +2,16 @@
 
 Blabla de présentation
 
+# Nom
+Choisis un prénom. Choisis aussi un nom de famille ou un surnom
+
+# Aspect
+Choisis un de chaque :
+* Yeux rieurs, regard froid, regard inquisiteur
+* Lunettes de travail, dégarni, chignon
+* Bleu de travail, plastron de cuir, vêtements simples
+* Bien nourri, squelettique, petit
+
 # Richesse
 Tu as +0
 
@@ -42,3 +52,7 @@ Réparer c'est bien, mais encore faut-il avoir accès à du matériel. Quand tu 
 # Equipement de départ
 
 # Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+* __________ est débrouillard, je vais le prendre sous mon aile.
+* __________ et moi, on est sur un coup.
+* __________ est moralement trop rigide pour moi, difficile de lui faire confiance.
