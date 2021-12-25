@@ -2,6 +2,16 @@
 
 Blabla de présentation
 
+# Nom
+Choisis un prénom. Choisis aussi un nom de famille ou un surnom
+
+# Aspect
+Choisis un de chaque :
+Regard scrutateur, regard assassin, Yeux de défi
+Encapuchonné, chauve, tresses
+Habits sombres, habits de cuir, cape longue
+Corps svelte, corps tatoué, corps musclé
+
 # Richesse
 Tu as +0
 
@@ -60,3 +70,7 @@ Quand tu attaques un ennemi sans défense ou par surprise avec une arme de mêl�
 # Equipement de départ
 
 # Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+* __________ n'a pas le courage d'aller jusqu'au bout ; il va falloir qu'il apprenne.
+* J'ai juré de protéger __________.
+* __________ ne sait pas qu'il y a un contrat sur un membre de sa famille.
