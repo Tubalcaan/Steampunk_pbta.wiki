@@ -2,6 +2,16 @@
 
 Blabla de présentation
 
+# Nom
+Choisis un prénom et un nom de famille
+
+# Aspect
+Choisissez un de chaque :
+- Regard aimable, regard austère, yeux profonds
+- Cheveux bouclés, chevelure étrange, chauve
+- Vêtements drapés, vêtements ostentatoires, costume simple
+- Athlétique, bedonnant, commun
+
 # Richesse
 Tu as +1
 
@@ -57,6 +67,10 @@ TEM si tu comptes sur leur loyauté naturelle envers toi et votre confiance mutu
 # Equipement de départ
 
 # Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+- __________ ne comprend rien aux rouages du pouvoir, un gagne petit.
+- J'ai sauvé __________ d'une situation désastreuse pour lui ou sa famille ; il me doit un sacré service.
+- __________ est très prometteur ; je peux en faire quelqu'un d'important.
 
 # Moves avancés
 
