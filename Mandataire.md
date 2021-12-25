@@ -64,8 +64,6 @@ TEM si tu comptes sur leur loyauté naturelle envers toi et votre confiance mutu
 
 > Les Moves du MC seront en rapport avec le type de mission que les Hommes de mains ont dû effectuer et de la manière dont tu les as recrutés
 
-# Equipement de départ
-
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 - __________ ne comprend rien aux rouages du pouvoir, un gagne petit.
