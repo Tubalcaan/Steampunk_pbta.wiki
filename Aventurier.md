@@ -2,6 +2,16 @@
 
 Blabla de présentation
 
+# Nom
+Choisis un prénom et un nom de famille
+
+# Aspect
+Choisissez un de chaque :
+- Regard séducteur, regard dédaigneux, regard protecteur
+- Coiffure exotique, coiffure sage, chapeau
+- Poilu, peau bronzée, cicatrices
+- Fin, trapu, sculptural
+
 # Richesse
 Tu as +1
 
@@ -31,3 +41,8 @@ Aussi longtemps que tu combats cet adversaire, tu peux dépenser 1
 # Equipement de départ
 
 # Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+- Je me fais du souci quant à la capacité de __________ à tenir en cas de problème.
+- Je suis secrètement jaloux de __________ ; ses exploits pourraient faire de l'ombre aux miens
+- __________ peut toujours compter sur moi.
+- __________ n'a pas confiance en moi, à juste titre.
