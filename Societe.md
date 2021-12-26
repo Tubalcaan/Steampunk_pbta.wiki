@@ -3,7 +3,7 @@ Chaque membre de la société naît Noble ou Bougre.
 
 La Noblesse se transmet par le sang. Les bâtards sont mal vus et peuvent être éliminés si besoin.
 
-Un Bougre ne pourra jamais devenir officiellement un Noble. Certains Bougres peuvent obtenir des richesses (commerces, argent, titre de propriétés), mais ne peuvent pas entre dans la classe dirigeante.
+Un Bougre ne pourra jamais devenir officiellement un Noble. Certains Bougres peuvent obtenir des richesses (commerces, argent, titre de propriétés), mais ne peuvent pas entrer dans la classe dirigeante.
 
 ## Les Nobles
 La Noblesse est la classe dirigeante. Les principales corporations appartiennent à des familles majeures ou à des associations de familles mineures.
