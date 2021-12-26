@@ -25,11 +25,6 @@ RIC +2
 | Plaques automobiles | 3 armure, porté, motorisé, lent |
 
 ## Véhicule
-RIC +1
-| Objet | Marqueurs |
-| :--- | :--- |
-| Cyclette | requiert |
-
 RIC +2
 | Objet | Marqueurs |
 | :--- | :--- |
