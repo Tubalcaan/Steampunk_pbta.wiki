@@ -48,13 +48,18 @@ Dirigeable à vapeur
 * Téléphone
 * Radio à faible distance
 
+# La magie
+## La Noblesse
+Les magiciens ont perdu de leur superbe depuis l'avènement des pierres Nae. Autrefois considérés comme spéciaux, parfois haïs d'être privilégiés, ils sont toujours respectés, mais ils ont perdu en influence. Les Nobles fortunés peuvent de plus en plus se passer d'eux. L'Académie élémentaire est toujours un lieu de grand savoir dédié à une certaine élite, mais avoir un Élémentaliste dans la famille devient moins intéressant que le dernier gadget à la mode.
+
+Contrairement à la magie, la possession d'objets Nae est soumise au niveau de richesse d'une personne, qui a fait que la Noblesse en use comme elle pourrait user de bijoux ou d'objets d'art. Posséder un objet Nae rare est devenu un signe de richesse et de pouvoir par excellence.
+
+## Les Bougres
+Les Enchanteurs sont tout de même toujours très utiles à la communauté Bougre, puisque la possession d'objets technologiques est plus rare.
+
+## Les ingénieurs
+Les fabricants d'objets Nae ont gagné en réputation et certains sont considérés comme de vrais artistes et non plus comme des artisans. Certains ingénieurs très en vue font le régal des participants à un bal, faisant des démonstrations (parfois risquées) de leurs dernières inventions.
+
 # A faire
-Décrire la vie au quotidien
-- culture
-  - magiciens
-  - ingénieurs stars
 - style d'administration
 - les élémentaires
-
-# Le conseil de Précipice
-Précipice est dirigée par 
