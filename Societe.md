@@ -10,10 +10,19 @@ La Noblesse est la classe dirigeante. Les principales corporations appartiennent
 
 La vie d'un Noble est généralement partagée entre ses activités familiales professionnelles, des luttes d'influence et des bals organisés afin de sceller des accords.
 
+### Les grandes familles
+- Pankhurst
+- Aldridge
+- Harteau
+- Devereaux
+- Valori
+- Neumann
+- Dahmer
+
 ## Les Bougres
 Les Bougres sont soit au service direct de la Noblesse, employés de maison ou d'une corporation, soit indépendants, mais ils paient un impôt.
 
-Leur quotidien est épuisant et il est très difficile d'arriver à monter dans la communauté Bougre. La communauté est la proie de la pauvreté, de la fin, et de la menace constante des différentes mafias.
+Leur quotidien est épuisant et il est très difficile d'arriver à monter dans la communauté Bougre. La communauté est la proie de la pauvreté, de la faim, et de la menace constante des différentes mafias.
 
 Les relations entre Nobles et Bougres sont majoritairement professionnelles. Il n'est pas interdit à un Noble de se lier d'amitié avec un Bougre. Une relation amoureuse sera très mal vue, surtout pour des membres des familles majeures.
 
@@ -24,12 +33,23 @@ Un Bougre, même riche et influent, a peu de chances de gagner un procès contre
 
 A ceci s'ajoute l'utilisation du duel, en quasi-totalité par les Nobles.
 
+# Technologie
+## Moyens de transport
+### Maritime
+Navires à vapeur, aussi bien sur mer que sur les cours d'eau
+### Terrestre
+* Chevaux pour les plus pauvres
+* Train à vapeur
+* Véhicules individuels à vapeur
+### Aérien
+Dirigeable à vapeur
+## Moyens de communication
+* Télégraphe
+* Téléphone
+* Radio à faible distance
 
-
+# A faire
 Décrire la vie au quotidien
-- niveau technologique
-  - modes de déplacement : chevaux, véhicules, aérien, train, etc.
-  - communications ?
 - culture
   - magiciens
   - ingénieurs stars
