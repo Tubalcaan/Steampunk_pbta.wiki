@@ -1,15 +1,4 @@
-Décrire rapidement les quartiers de Précipice
-* commerces
-* académie technologique
-* académie élémentaire
-* palais du conseil
-* port fluvial
-* jardins
-* basse ville
-* balcons / terrasses
-* maisons falaise
-* ponts
-
+# Généralités
 Précipice est une petite montagne d'environ 1km de hauteur, divisée en 2 parts inégales par les gorges d'un fleuve, qui la coupe en amont au nord-ouest vers l'aval au sud-est. Les gorges sont pratiquement des falaises. Le mont nord est le plus grand en surface, mais surplombe aussi le mont sud en hauteur. Une partie du mont sud voit donc rarement le soleil, car il est caché au lever et du mauvais côté au coucher.
 Des ponts joignent les 2 monts, certains longs de près de 200 mètres. A flanc de falaise, des nombreux balcons et terrasses ont été construits, pour profiter de la vue dégagée (pour les plus fortunés). De même, des devantures de maisons, taillées dans la roche, ne sont accessibles que par des rues à flanc de falaise.
 
@@ -24,5 +13,31 @@ En bas vivent les Bougres, soit dans des petites maisons, soit à l'intérieur d
 Il y a aux alentours de 300 000 personnes à Précipice
 
 # Le conseil de Précipice
-Précipice est dirigée par 
+Précipice est dirigée par un conseil composé de délégués des familles les plus influentes, du délégué de l'académie élémentaire, du délégué de l'académie technologique ainsi que du bas-mestre, le représentant Bougre.
 
+# Points d'intérêt
+## Haute ville
+- quartier des ingénieurs
+- quartier des artistes
+- quartier des commerces
+- académie technologique
+- académie élémentaire
+- palais du conseil
+- balcons / terrasses
+- ponts
+- jardins
+- maisons falaises
+
+## Basse ville
+- commerces
+- plaisirs
+- mercenaires
+- fermes
+- port fluvial de la Livine
+- ponts
+- cavernes (maisons taillées dans la pierre)
+
+# Circuler dans Précipice
+- ponts
+- traboules
+- ruelles sinueuses et pentues
