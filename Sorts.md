@@ -21,7 +21,14 @@ Protéger
 Percevoir
 
 # Marqueurs des sorts
-## Continu : le sort continue jusqu'à la fin de la scène, jusqu'au lancement d'un autre sort ou jusqu'à ce que le magicien le stoppe
+Continu : le sort continue jusqu'à la fin de la scène, jusqu'au lancement d'un autre sort ou jusqu'à ce que le magicien le stoppe
+
+divination: spells that reveal information
+enchantment: Spells that transform the target in some day or grant the caster mental/emotional power over another being
+evocation: Spells that manipulate energy or create "something" from nothing
+illusion: Spells that alter sensory perception or create false images, sounds, etc.
+necromancy: Spells that manipulate, create, or destroy life or life force
+summoning: Spell that instantly bring a creature or object to you
 
 # Liste idées
 * Armure élémentaire
@@ -31,6 +38,7 @@ Percevoir
 * Projectile
 * Divination (Eau)
 * Boule de feu
+* Arme enflammée
 ### Air
 * Déflagration
 * Propulsion / Saut
@@ -50,7 +58,6 @@ Percevoir
 * Air empoisonné
 * Nourriture/Eau purifiée
 * Soins
-* Arme enflammée
 * Arme élémentaire
 * Sanctuaire
 * Destruction de la lumière
