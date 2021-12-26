@@ -1,3 +1,23 @@
+# Marqueurs d'élémentaires
+## Marqueurs généraux
+* Fourbe : Il est dangereux au-delà du simple fracas des armes.
+* Organisé : Il dispose d’une structure de groupe qui favorise sa survie. Vaincre l’un d’entre eux provoque la colère des autres. L’un d’eux peut déclencher une alarme.
+* Intelligent : Il est suffisamment malin pour acquérir d’autres compétences. Le MC peut adapter l'élémentaire en ajoutant des marqueurs pour tenir compte d’une pratique spécifique, comme un mage ou un guerrier.
+* Furtif : Il peut éviter la détection et préfère attaquer par surprise.
+* Terrifiant : Sa présence et son apparence provoquent la peur.
+* Prudent : Il accorde plus de prix à la survie qu’à l’attaque.
+
+## Marqueurs d’organisations
+* Horde : Là où il y en a un, il y en a plus. Beaucoup plus.
+* Groupe : Habituellement rencontrés en petit nombre, 3-6 ou plus.
+* Solitaire : Il vit et se bat seul.
+
+## Marqueur de Taille
+* Minuscule : Il est très très petit
+* Petit : Il est de la taille d’un chient.
+* Grand : Il est beaucoup plus grand qu’un homme, à peu près aussi gros qu’une voiture.
+* Énorme : Il est gros comme une petite maison voire plus.
+
 # Les élémentaires
 Ce sont des créatures naturelles, qui sont là pour défendre les forces élémentaires et ramener l’équilibre.
 
