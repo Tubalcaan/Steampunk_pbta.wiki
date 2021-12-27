@@ -20,3 +20,5 @@ Les pierres Nae sont exploitées dans des mines. En dehors des risques communs d
 
 L'exploitation du Gailletin est règlementée car l'utilisation en est interdite. Tout gailletin découvert doit être détruit. Les pierres sont emmenées en mer sur la Livine et jetées au fond des océans. Bien sûr, un commerce illégal de cette pierre s'est créé.
 
+# Utilisation
+Les pierres Nae sont bien sûr utilisées pour leurs propriétés, mais elles peuvent aussi servir de bijoux ou de décoration. Il arrive même de voir un gailletin au cou de certaines Nobles...
