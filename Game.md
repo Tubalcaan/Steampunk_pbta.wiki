@@ -1,6 +1,6 @@
 La civilisation a découvert l'existence des pierres de Nae il y a une centaine d'années. A cette époque, la magie, réservée à quelques chanceux à la naissance, avait l’avantage sur la simple technologie.
 
-Il y a 50 ans, du jour au lendemain, la magie est devenue moins puissante. Les mages avaient perdu de leurs capacités, sans même savoir pourquoi. Certains prétendent avoir ressenti comme une onde de choc, d'autres assurent avoir vu des traînées multicolores dans le ciel. La seule chose certaine, c'est que la magie est depuis ce jour amoindrie.
+Il y a 50 ans, du jour au lendemain, la magie est devenue moins puissante. Les mages avaient perdu de leurs capacités, sans même savoir pourquoi. Certains prétendent avoir ressenti comme une onde de choc, d'autres assurent avoir vu des traînées multicolores dans le ciel. La seule chose certaine, c'est que la magie est depuis ce jour amoindrie. De nombreux magiciens ont senti dans leur propre corps comme un mal intense, qui les a changé à vie. Les nouveaux magiciens sont eux aussi affaiblis par rapport à ce qu'étaient les magiciens précédents. Cet événement a été nommé l'Agonie.
 
 D'abord considérées comme simples ornements, les pierres Nae ont été réellement révélées par les savants. Ils ont découvert que les pierres pouvaient être utilisées pour modifier les propriétés physiques des objets.
 
@@ -8,7 +8,7 @@ A partir de là, une nouvelle "magie" apparut. Une magie technologique, accessib
 
 Les Nobles se tournent désormais plus volontiers vers les ingénieurs que vers les mages, même si ceux-ci restent respectés. Quant aux Bougres,  ils continuent d'utiliser les talents des Enchanteurs, puisqu'ils ont moins accès à la technologie Nae.
 
-Depuis quelques années, des créatures étranges, les élémentaires, s'en prennent à l'homme. Toutes les villes et campagnes sont touchées. Des habitations sont détruites, des gens tués, des événements étranges se produisent. Les Gardiens de la ville protègent maintenant les gens contre les gens, mais aussi les gens contre les élémentaires.
+Quelques années après l'Agonie, des créatures étranges, les élémentaires, s'en sont prises à l'homme. Toutes les villes et campagnes sont touchées. Des habitations sont détruites, des gens tués, des événements étranges se produisent. Les Gardiens de la ville protègent maintenant les gens contre les gens, mais aussi les gens contre les élémentaires.
 
 Les aventures se passent principalement dans Précipice, une ville-colline gigantesque, mais les PJs peuvent sortir de la ville, se déplacer en campagne, rejoindre d'autres villes ou simplement explorer le monde.
 
