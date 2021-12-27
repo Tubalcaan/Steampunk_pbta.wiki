@@ -5,10 +5,10 @@ La taille de la pierre influe sur la puissance de l'effet. Mais cela dépend aus
 Il existe plusieurs types de pierres :
 | Couleur | Nom | Attribut | Elément | Influence |
 | :--- | :---  | :--- | :--- | :--- |
-| 🔵 | Goutte | CEL | Eau | Vitesse, Accélération, Gravité |
+| 🔵 | Goutte | CEL | Eau | Vitesse, Accélération, Gravité, Déplacement |
 | 🟢 | Bourgeon | SOL | Terre | Structure, Densité, Magnétisme, Dureté |
-| 🔴 | Escarbille | TEM | Feu | Energie, Electricité, Chaleur, Feu |
-| ⚪ | Ecume | ESP | Air | Optique, Son, Goût, Odeur, Surface |
+| 🔴 | Escarbille | TEM | Feu | Energie, Electricité, Chaleur, Lumière |
+| ⚪ | Ecume | ESP | Air | Optique, Son, Goût, Odeur, Toucher |
 | ⚫ | Gailletin | DES | Gailletin | Probabilité, Temps, Espace, Causalité |
 
 Il est donc possible, en partant d'un objet commun et d'une pierre Nae de taille adéquate, de fabriquer un objet Nae. [L'Ingénieur](Ingenieur) est notamment capable de cette prouesse.
