@@ -18,9 +18,11 @@ Liste des [sorts de Feu](Sorts_Feu)
 # Terre (SOL)
 Liste des [sorts de Terre](Sorts_Terre)
 
-
 # Eau (CEL)
 Liste des [sorts d'Eau](Sorts_Eau)
+
+# Ether (DES)
+Liste des [sorts d'Ether](Sorts_Ether)
 
 ***
 ***
