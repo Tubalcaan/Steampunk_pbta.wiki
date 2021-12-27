@@ -5,7 +5,7 @@ Pour choisir un sort d'un niveau supérieur, il faut avoir au moins 3 sorts du n
 * Expert
 * Maître
 
-### Marqueurs de sorts ?
+### Marqueurs de sorts
 - `Continu` : le sort continue jusqu'à la fin de la scène, jusqu'au lancement d'un autre sort ou jusqu'à ce que le magicien le stoppe
 - `Concentration` : le sort nécessite que l'Élémentaliste soit totalement concentré pour fonctionner et durer. Il peut simplement parler et faire un ou deux pas
 
