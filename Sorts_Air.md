@@ -1,92 +1,140 @@
-# Liste des sorts d'Air
-
-Créer
-* vent
-* tornade
-* illusion
-* son
-
-Détruire
-* Dépression
-
-Transformer
-* changer l'apparence d'un objet
-* changer la nature de l'air
-* contracter / dilater
-
-Déplacer
-* voler
-* sauter
-* bouger un objet
-
-Protéger
-* Mur d'air
-* Glyphe de protection
-* Silence
-
-Percevoir
-* Entendre de loin
-* Comprendre
-
-# Liste idées
-* Armure élémentaire (pas dans la nature de l'air d'être costaud)
-* Mur élémentaire (idem)
-* Détection élémentaire  
-* Vide élémentaire
-* Projectile
-* Déflagration
-* Propulsion / Saut
-* +1 CEL
-* Focus
-* Dépression (peut infliger des dommages)
-
+# Air (ESP)
 ## Novice
-* Illusion autour d'un objet / Ôter un objet de la vue
-* Illusion de son
-* Détecter mensonge / pensées superficielles
-* Air empoisonné
-* Nourriture/Eau purifiée
-* Soins
-* Arme enflammée
-* Arme élémentaire
-* Sanctuaire
-* Destruction de la lumière
-* Accélération des projectiles
-* Précision des projectiles
-* Dévier les projectiles non armes à feu
-* Avoir une ligne vers les objets cachés
-* Faire porter un son
-* Se faire comprendre d'un animal dans la limite de ses capacités
-* Enlever les effets mentaux simples
-* Rendre la voix plus impressionnante
-* Missile d'air
-* Vent porteur (transporter des trucs)
+### Détourner l'image
+_Continu_
+
+Tu rends un objet, qui peut être tenu dans la main, invisible pour tout le monde sauf toi.
+
+### Créer un son
+Tu crées un son illusoire, venant de la direction de ton choix. Ce son ne peut pas être assez fort pour blesser.
+
+### Détecter la dissimulation
+_Concentration_
+
+Tu vois des lignes magiques vers tous les objets volontairement dissimulés dans une pièce.
+
+### Empoisonner l'air
+Tu empoisonnes l'air environnant, qui fait vomir les personnes présentes. Selon le lieu, l'air peut stagner ou se dissiper rapidement.
+
+### Projeter l'air
+Tu peux créer une balle d'air durci sur une cible, qui touchera automatiquement et provoquera 2d4 dommages.
+
+### Transporter un son
+Tu peux envoyer un son ou un mot jusqu'à une personne à vue sans que personne d'autre ne puisse l'entendre.
+
+### Impressionner
+Tu rends ta voix plus impressionnante et sûre d'elle. Tu as +1 à suivre pour _En imposer_.
+
+### Accélérer un projectile
+Tu rends plus rapide un projectile à vue. Il inflige 1d4 dommages supplémentaires.
+
+### Guider un projectile
+Tu rends plus précis un projectile à vue. Celui qui _Balance un projectile_ a +1.
 
 ## Avancé
-* Calme (méditation) qui donne bonus pour actions positives
-* Vol pendant un temps court (et atterrissage en douceur)
-* Illusion de faux visage (?)
-* Bulle de silence
-* Apaiser une cible
-* Rendre un objet plus léger
+### Dévier un projectile
+Tu dévies un projectile (non arme à feu) à vue de sa trajectoire. La cible du projectile a +1 armure.
+
+### Détecter le mensonge
+_Concentration_
+
+Tu peux détecter, en écoutant une personne parler, si elle ment ou pas. Le MC te réponds sincèrement "oui" ou "non" à la question "cette personne ment-elle à l'instant ?"
+
+### Rendre léger un objet
+_Continu_
+
+Tu rends un objet plus léger, environ 1/10ème de son poids d'origine. Cet objet ne peut pas faire plus d'une centaine de kilos à la base.
+
+### Purifier l'air
+Tu peux rendre sain et respirable l'air d'une pièce.
+
+### Se transporter
+Tu peux flotter en l'air pendant une trentaine de secondes et te déplacer à ta guise dans toutes les directions.
+
+### Changer le goût ou l'odeur
+_Continu_
+
+Tu peux modifier le goût ou l'odeur d'un objet ou d'un produit, à ta guise.
+
+### Bulle de silence
+_Concentration_
+
+Tu peux supprimer tout son provenant d'une zone dans laquelle tu te trouves. Cette zone ne se déplace pas et peut contenir jusqu'à 3 personnes (dont toi).
+
+### Changer de visage
+_Continu_
+
+Tu peux donner l'illusion visuelle que les traits de ton visage sont différents. Tu ne peux pas imiter quelqu'un de précis.
+
+### Apaiser par la voix
+Tu peux rendre ta voix plus douce et y mettre les intonations qui permettent de calmer une personne. A moins que ta cible soit furieuse ou veuille ta mort, elle se calmera et prendre le temps de t'écouter.
 
 ## Expert
-* Purification (donne un bonus à certains lancers)
-* Devenir éthéré
-* Rendre un objet éthéré
-* Rendre incompréhensible une conversation entre 2 personnes
-* Gagner de l'armure
-* Empêcher une attaque à distance
-* Brouillard
-* Lames d'air
+### Rendre intangible
+_Continu_
+
+Tu rends un objet intangible et aussi léger que l'air. Cet objet ne peut pas être plus grand que toi.
+
+### Rendre cryptique
+_Concentration_
+
+Tu rends une conversation entre 2 personnes totalement incompréhensible pour toutes les autres.
+
+### Détourner un projectile
+_Concentration_
+
+Tu détournes un projectile à vue de sa trajectoire. Si une cible est proche de la cible d'origine, tu peux détourner le projectile sur cette nouvelle cible.
+
+### Emmurer d'air
+_Concentration_
+
+Tu peux entourer une cible d'un mur d'air infranchissable.
+
+### Créer du brouillard
+_Continu_
+
+Tu crées un brouillard épais qui obstrue la vue de n'importe qui qui s'y trouve (et qui base ses actions principalement sur la vision). Selon le contexte, le brouillard peut disparaître plus tôt que prévue (plein vent par ex).
+
+### Couper avec l'air
+Tu crées une lame d'air durci, qui coupe même le métal. Elle inflige 1d8 dommages et a le marqueur 10 Perforant.
+
+### Parler à un animal
+_Continu_
+
+Tu te fais comprendre d'un animal. Il n'obéira pas aveuglément à tes ordres mais vous pourrez avoir une conversation suivie, selon ses propres capacités.
 
 ## Maître
-* Super grosse illusion
-* Devenir invisible
-* Créer un faux petit objet fonctionnel
-* Alarme à créer sur une porte
-* Sensation liée à un objet
-* +1 au prochain lancer de ESP
-* Inverser / Contrer un sort déjà lancé
-* Envoyer sa voix très très loin
-* Rendre un bâtiment invisible
+### Se transformer
+_Continu_
+
+Tu peux te transformer en n'importe quelle créature, objet ou personne de ton choix, tant que la cible choisie n'est pas démesurément plus grande que toi. Tu peux ainsi prendre l'apparence, l'odeur, etc. d'un chat ou d'un ours, mais pas d'une maison. Tu n'acquiers pas les capacités de ta cible, ce n'est qu'une illusion. Parfaite, mais une illusion.
+
+### Se purifier
+_Continu, Concentration_
+
+Tu rentres dans un état second. Tu as +1 continu à tous tes lancers ESP.
+
+### Changer la réalité
+_Continu_
+
+Tu crées une illusion parfaite, qui ne peut être découverte que par la magie. Ta seule limite est la taille de l'illusion, à savoir la taille d'un château.
+
+### Rendre invisible
+_Continu_
+
+Tu rends un objet, pas plus gros qu'un château, totalement indétectable, sauf par la magie.
+
+### Parler au monde
+_Concentration_
+
+Il te suffit de chuchoter pour porter ta voix à une cible précise, quelque soit la distance qui vous sépare.
+
+### Apaiser le monde
+_Continu_
+
+Ta voix, d'aussi loin qu'elle porte, permet d'_Apaiser par la voix_.
+
+### Créer un objet
+_Continu_
+
+Tu crées un objet simple (couteau, crochets, chaise) fait d'air. Il est totalement fonctionnel.
