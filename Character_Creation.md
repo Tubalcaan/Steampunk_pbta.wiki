@@ -82,7 +82,7 @@ Un personnage peut s'acheter tout objet ou service d'un prix inférieur à sa RI
 > A moins d'emprunter à quelqu'un qui a la RIC nécessaire, tu ne peux rien t'offrir dont le prix est supérieur à ta RIC de 2 ou plus. (ta RIC de +0 ne te permet pas d'acheter un objet dont le prix est de +2 ou supérieur)
 
 # 5. Equipement
-Il note son équipement.
+Le PJ commence avec ce qu'il veut, dans la limite de sa RIC.
 
 # 6. Liens
 Il remplit les liens avec les autres PJs.
