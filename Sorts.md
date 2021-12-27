@@ -9,12 +9,6 @@ Pour choisir un sort d'un niveau supérieur, il faut avoir au moins 3 sorts du n
 - `Continu` : le sort continue jusqu'à la fin de la scène, jusqu'au lancement d'un autre sort ou jusqu'à ce que le magicien le stoppe
 - `Concentration` : le sort nécessite que l'Élémentaliste soit totalement concentré pour fonctionner et durer. Il peut simplement parler et faire un ou deux pas
 
-> divination: spells that reveal information
-> enchantment: Spells that transform the target in some day or grant the caster mental/emotional power over another being
-> evocation: Spells that manipulate energy or create "something" from nothing
-> illusion: Spells that alter sensory perception or create false images, sounds, etc.
-> summoning: Spell that instantly bring a creature or object to you
-
 # Air (ESP)
 ## Novice
 ### Détourner l'image
