@@ -65,7 +65,7 @@ Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
 | Rôle | Résumé |
 | :---     | :---    |
 | [Monte en l'air](Monte_En_LAir) | Un voleur, coureur de toits, qui s'invite n'importe où |
-| [Naturaliste](Enchanteur) | Un magicien généraliste en accord avec la nature |
+| [Naturaliste](Naturaliste) | Un magicien généraliste en accord avec la nature |
 | [Fouineur](Fouineur) | Un enquêteur chevronné, toujours au courant de ce qui se dit dans la rue |
 | [Mécano](Mecano) | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
 | [Sicaire](Sicaire) | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
