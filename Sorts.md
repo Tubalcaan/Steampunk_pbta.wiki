@@ -5,92 +5,88 @@ Pour choisir un sort d'un niveau supérieur, il faut avoir au moins 3 sorts du n
 * Expert
 * Maître
 
-[Sorts de Terre](Sorts_Terre)
+### Marqueurs de sorts ?
+- `Continu` : le sort continue jusqu'à la fin de la scène, jusqu'au lancement d'un autre sort ou jusqu'à ce que le magicien le stoppe
+- `Concentration` : le sort nécessite que l'Élémentaliste soit totalement concentré pour fonctionner et durer. Il peut simplement parler et faire un ou deux pas
 
-[Sorts d'Eau](Sorts_Eau)
+> divination: spells that reveal information
+> enchantment: Spells that transform the target in some day or grant the caster mental/emotional power over another being
+> evocation: Spells that manipulate energy or create "something" from nothing
+> illusion: Spells that alter sensory perception or create false images, sounds, etc.
+> summoning: Spell that instantly bring a creature or object to you
 
-[Sorts de Feu](Sorts_Feu)
-
-[Sorts d'Air](Sorts_Air)
-
-Créer  
-Détruire  
-Transformer  
-Déplacer  
-Protéger  
-Percevoir
-
-# Marqueurs des sorts
-Continu : le sort continue jusqu'à la fin de la scène, jusqu'au lancement d'un autre sort ou jusqu'à ce que le magicien le stoppe
-
-divination: spells that reveal information
-enchantment: Spells that transform the target in some day or grant the caster mental/emotional power over another being
-evocation: Spells that manipulate energy or create "something" from nothing
-illusion: Spells that alter sensory perception or create false images, sounds, etc.
-necromancy: Spells that manipulate, create, or destroy life or life force
-summoning: Spell that instantly bring a creature or object to you
-
-# Liste idées
-* Armure élémentaire
-* Mur élémentaire
-* Détection élémentaire  
-* Vide élémentaire
-* Projectile
-* Divination (Eau)
-* Boule de feu
-* Arme enflammée
-### Air
-* Déflagration
-* Propulsion / Saut
-* +1 CEL
-* Focus
-* Dépression (peut infliger des dommages)
-
+# Air (ESP)
 ## Novice
-### Terre (SOL)
+### Détourner l'image
+_Continu_
 
-### Feu (TEM)
+Tu rends un objet, qui peut être tenu dans la main, invisible pour tout le monde sauf toi.
 
-### Air (ESP)
-* Illusion autour d'un objet / Ôter un objet de la vue
-* Illusion de son
-* Détecter mensonge / pensées superficielles
-* Air empoisonné
-* Nourriture/Eau purifiée
-* Soins
-* Arme élémentaire
-* Sanctuaire
-* Destruction de la lumière
-* Accélération des projectiles
-* Précision des projectiles
-* Dévier les projectiles non armes à feu
-* Avoir une ligne vers les objets cachés
-* Faire porter un son
-* Se faire comprendre d'un animal dans la limite de ses capacités
-* Enlever les effets mentaux simples
-* Rendre la voix plus impressionnante
-* Missile d'air
-* Vent porteur (transporter des trucs)
+### Créer un son
+Tu crées un son illusoire, venant de la direction de ton choix. Ce son ne peut pas être assez fort pour blesser.
 
-### Eau (CEL)
+### Détecter la dissimulation
+_Concentration_
+
+Tu vois des lignes magiques vers tous les objets volontairement dissimulés dans une pièce.
+
+### Empoisonner l'air
+Tu empoisonnes l'air environnant, qui fait vomir les personnes présentes. Selon le lieu, l'air peut stagner ou se dissiper rapidement.
+
+### Projeter l'air
+Tu peux créer une balle d'air durci sur une cible, qui touchera automatiquement et provoquera 2d4 dommages.
+
+### Transporter un son
+Tu peux envoyer un son ou un mot jusqu'à une personne à vue sans que personne d'autre ne puisse l'entendre.
+
+### Impressionner
+Tu rends ta voix plus impressionnante et sûre d'elle. Tu as +1 à suivre pour _En imposer_.
+
+### Accélérer un projectile
+Tu rends plus rapide un projectile à vue. Il inflige 1d6 dommages supplémentaires.
+
+### Guider un projectile
+Tu rends plus précis un projectile à vue. Celui qui _Balance un projectile_ a +1.
 
 ## Avancé
-### Terre
-### Feu
-### Air
-* Calme (méditation) qui donne bonus pour actions positives
-* Vol pendant un temps court (et atterrissage en douceur)
-* Illusion de faux visage (?)
-* Bulle de silence
-* Apaiser une cible
-* Rendre un objet plus léger
+### Dévier un projectile
+Tu dévies un projectile à vue de sa trajectoire.
 
-### Eau
+### Détecter le mensonge
+_Concentration_
+
+Tu peux détecter, en écoutant une personne parler, si elle ment ou pas. Le MC te réponds sincèrement "oui" ou "non" à la question "cette personne ment-elle à l'instant ?"
+
+### Rendre léger un objet
+_Continu_
+
+Tu rends un objet plus léger, environ 1/10ème de son poids d'origine. Cet objet ne peut pas faire plus d'une centaine de kilos à la base.
+
+### Purifier l'air
+Tu peux rendre sain et respirable l'air d'une pièce.
+
+### Se transporter
+Tu peux flotter en l'air pendant une trentaine de secondes et te déplacer à ta guise dans toutes les directions.
+
+### Changer le goût ou l'odeur
+_Continu_
+
+Tu peux modifier le goût ou l'odeur d'un objet ou d'un produit, à ta guise.
+
+### Bulle de silence
+_Concentration_
+
+Tu peux supprimer tout son provenant d'une zone dans laquelle tu te trouves. Cette zone ne se déplace pas et peut contenir jusqu'à 3 personnes (dont toi).
+
+### Changer de visage
+_Continu_
+
+Tu peux donner l'illusion visuelle que les traits de ton visage sont différents. Tu ne peux pas imiter quelqu'un de précis.
+
+### Apaiser par la voix
+Tu peux rendre ta voix plus douce et y mettre les intonations qui permettent de calmer une personne. A moins que ta cible soit furieuse ou veuille ta mort, elle se calmera et prendre le temps de t'écouter.
 
 ## Expert
-### Terre
-### Feu
-### Air
 * Purification (donne un bonus à certains lancers)
 * Devenir éthéré
 * Rendre un objet éthéré
@@ -100,13 +96,24 @@ summoning: Spell that instantly bring a creature or object to you
 * Brouillard
 * Lames d'air
 
-### Eau
-* Vision en biais
+* Calme (méditation) qui donne bonus pour actions positives
+* Apaiser une cible
+
+* Nourriture/Eau purifiée
+* Soins
+* Arme élémentaire
+* Sanctuaire
+* Destruction de la lumière
+* Se faire comprendre d'un animal dans la limite de ses capacités
+* Enlever les effets mentaux simples
+* Vent porteur (transporter des trucs)
 
 ## Maître
-### Terre
-### Feu
-### Air
+### Se transformer
+_Continu_
+
+Tu peux te transformer en n'importe quelle créature, objet ou personne de ton choix, tant que la cible choisie n'est pas démesurément plus grande que toi. Tu peux ainsi prendre l'apparence, l'odeur, etc. d'un chat ou d'un ours, mais pas d'une maison. Tu n'acquiers pas les capacités de ta cible, ce n'est qu'une illusion. Parfaite, mais une illusion.
+
 * Super grosse illusion
 * Devenir invisible
 * Créer un faux petit objet fonctionnel
@@ -117,4 +124,21 @@ summoning: Spell that instantly bring a creature or object to you
 * Envoyer sa voix très très loin
 * Rendre un bâtiment invisible
 
+***
+***
+***
+# Novice
+## Terre (SOL)
+## Feu (TEM)
+### Eau (CEL)
+
+## Expert
+### Terre
+### Feu
+### Eau
+* Vision en biais
+
+## Maître
+### Terre
+### Feu
 ### Eau
