@@ -50,7 +50,7 @@ Quand tu souhaites comprendre le fonctionnement de la communauté Bougre et l'ut
 # 3. Rôle
 Il choisit ensuite son rôle parmi ceux accessibles à son rang et note ses Moves de rôle.
 
-Il peut aussi consulter la liste des [Moves basiques](Basic_Moves)
+Liste des [Moves basiques](Basic_Moves)
 
 ## Noble
 | Rôle | Résumé |
