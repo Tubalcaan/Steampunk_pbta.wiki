@@ -19,25 +19,26 @@ Tu as +0
 # Santé
 Tu as 5 + SOL
 
-# Spécialité
-Choisis un élément qui sera ton élément favori.
-* Air
-* Terre
-* Feu
-* Eau
-
 # Moves de rôle
 
 ## Logique
 Quand tu _Enquêtes_ ou que tu _Révèles_, tu as +1
 
 ## Spécialité élémentaire
-Quand tu crées le personnage, choisis un élément qui sera ta spécialité.
+Choisis un élément qui sera ta spécialité.
+* Air
+* Terre
+* Feu
+* Eau
 
 Quand tu Lances un sortilège de ta spécialité, tu as +1.  
 Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
 * L'Air et la Terre sont opposés
 * L'Eau et le Feu sont opposés
+
+> Tu peux choisir d'être un Élémentaliste de l'Ether. Cependant, c'est illégal. Ces magiciens sont chassés et tués à vue, car jugés extrêmement dangereux et imprévisibles.
+
+> Si tu es un Élémentaliste de l'Ether, tu ne peux choisir aucun autre élément que l'Ether, qui est donc ta spécialité.
 
 ## Energie élémentaire
 Tu as 4 points d'énergie. Lorsque tu n'as plus de point, tu ne peux plus Lancer un sort.  
@@ -52,13 +53,14 @@ SOL pour un sort de Terre
 CEL pour un sort d'Eau  
 TEM pour un sort de Feu  
 ESP pour un sort d'Air  
+DES pour un sort d'Ether  
 
 * Sur 10+, le sort est lancé avec succès
 * Sur 7-9, le sort est lancé, mais choisis une option dans la liste
   * tu prends sur toi pour maîtriser les forces élémentaires, tu perds un point d'énergie
   * tu n'es plus en phase avec les éléments, tu as -1 en continu pour Lancer un sort jusqu'au lendemain
   * tu attires l'attention ou tu t'exposes. Le MC t'indiquera comment
-* Sur 6-, le sort est raté, tu perds un point d'énergie et ton sort a des conséquences incontrôlables
+* Sur 6-, le sort est raté, tu perds un point d'énergie et ton sort a des conséquences incontrôlables. Si c'est un sort d'Ether, les conséquences sont alors dramatiquement amplifiées
 
 [Liste des Sorts](Sorts)
 
