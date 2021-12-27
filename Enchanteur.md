@@ -26,7 +26,7 @@ Tu as 5 + SOL
 Tes capacités sont basées sur l'équilibre entre ton utilisation des forces élémentaires et le respect que tu leurs dois.
 L'équilibre est représenté par une échelle de -1 à +2. Si tu es à -1, un résultat de 7-9 de Maîtrise élémentaire est un échec
 
-Tu gagnes 1 point d'équilibre par heure passée à méditer dans un lieu naturel
+Tu gagnes 1 point d'équilibre par heure passée à méditer dans un lieu naturel.
 
 ## La nature est mon amie
 Quand tu es dans un espace naturel, tu es à l'aise. Tu reconnais les plantes les plus communes, tu es capable de te nourrir, les animaux sauvages ont un comportement neutre avec toi, tant que tu ne déranges pas l'ordre établi.
@@ -49,6 +49,8 @@ Quand tu fais souhaites que les forces du Feu, de l'Eau, de la Terre ou de l'Air
 > * Créer
 >   * Créer un monticule de terre
 >   * Créer une boule de feu
+>   * Créer un mur de terre, de glace
+>   * Enflammer la lame d'une épée
 > * Détruire
 >   * Supprimer l'air des poumons d'un être vivant
 >   * Eteindre des flammes
@@ -58,8 +60,9 @@ Quand tu fais souhaites que les forces du Feu, de l'Eau, de la Terre ou de l'Air
 >   * Faire d'une flamme de torche un brasier
 >   * Transformer un sol rocailleux en sables mouvants
 > * Déplacer
->   * Déplacer une quantité d'élément d'un point à un autre
+>   * Déplacer une quantité d'élément d'un point à un autre, comme un projectile
 >   * Surfer sur une vague dirigée par toi
+>   * te déplacer dans une masse d'air mouvante
 > * Percevoir
 >   * Détecter et localiser un incendie, un cours d'eau, etc.
 
