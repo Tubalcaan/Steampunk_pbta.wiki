@@ -7,10 +7,10 @@ Il existe plusieurs types de pierres :
 | Couleur | Nom | Influence |
 | :--- | :--- | :--- |
 | Bleu | Goutte | Vitesse, Accélération, Gravité |
-| Vert | Bourgeon | Structure, Densité, Magnétisme |
-| Rouge | Escarbille | Energie, Electricité, Chaleur |
+| Vert | Bourgeon | Structure, Densité, Magnétisme, dureté |
+| Rouge | Escarbille | Energie, Electricité, Chaleur, feu |
 | Blanc | Ecume | Optique, Son, Goût, Odeur, Surface |
-| Noir | Gailletin | Effets étranges, incompris et dangereux |
+| Noir | Gailletin | Chance, probabilité, temps, espace, causalité |
 
 Il est donc possible, en partant d'un objet commun et d'une pierre Nae de taille adéquate, de fabriquer un objet Nae. [L'Ingénieur](Ingenieur) est notamment capable de cette prouesse.
 
