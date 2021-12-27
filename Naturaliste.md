@@ -1,0 +1,82 @@
+# Le Naturaliste
+
+Blabla de présentation
+
+Le naturaliste est en accord avec la nature et c'est de là qu'il tire ses capacités. Il sait la respecter et utilise les énergies élémentaires sans contrainte.
+
+# Nom
+Choisis un prénom. Choisis aussi un nom de famille ou un surnom
+
+# Aspect
+Choisis un de chaque :
+* Regard sage, yeux sauvages, regard perçant
+* Capuchon de fourrure, cheveux en bataille, tresses
+* Cape, vêtements de daim confortables, robe colorée
+* Corps souple, allure sauvage, corps sec
+
+# Richesse
+Tu as +0
+
+# Santé
+Tu as 5 + SOL
+
+# Moves de rôle
+
+## Equilibre élémentaire
+Tes capacités sont basées sur l'équilibre entre ton utilisation des forces élémentaires et le respect que tu leurs dois.
+L'équilibre est représenté par une échelle de -1 à +2. Si tu es à -1, un résultat de 7-9 de Maîtrise élémentaire est un échec
+
+Tu gagnes 1 point d'équilibre par heure passée à méditer dans un lieu naturel.
+
+## La nature est mon amie
+Quand tu es dans un espace naturel, tu es à l'aise. Tu reconnais les plantes les plus communes, tu es capable de te nourrir, les animaux sauvages ont un comportement neutre avec toi, tant que tu ne déranges pas l'ordre établi.
+
+## Mentor
+Tu as un Lien avec une personne qui t'a guidé dans ton apprentissage des forces élémentaires et du subtil équilibre entre toi et la nature. C'est peut-être cette personne qui a découvert tes capacités et c'est certainement elle aussi un Naturaliste. A toi de décider de son identité et de ton Lien avec elle
+
+## Appel aux forces élémentaires
+Quand tu fais souhaites que les forces du Feu, de l'Eau, de la Terre ou de l'Air se manifestent en exécutant une tâche pour toi, lance TEM
+* Sur 10+, choisis deux options dans la liste
+* Sur 7-9, choisis une option dans la liste
+  * l'appel a l'effet escompté
+  * tu gardes le contrôle
+  * l'équilibre élémentaire est conservé
+* Sur 6-, l'équilibre élémentaire est rompu et ton échec entraîne une catastrophe
+
+> Lorsque l'équilibre élémentaire est rompu, tu perds 1 point d'équilibre. Si ton équilibre élémentaire est inférieur à -1, tu as perdu ton lien privilégié avec la nature. Tu ne peux plus faire Appel aux forces élémentaires tant que tu n'auras pas accompli une tâche significative en faveur de la nature. A toi de discuter avec le MC pour savoir quoi
+
+> Les tâches demandées permettent d'interagir plus ou moins de ces manières-là. A toi d'être imaginatif
+> * Créer
+>   * Créer un monticule de terre
+>   * Créer une boule de feu
+>   * Créer un mur de terre, de glace
+>   * Enflammer la lame d'une épée
+> * Détruire
+>   * Supprimer l'air des poumons d'un être vivant
+>   * Eteindre des flammes
+>   * Faire un trou
+> * Transformer
+>   * Faire geler de l'eau
+>   * Faire d'une flamme de torche un brasier
+>   * Transformer un sol rocailleux en sables mouvants
+> * Déplacer
+>   * Déplacer une quantité d'élément d'un point à un autre, comme un projectile
+>   * Surfer sur une vague dirigée par toi
+>   * te déplacer dans une masse d'air mouvante
+> * Percevoir
+>   * Détecter et localiser un incendie, un cours d'eau, etc.
+
+# Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+* __________ ne respecte pas la nature, par conséquent, je ne le respecte pas non plus.
+* __________ ne comprend pas les forces qui nous entourent ; je me dois de lui apprendre.
+* __________ me doit un service en retour de mon aide.
+
+# Moves avancés
+Changeforme ? Transformation en élément ? Au moins partie du corps ?
+
+Chimère
+
+Communion avec la nature pour savoir ce qu'il s'est passé sous forme de visions plus ou moins claires
+
+Sanctuaire : créer un lieu naturel protégé
