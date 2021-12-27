@@ -4,7 +4,7 @@
 | Coussin | 🟢 | SOL | Terre | Bourgeon | Structure, Densité, Magnétisme |
 | Trillion | 🔴 | TEM | Feu | Escarbille | Energie, Electricité, Chaleur |
 | Ronde | ⚪ | ESP | Air | Ecume | Optique, Son, Goût, Odeur, Surface |
-| Marquise | ⚫ | DES | Ether | Gailletin | Chance, probabilité, temps, espace |
+| Marquise | ⚫ | DES | Ether | Gailletin | Chance, probabilité, temps, espace, causalité |
 
 # Magie Nae
 Si une pierre de Nae est réellement activée “magiquement”, elle permet des choses incroyables.
