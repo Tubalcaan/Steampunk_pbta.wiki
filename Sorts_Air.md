@@ -105,7 +105,7 @@ Tu te fais comprendre d'un animal. Il n'obéira pas aveuglément à tes ordres m
 
 ## Maître
 ### Se transformer
-_Continu_
+_Continu, Douloureux_
 
 Tu peux te transformer en n'importe quelle créature, objet ou personne de ton choix, tant que la cible choisie n'est pas démesurément plus grande que toi. Tu peux ainsi prendre l'apparence, l'odeur, etc. d'un chat ou d'un ours, mais pas d'une maison. Tu n'acquiers pas les capacités de ta cible, ce n'est qu'une illusion. Parfaite, mais une illusion.
 
@@ -115,22 +115,22 @@ _Continu, Concentration_
 Tu rentres dans un état second. Tu as +1 continu à tous tes lancers ESP.
 
 ### Changer la réalité
-_Continu_
+_Continu, Douloureux_
 
 Tu crées une illusion parfaite, qui ne peut être découverte que par la magie. Ta seule limite est la taille de l'illusion, à savoir la taille d'un château.
 
 ### Rendre invisible
-_Continu_
+_Continu, Douloureux_
 
 Tu rends un objet, pas plus gros qu'un château, totalement indétectable, sauf par la magie.
 
 ### Parler au monde
-_Concentration_
+_Concentration, Douloureux_
 
 Il te suffit de chuchoter pour porter ta voix à une cible précise, quelque soit la distance qui vous sépare.
 
 ### Apaiser le monde
-_Continu_
+_Continu, Douloureux_
 
 Ta voix, d'aussi loin qu'elle porte, permet d'_Apaiser par la voix_.
 
