@@ -37,7 +37,7 @@ Tu peux envoyer un son ou un mot jusqu'à une personne à vue sans que personne 
 Tu rends ta voix plus impressionnante et sûre d'elle. Tu as +1 à suivre pour _En imposer_.
 
 ### Accélérer un projectile
-Tu rends plus rapide un projectile à vue. Il inflige 1d6 dommages supplémentaires.
+Tu rends plus rapide un projectile à vue. Il inflige 1d4 dommages supplémentaires.
 
 ### Guider un projectile
 Tu rends plus précis un projectile à vue. Celui qui _Balance un projectile_ a +1.
