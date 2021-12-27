@@ -50,7 +50,7 @@ Tu rends plus précis un projectile à vue. Celui qui _Balance un projectile_ a 
 
 ## Avancé
 ### Dévier un projectile
-Tu dévies un projectile à vue de sa trajectoire.
+Tu dévies un projectile (non arme à feu) à vue de sa trajectoire. La cible du projectile a +1 armure.
 
 ### Détecter le mensonge
 _Concentration_
@@ -87,26 +87,38 @@ Tu peux donner l'illusion visuelle que les traits de ton visage sont différents
 Tu peux rendre ta voix plus douce et y mettre les intonations qui permettent de calmer une personne. A moins que ta cible soit furieuse ou veuille ta mort, elle se calmera et prendre le temps de t'écouter.
 
 ## Expert
-* Purification (donne un bonus à certains lancers)
-* Devenir éthéré
-* Rendre un objet éthéré
-* Rendre incompréhensible une conversation entre 2 personnes
-* Gagner de l'armure
-* Empêcher une attaque à distance
-* Brouillard
-* Lames d'air
+### Rendre intangible
+_Continu_
 
-* Calme (méditation) qui donne bonus pour actions positives
-* Apaiser une cible
+Tu rends un objet intangible et aussi léger que l'air. Cet objet ne peut pas être plus grand que toi.
 
-* Nourriture/Eau purifiée
-* Soins
-* Arme élémentaire
-* Sanctuaire
-* Destruction de la lumière
-* Se faire comprendre d'un animal dans la limite de ses capacités
-* Enlever les effets mentaux simples
-* Vent porteur (transporter des trucs)
+### Rendre cryptique
+_Concentration_
+
+Tu rends une conversation entre 2 personnes totalement incompréhensible pour toutes les autres.
+
+### Détourner un projectile
+_Concentration_
+
+Tu détournes un projectile à vue de sa trajectoire. Si une cible est proche de la cible d'origine, tu peux détourner le projectile sur cette nouvelle cible.
+
+### Emmurer d'air
+_Concentration_
+
+Tu peux entourer une cible d'un mur d'air infranchissable.
+
+### Créer du brouillard
+_Continu_
+
+Tu crées un brouillard épais qui obstrue la vue de n'importe qui qui s'y trouve (et qui base ses actions principalement sur la vision). Selon le contexte, le brouillard peut disparaître plus tôt que prévue (plein vent par ex).
+
+### Couper avec l'air
+Tu crées une lame d'air durci, qui coupe même le métal. Elle inflige 1d8 dommages et a le marqueur 10 Perforant.
+
+### Parler à un animal
+_Continu_
+
+Tu te fais comprendre d'un animal. Il n'obéira pas aveuglément à tes ordres mais vous pourrez avoir une conversation suivie, selon ses propres capacités.
 
 ## Maître
 ### Se transformer
@@ -114,31 +126,56 @@ _Continu_
 
 Tu peux te transformer en n'importe quelle créature, objet ou personne de ton choix, tant que la cible choisie n'est pas démesurément plus grande que toi. Tu peux ainsi prendre l'apparence, l'odeur, etc. d'un chat ou d'un ours, mais pas d'une maison. Tu n'acquiers pas les capacités de ta cible, ce n'est qu'une illusion. Parfaite, mais une illusion.
 
-* Super grosse illusion
-* Devenir invisible
-* Créer un faux petit objet fonctionnel
+### Se purifier
+_Continu, Concentration_
+
+Tu rentres dans un état second. Tu as +1 continu à tous tes lancers ESP.
+
+### Changer la réalité
+_Continu_
+
+Tu crées une illusion parfaite, qui ne peut être découverte que par la magie. Ta seule limite est la taille de l'illusion, à savoir la taille d'un château.
+
+### Rendre invisible
+_Continu_
+
+Tu rends un objet, pas plus gros qu'un château, totalement indétectable, sauf par la magie.
+
+### Parler au monde
+_Concentration_
+
+Il te suffit de chuchoter pour porter ta voix à une cible précise, quelque soit la distance qui vous sépare.
+
+### Apaiser le monde
+_Continu_
+
+Ta voix, d'aussi loin qu'elle porte, permet d'_Apaiser par la voix_.
+
+### Créer un objet
+_Continu_
+
+Tu crées un objet simple (couteau, crochets, chaise) fait d'air. Il est totalement fonctionnel.
+
+# Terre (SOL)
+## Novice
+
+***
+***
+
 * Alarme à créer sur une porte
 * Sensation liée à un objet
-* +1 au prochain lancer de ESP
 * Inverser / Contrer un sort déjà lancé
-* Envoyer sa voix très très loin
-* Rendre un bâtiment invisible
-
-***
-***
-***
-# Novice
-## Terre (SOL)
-## Feu (TEM)
-### Eau (CEL)
+* Purification (donne un bonus à certains lancers)
+* Devenir éthéré
+* Calme (méditation) qui donne bonus pour actions positives
+* Nourriture/Eau purifiée
+* Soins
+* Arme élémentaire
+* Sanctuaire
+* Destruction de la lumière
+* Enlever les effets mentaux simples
+* Vent porteur (transporter des trucs)
 
 ## Expert
-### Terre
-### Feu
 ### Eau
 * Vision en biais
-
-## Maître
-### Terre
-### Feu
-### Eau
