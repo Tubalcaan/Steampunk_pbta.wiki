@@ -41,8 +41,8 @@ Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
 > Si tu es un Élémentaliste de l'Ether, tu ne peux choisir aucun autre élément que l'Ether, qui est donc ta spécialité.
 
 ## Energie élémentaire
-Tu as 4 points d'énergie. Lorsque tu n'as plus de point, tu ne peux plus Lancer un sort.  
-Tu refais le plein d'énergie chaque jour.
+Tu as 2 points d'énergie. Lorsque tu n'as plus de point, tu ne peux plus _Lancer un sort_.  
+Tu refais le plein d'énergie chaque nuit complète.
 
 ## Etude académique
 Choisis 3 sorts de ta spécialité et 1 sort de chaque autre élément non opposé.
