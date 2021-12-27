@@ -17,7 +17,7 @@ Le résultat du test est interprété de la manière suivante :
 
 > Rarement, le MC peut décider d'appliquer un malus de -1 pour des actions extrêmement complexes, mais c'est à éviter.
 
-# Probas
+## Probas
 | Bonus | Proba 7+ | Proba 10+ | Proba 12+ |
 | :--- | :--- | :--- | :--- |
 | -2 | 28% | 3% | 0% |
@@ -27,7 +27,7 @@ Le résultat du test est interprété de la manière suivante :
 | +2 | 83% | 42% | 17% |
 | +3 | 91% | 58,3% | 28% |
 
-# Moves du MC
+## Moves du MC
 Le MC peut réagir à des situations ou relancer l'histoire en cas de réussite partielle ou d'échec.
 
 * Montrez des signes d’une menace à venir
@@ -42,3 +42,8 @@ Le MC peut réagir à des situations ou relancer l'histoire en cas de réussite 
 * Retournez les actions des PJs contre eux
 * Séparez les PJs
 * Infligez des dégâts
+
+# Marqueurs
+Tu trouveras des Marqueurs pour différentes choses : sorts, matériel, etc.
+
+Un Marqueur sert à décrire une chose et indiquer certaines de ses propriétés.
