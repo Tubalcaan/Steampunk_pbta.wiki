@@ -75,7 +75,7 @@ DES pour un sort d'Ether. Attention, faire appel aux forces de l'Ether est illé
 >   * Déplacer une quantité d'élément d'un point à un autre, comme un projectile
 >   * Surfer sur une vague dirigée par toi
 >   * Te déplacer dans une masse d'air mouvante
->   * Inverser l'emplacement de 2 objets
+>   * Inverser 2 attributs pour un lancer
 > * Percevoir
 >   * Détecter et localiser un incendie, un cours d'eau, etc.
 >   * Savoir exactement où tu es et quelle heure il est
