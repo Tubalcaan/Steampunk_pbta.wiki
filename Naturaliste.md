@@ -66,6 +66,8 @@ Quand tu fais souhaites que les forces du Feu, de l'Eau, de la Terre ou de l'Air
 > * Percevoir
 >   * Détecter et localiser un incendie, un cours d'eau, etc.
 
+> Tu as accès à de grands pouvoirs, mais comme tu le sais, cela vient avec de grandes responsabilités. Si l'effet que tu choisis d'obtenir a un impact important (faire se déplacer un bâtiment entier, créer une tempête, etc.), le MC peut exceptionnellement te donner un malus de -1. Sache aussi que plus l'effet désiré est grandiose, plus l'échec sera catastrophique.
+
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 * __________ ne respecte pas la nature, par conséquent, je ne le respecte pas non plus.
