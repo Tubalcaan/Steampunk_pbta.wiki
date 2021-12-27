@@ -13,3 +13,6 @@ Il existe plusieurs types de pierres :
 | Noir | Gailletin | Effets étranges, incompris et dangereux |
 
 Il est donc possible, en partant d'un objet commun et d'une pierre Nae de taille adéquate, de fabriquer un objet Nae. [L'Ingénieur](Ingenieur) est notamment capable de cette prouesse.
+
+>  Un échec en utilisant un Gailletin a des conséquences imprévisibles et souvent inexplicables
+
