@@ -35,7 +35,14 @@ Quand tu es dans un espace naturel, tu es à l'aise. Tu reconnais les plantes le
 Tu as un Lien avec une personne qui t'a guidé dans ton apprentissage des forces élémentaires et du subtil équilibre entre toi et la nature. C'est peut-être cette personne qui a découvert tes capacités et c'est certainement elle aussi un Naturaliste. A toi de décider de son identité et de ton Lien avec elle
 
 ## Appel aux forces élémentaires
-Quand tu fais souhaites que les forces du Feu, de l'Eau, de la Terre ou de l'Air se manifestent en exécutant une tâche pour toi, lance TEM
+Quand tu souhaites que les forces du Feu, de l'Eau, de la Terre, de l'Air ou de l'Ether se manifestent en exécutant une tâche pour toi, lance...
+
+SOL pour un sort de Terre  
+CEL pour un sort d'Eau  
+TEM pour un sort de Feu  
+ESP pour un sort d'Air  
+DES pour un sort d'Ether. Attention, faire appel aux forces de l'Ether est illégal et est passible de la peine de mort
+
 * Sur 10+, choisis deux options dans la liste
 * Sur 7-9, choisis une option dans la liste
   * l'appel a l'effet escompté
@@ -45,26 +52,33 @@ Quand tu fais souhaites que les forces du Feu, de l'Eau, de la Terre ou de l'Air
 
 > Lorsque l'équilibre élémentaire est rompu, tu perds 1 point d'équilibre. Si ton équilibre élémentaire est inférieur à -1, tu as perdu ton lien privilégié avec la nature. Tu ne peux plus faire Appel aux forces élémentaires tant que tu n'auras pas accompli une tâche significative en faveur de la nature. A toi de discuter avec le MC pour savoir quoi
 
+> Si tu as fait ta demande aux forces de l'Ether, un échec sera d'autant plus dramatique et aura des conséquences désastreuses.
+
 > Les tâches demandées permettent d'interagir plus ou moins de ces manières-là. A toi d'être imaginatif
 > * Créer
 >   * Créer un monticule de terre
 >   * Créer une boule de feu
 >   * Créer un mur de terre, de glace
 >   * Enflammer la lame d'une épée
+>   * Créer une seconde supplémentaire
 > * Détruire
 >   * Supprimer l'air des poumons d'un être vivant
 >   * Eteindre des flammes
 >   * Faire un trou
+>   * Faire perdre 1 an à un objet
 > * Transformer
 >   * Faire geler de l'eau
 >   * Faire d'une flamme de torche un brasier
 >   * Transformer un sol rocailleux en sables mouvants
+>   * Rendre un endroit plus grand qu'il ne le paraît
 > * Déplacer
 >   * Déplacer une quantité d'élément d'un point à un autre, comme un projectile
 >   * Surfer sur une vague dirigée par toi
->   * te déplacer dans une masse d'air mouvante
+>   * Te déplacer dans une masse d'air mouvante
+>   * Inverser l'emplacement de 2 objets
 > * Percevoir
 >   * Détecter et localiser un incendie, un cours d'eau, etc.
+>   * Savoir exactement où tu es et quelle heure il est
 
 > Tu as accès à de grands pouvoirs, mais comme tu le sais, cela vient avec de grandes responsabilités. Si l'effet que tu choisis d'obtenir a un impact important (faire se déplacer un bâtiment entier, créer une tempête, etc.), le MC peut exceptionnellement te donner un malus de -1. Sache aussi que plus l'effet désiré est grandiose, plus l'échec sera catastrophique.
 
