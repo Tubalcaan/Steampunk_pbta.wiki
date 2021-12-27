@@ -1,4 +1,8 @@
-Mastery Level 1
+# Feu (TEM)
+## Novice
+### XXX
+_Continu, Concentration, Douloureux_
+
 Rendre une arme plus tranchante donc plus de dommages
 Rendre une arme plus large donc plus de toucher
 Boule de feu
@@ -10,7 +14,7 @@ Lumière comme en plein jour
 Augmenter l’effet d’un feu
 +1 pour En imposer
 
-Mastery Level 2
+## Avancé
 Faire fondre un objet
 Boule de feu mark 2
 Augmenter le vitesse d’un objet / projectile
@@ -18,26 +22,28 @@ Rendre un objet électrique et blesser les non propriétaires
 Fouet de feu
 Modifier la température d’une pièce
 Supprimer l’énergie d’un objet
+Sentir quand un objet a été utilisé pour blesser/tuer et quand
+Absorption de l'énergie
+Voix puissante
+Lire l'émotion la plus forte
 
-Mastery Level 3
+## Expert
+Vision dans l'obscurité
 Résister à n’importe quelle forme de torture
 Super éclairs
 Faire fondre le sol
-Aveugler
+Aveugler par destruction de la lumière
 Flammèches de diversion
+Objet explosif
+Sphère d'obscurité
+Cône de froid
 
-Mastery Level 4
+## Maître
 Détruire la force mentale dans une zone (peur)
 Réparer n’importe quel objet non Nae
 Passage protégé par du feu
-
-Mastery Level 5
-
 Laser
 Ailes de feu
-
-Mastery Level 6
-
 En Imposer mark 2
 Avatar de feu
 Lame de feu qui coupe tout
