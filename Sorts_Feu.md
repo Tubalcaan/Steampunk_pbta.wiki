@@ -1,18 +1,45 @@
 # Feu (TEM)
 ## Novice
-### XXX
-_Continu, Concentration, Douloureux_
+### Rendre tranchant
+_Continu_
 
-Rendre une arme plus tranchante donc plus de dommages
-Rendre une arme plus large donc plus de toucher
-Boule de feu
-+1 TEM
-Enveloppe de feu qui blesse en traversant
-Invoquer la Foudre pour blesser et désorienter (uniquement en extérieur)
-Lumière comme en plein jour
-+1 pour Advienne que pourra
-Augmenter l’effet d’un feu
-+1 pour En imposer
+Tu rends une arme tranchante aussi affûtée qu'un rasoir. Elle inflige 1d4 dommages supplémentaires
+
+### Rendre maniable
+_Continu_
+
+Tu rends une arme tranchante plus maniable. +1 pour _Sortir sa lame_
+
+### Rendre convaincant
+_Continu_
+
+Tu transformes tes paroles afin de les rendre plus incisives et convaincantes. +1 pour _En imposer_
+
+### Eclairer
+_Continu_
+
+Tu crées une sphère de lumière qui permet d'y voir comme en plein jour, avec tous les avantages de la situation.
+
+### Rendre courageux
+_Continu_
+
+Tu amplifies le feu qui brûle en toi et tu te sens pousser des ailes. +1 pour _Advienne que pourra_
+
+### Balancer du feu
+Besoin d'explications ? 2d4 de dommages à une cible à courte portée
+
+### Embraser
+_Continu_
+
+Tu amplifies (à ta guise) les feux/torches environnants.
+
+### Envelopper de feu
+_Concentration_
+
+Tu enveloppes toi ou une autre personne proche d'une gangue de feu. Quiconque tente de passer cette enveloppe subit 1d6 dommages.
+
+### En appeler à la foudre
+Tu appelles la foudre sur une cible à Longue portée. Elle subit 1d8 dommages. Toutes les créatures proches sont désorientées.
 
 ## Avancé
 Faire fondre un objet
