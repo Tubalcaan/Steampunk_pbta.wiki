@@ -41,11 +41,11 @@ Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
 > Si tu es un Élémentaliste de l'Ether, tu ne peux choisir aucun autre élément que l'Ether, qui est donc ta spécialité.
 
 ## Energie élémentaire
-Tu as 2 points d'énergie. Lorsque tu n'as plus de point, tu ne peux plus _Lancer un sort_.  
+Tu as 2 points d'énergie par niveau de magie (Novice, Avancé, etc.). Lorsque tu n'as plus de point, tu ne peux plus _Lancer un sort_ de ce niveau.  
 Tu refais le plein d'énergie chaque nuit complète.
 
 ## Etude académique
-Choisis 3 sorts de ta spécialité et 1 sort de chaque autre élément non opposé.
+Choisis 3 sorts Novice de ta spécialité et 1 sort Novice de chaque autre élément non opposé.
 
 ## Lancer un sort
 Quand tu lances un sortilège, lance...  
