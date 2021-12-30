@@ -9,27 +9,26 @@ Lorsqu'une action est incertaine, le PJ ou le MC propose un Move correspondant �
 > Afin d'améliorer le résultat du lancer, le PJ peut décider, une fois le résultat obtenu, de consommer tout ou partie de ses points de Destin. Le joueur est invité à expliquer clairement ce qu'il se passe et ce que le Destin a fait pour lui.
 
 Le résultat du test est interprété de la manière suivante :
-* Sur 10+ : le résultat est supérieur ou égal à 10. C'est une réussite franche
-* sur 7-9 : le résultat est compris entre 7 et 9 inclus. C'est une réussite partielle
+* Sur 10+ : le résultat est supérieur ou égal à 10. C'est une réussite franche. Tu as réussi ton Move.
+* sur 7-9 : le résultat est compris entre 7 et 9 inclus. C'est une réussite partielle. Considère que toi et le MC avez tous les deux réussi.
 * Sur 6- : le résultat est de 6 ou moins. Très souvent, cette partie n'est pas explicitée. C'est un échec. Quand tu fais un échec, attends-toi à de sacrées conséquences. Mais console-toi, tu gagnes 1 XP
 
-> Il peut arriver que le résultat 12+ soit précisé (12 ou plus). C'est une réussite fracassante !
+> Il peut arriver que le résultat 12+ soit précisé (12 ou plus). C'est une réussite fracassante, qui devrait engendrer des conséquences très positives pour toi !
 
-> Rarement, le MC peut décider d'appliquer un malus de -1 pour des actions extrêmement complexes, mais c'est à éviter.
+> Rarement, le MC peut décider d'appliquer un malus de -1 pour des actions extrêmement complexes.
 
-## Probas
-| Bonus | Proba 7+ | Proba 10+ | Proba 12+ |
+## Probabilités
+| Bonus | 7+ | 10+ | 12+ |
 | :--- | :--- | :--- | :--- |
 | -2 | 28% | 3% | 0% |
 | -1 | 42% | 8% | 0% |
 | 0 | 58% | 17% | 3% |
 | +1 | 72% | 28% | 8% |
 | +2 | 83% | 42% | 17% |
-| +3 | 91% | 58,3% | 28% |
+| +3 | 91% | 58% | 28% |
 
 ## Moves du MC
 Le MC peut réagir à des situations ou relancer l'histoire en cas de réussite partielle ou d'échec.
-
 * Montrez des signes d’une menace à venir
 * Révélez une vérité indésirable
 * Indiquez aux PJs les conditions ou les conséquences de leurs actions
