@@ -19,6 +19,8 @@ Tu as +0
 Tu as 8 + SOL
 
 # Moves de rôle
+## Fouineur
+Tu gagnes +1 en ESP ou en TEM au choix
 
 ## Mentaliste
 Quand tu lis l'attitude, tu peux poser une question supplémentaire. Le MC sera aussi plus conciliant avec toi en cas d'échec
