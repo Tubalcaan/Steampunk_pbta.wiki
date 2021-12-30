@@ -84,3 +84,5 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 _Requiert Energie élémentaire_
 
 ## Recyclage d'élément (par ex pour Terre, certains sorts l'indiquent)
+
+## Supprimer le marqueur Douloureux
