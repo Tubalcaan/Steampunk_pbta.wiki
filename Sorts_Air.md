@@ -56,7 +56,7 @@ _Continu_
 
 Tu peux modifier le goût ou l'odeur d'un objet ou d'un produit, à ta guise.
 
-### Bulle de silence
+### Supprimer les sons
 _Concentration_
 
 Tu peux supprimer tout son provenant d'une zone dans laquelle tu te trouves. Cette zone ne se déplace pas et peut contenir jusqu'à 3 personnes (dont toi).
