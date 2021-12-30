@@ -38,7 +38,7 @@ Tu dévies un projectile (non arme à feu) à vue de sa trajectoire. La cible du
 ### Détecter le mensonge
 _Concentration_
 
-Tu peux détecter, en écoutant une personne parler, si elle ment ou pas. Le MC te réponds sincèrement "oui" ou "non" à la question "cette personne ment-elle à l'instant ?"
+Tu peux détecter, en écoutant une personne parler, si elle ment ou pas. Le MC te répond sincèrement "oui" ou "non" à la question "cette personne ment-elle à l'instant ?"
 
 ### Rendre léger un objet
 _Continu_
