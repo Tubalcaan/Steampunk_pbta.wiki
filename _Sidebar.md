@@ -1,15 +1,10 @@
-<details><summary>Livre des joueurs</summary>
-<p>
-
+# Livre des joueurs
 ## Le jeu
 * [Histoire](Game)
 * [Système](System)
 * [La société](Societe)
 * [Précipice](Precipice)
 * [Ailleurs](Ailleurs)
-
-</p>
-</details>
 
 ## Personnages
 [Création de personnages](Character_Creation)
