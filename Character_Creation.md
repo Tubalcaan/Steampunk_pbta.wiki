@@ -61,6 +61,7 @@ Liste des [Moves basiques](Basic_Moves)
 | [Gardien](Gardien) | Un membre des forces de sécurité de Précipice, pour protéger les citoyens à l'intérieur et à l'extérieur |
 | [Mandataire](Mandataire) | Un représentant de Précipice, avec des responsabilités mais aussi du pouvoir [(Mercenaires)](Recruitment) |
 | [Aventurier](Aventurier) | Un casse-cou capable de se sortir des situations les plus périlleuses |
+| [Bien-né](Bien_Ne) | Un riche débrouillard qui profite de son statut pour arriver à ses fins |
 
 ## Bougre
 | Rôle | Résumé |
@@ -70,6 +71,7 @@ Liste des [Moves basiques](Basic_Moves)
 | [Fouineur](Fouineur) | Un enquêteur chevronné, toujours au courant de ce qui se dit dans la rue |
 | [Mécano](Mecano) | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
 | [Sicaire](Sicaire) | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
+| [Astrologue](Astrologue) | Savant qui sait lire dans les étoiles le passé et l'avenir |
 | ~~Elémentueur~~ | ~~Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles (Chasseur élémentaire, Bestiaire élémentaire, Pour la cause, Spécialité élémentaire)~~ |
 
 # 4. Richesse
