@@ -20,6 +20,9 @@ Tu as 8 + SOL
 
 # Moves de rôle
 
+## Ingénieur
+Tu gagnes +1 en ESP
+
 ## Inventer un objet Nae mineur (ESP)
 Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à savoir une pierre Nae et un objet commun, lance ESP
 
