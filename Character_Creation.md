@@ -21,7 +21,7 @@ Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il e
 Le joueur choisit ensuite le rang de son personnage : Noble ou Bougre. Il note ses Moves de rang.
 ## Noble
 ### Holà Mon bon (TEM)
-Quand tu souhaites donner un ordre à un Bougre, qu'il soit à ton service ou non mais que cette demande peut lui causer des problèmes ou ne l'arrange pas, lance TEM
+Quand tu souhaites donner un ordre à un Bougre, qu'il soit à ton service ou non mais que cette demande peut lui causer des problèmes mineurs ou ne l'arrange pas, lance TEM
 * Sur 10+, le Bougre t'obéira et fera la besogne aussi bien qu'il le peut
 * Sur 7-9, le Bougre t'obéira, mais la mission ne sera pas aussi bien remplie que tu le souhaitais. Un délai plus grand, un résultat moindre, des ennuis collatéraux... Le MC t'indiquera les difficultés engendrées
 
