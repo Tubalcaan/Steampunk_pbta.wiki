@@ -19,6 +19,9 @@ Tu as +0
 Tu as 8 + SOL
 
 # Moves de rôle
+## Monte en l'air
+Tu gagnes +1 en CEL ou en ESP au choix
+
 ## Chat perché (CEL)
 Quand tu veux te déplacer de toit en toit, de branche en branche ou en mode parkour, discrètement, rapidement ou pour le simple plaisir d'admirer la ville d'en haut, lance CEL
 * Sur 10+, tout va bien pour toi, profite de la vue
