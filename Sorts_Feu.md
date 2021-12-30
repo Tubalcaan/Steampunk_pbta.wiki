@@ -25,7 +25,7 @@ _Continu_
 
 Tu amplifies le feu qui brûle en toi et tu te sens pousser des ailes. +1 pour _Advienne que pourra_
 
-### Balancer du feu
+### Envoyer une balle de feu
 Besoin d'explications ? 2d4 de dommages à une cible à courte portée
 
 ### Embraser
@@ -42,8 +42,14 @@ Tu enveloppes toi ou une autre personne proche d'une gangue de feu. Quiconque te
 Tu appelles la foudre sur une cible à Longue portée. Elle subit 1d8 dommages. Toutes les créatures proches sont désorientées.
 
 ## Avancé
-Faire fondre un objet
-Boule de feu mark 2
+### Faire fondre
+Tu fais fondre un objet métallique, pas plus gros qu'un chat.
+
+### Envoyer une boule de feu
+2d4 dommages à une cible et à toutes les cibles à son contact
+
+### Fouetter avec le feu
+
 Augmenter le vitesse d’un objet / projectile
 Rendre un objet électrique et blesser les non propriétaires
 Fouet de feu
