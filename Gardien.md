@@ -19,6 +19,9 @@ Tu as +0
 Tu as 15 + SOL
 
 # Moves de rôle
+## Gardien
+Tu gagnes +1 en TEM
+
 ## Law and Order (TEM)
 Quand tu donnes un ordre à un civil en cas de problème ou de crise, lance TEM
 
