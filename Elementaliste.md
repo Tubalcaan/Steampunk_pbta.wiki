@@ -31,10 +31,19 @@ Choisis un élément qui sera ta spécialité.
 * Feu
 * Eau
 
-Quand tu Lances un sortilège de ta spécialité, tu as +1.  
 Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
 * L'Air et la Terre sont opposés
 * L'Eau et le Feu sont opposés
+
+```
+         Air
+          |
+          |
+  Feu --- + --- Eau
+          |
+          |
+        Terre
+```
 
 > Tu peux choisir d'être un Élémentaliste de l'Ether. Cependant, c'est illégal. Ces magiciens sont chassés et tués à vue, car jugés extrêmement dangereux et imprévisibles.
 
