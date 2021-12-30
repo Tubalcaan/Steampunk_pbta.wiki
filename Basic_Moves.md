@@ -10,12 +10,12 @@ Les Moves sont les actions que peuvent faire les PJs.
 [Révéler](#révéler-esp)  
 [Enquêter](#enquêter-esp)  
 [Lire l'attitude](#lire-lattitude-tem)  
-[Acheter](#acheter)  
+[Acheter](#acheter-ric)  
 [Abuser d’un Objet Nae](#abuser-dun-objet-nae)  
 [Dernier soupir](#dernier-soupir-des)  
 [Fin de session](#fin-de-session)
 
-# Sortir la lame (CEL)
+# Sortir la lame (SOL)
 Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou quand cet ennemi t'attaque et que tu le vois arriver), lance CEL
 * Sur 10+, tu infliges tes dommages à l'ennemi, en évitant une riposte. Tu peux décider de t'exposer à sa riposte pour infliger plus de dommages
 * Sur 7-9, tu infliges tes dommages à l'ennemi, mais tu subis une riposte de sa part
@@ -161,7 +161,7 @@ Quand tu interagis avec cette personne, utilise ton crédit pour poser une quest
 
 > Lire l'attitude demande à interagir au moins quelques minutes avec la personne, en la voyant et en discutant avec elle. Tu traduis son comportement physique, mais aussi son intonation ou les mots qu'elle dit pour arriver à tes fins.
 
-# Acheter
+# Acheter (RIC)
 Quand tu vas acheter quelque chose de spécial, d'inhabituel ou de rare et que tu as assez d'argent, lance RIC
 * Sur 10+, tu trouves l'objet à un prix convenable
 * Sur 7-9, l'objet est à toi si tu le veux, mais avec quelques déconvenues. Le MC choisit une option dans la liste
