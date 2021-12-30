@@ -49,34 +49,117 @@ Tu fais fondre un objet métallique, pas plus gros qu'un chat.
 2d4 dommages à une cible et à toutes les cibles à son contact
 
 ### Fouetter avec le feu
+2d6 dommages (portée Allonge) à une cible
 
-Augmenter le vitesse d’un objet / projectile
-Rendre un objet électrique et blesser les non propriétaires
-Fouet de feu
-Modifier la température d’une pièce
-Supprimer l’énergie d’un objet
-Sentir quand un objet a été utilisé pour blesser/tuer et quand
-Absorption de l'énergie
-Voix puissante
-Lire l'émotion la plus forte
+### Blesser les voleurs
+_Continu_
+
+Tu donnes à un objet la propriété d'infliger 1d6 dommages d'électricité à toute personne qui le touche alors qu'il n'en est pas le réel propriétaire.
+
+### Modifier la température
+_Continu_
+
+Tu modifies (à ton gré) la température d'une pièce.
+
+### Sentir la violence
+En touchant un objet, tu détermines la dernière fois qu'il a été utilisé pour blesser un être vivant.
+
+### Absorber l'énergie
+Tu absorbes l'énergie d'une arme ou d'un projectile qui te touche. Tu as armure +2
+
+### Augmenter la voix
+En poussant un cri, tu désorientes toutes les cibles à portée de voix.
+
+### Annuler l'énergie mécanique
+Tu supprimes l'énergie mécanique d'un objet, pas plus grand qu'un homme. Un pistoler ne projettera pas de balle, un arc n'aura aucun effet de propulsion, un cycliste pédalera dans le vide. Cela n'a aucun effet sur les propriétés des pierres Nae.
 
 ## Expert
-Vision dans l'obscurité
-Résister à n’importe quelle forme de torture
-Super éclairs
-Faire fondre le sol
-Aveugler par destruction de la lumière
-Flammèches de diversion
-Objet explosif
-Sphère d'obscurité
-Cône de froid
+### Voir dans l'obscurité
+_Continu_
+
+Tu vois dans l'obscurité comme en plein jour.
+
+### Détruire la lumière
+_Continu_
+
+Tu supprimes toute luminosité d'une pièce. Le noir est total.
+
+### Projeter du froid
+Tu projettes une sphère de froid intense. La cible subit 2d8 dommages et est immobilisée.
+
+### Lire l'émotion
+Tu perçois l'émotion la plus vivace dans l'esprit d'une personne.
+
+### Déplacer
+_Continu_
+
+En créant de l'énergie, Tu déplaces un objet (à vue) d'une centaine de kilos maximum à ta guise (direction et vitesse).
+
+### Faire exploser
+En touchant un objet, tu crées une bombe à retardement. En prononçant un mot de ton choix, l'objet explose, infligeant 2d6 dommages à toutes les cibles dans un rayon de quelques mètres.
+
+### Insensibiliser au feu
+_Continu_
+
+Tu es insensible à tous les effets de feu, d'électricité, de foudre, etc. Tu ne subis pas les effets directs comme la fumée ou la désorientation. Mais si un bâtiment s'effondre lors d'un incident, tu en subiras les conséquences comme tout un chacun.
+
+### Résister mentalement
+_Continu_
+
+Tu as +1 TEM pour résister mentalement ou faire preuve de bravoure ou de force mentale.
+
+### Fondre
+Tu fais instantanément fondre n'importe quelle matière sur un diamètre d'un mètre.
 
 ## Maître
-Détruire la force mentale dans une zone (peur)
-Réparer n’importe quel objet non Nae
+### Trancher par le feu
+D'un mouvement de ta main, tu tranches n'importe quel matériau avec une précision millimétrique.
+
+### Lire un objet
+_Douloureux_
+En touchant un objet, tu vois tout ce dont il a été témoin dans les dernières 24 heures.
+
+### Ailes de feu
+_Continu, Douloureux_
+
+Tu voles à ta guise (maximum 50 km/h). Ton atterrissage se fera toujours en douceur.
+
+### Etre la foudre
+_Douloureux_
+
+Tu te déplaces très rapidement, dans un bruit assourdissant qui désoriente toutes les cibles à portée de voix. Chaque cible que tu touches subit 2d6 dommages.
+
+### Créer la peur
+_Continu, Douloureux_
+
+Tu instilles la peur chez toutes les créatures vivantes à portée de voix, avec les conséquences que cela peut avoir.
+
+### Créer un double de feu
+_Continu, Douloureux_
+
+Tu crées un double de toi-même fait de flammes intenses. Il a les mêmes attributs que toi et a les mêmes objectifs. Son toucher inflige 4d6 dommages.
+
+### Réparer
+_Douloureux_
+
+En transférant ta force mentale dans un objet non Nae, tu le répares instantanément, à l'état neuf.
+
+### Soumettre
+_Continu, Douloureux_
+
+Tu soumets à ta volonté toutes les créatures vivantes communes à portée de voix. Tu es leur guide absolu.
+
+### Être l'énergie
+_Continu, Douloureux_
+
+Tu canalises de la pure énergie motrice. Tu déplaces à ta guise des objets de la taille d'une grande maison, tu es capable d'être la force motrice d'un train ou d'un dirigeable. Tu as armure +10 contre tout ce qui te touche avec un tant soit peu de vitesse et dont tu es conscient.
+
+***
+Augmenter le vitesse d’un objet / projectile
+Super éclairs
+Flammèches de diversion
+Sphère d'obscurité
 Passage protégé par du feu
 Laser
-Ailes de feu
 En Imposer mark 2
-Avatar de feu
-Lame de feu qui coupe tout
+
