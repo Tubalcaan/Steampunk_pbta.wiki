@@ -21,6 +21,8 @@ Tu as +0
 Tu as 5 + SOL
 
 # Moves de rôle
+## Naturaliste
+Tu gagnes +1 dans un attribut au choix
 
 ## Equilibre élémentaire
 Tes capacités sont basées sur l'équilibre entre ton utilisation des forces élémentaires et le respect que tu leurs dois.
