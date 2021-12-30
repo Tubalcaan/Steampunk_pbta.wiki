@@ -67,7 +67,7 @@ DES pour un sort d'Ether
 * Sur 10+, le sort est lancé avec succès
 * Sur 7-9, le sort est lancé, mais choisis une option dans la liste
   * tu prends sur toi pour maîtriser les forces élémentaires, tu perds un point d'énergie
-  * tu n'es plus en phase avec les éléments, tu as -1 en continu pour Lancer un sort jusqu'au lendemain
+  * tu n'es plus en phase avec les éléments, tu as -1 en continu pour _Lancer un sort_ jusqu'au lendemain
   * tu attires l'attention ou tu t'exposes. Le MC t'indiquera comment
 * Sur 6-, le sort est raté, tu perds un point d'énergie et ton sort a des conséquences incontrôlables. Si c'est un sort d'Ether, les conséquences sont alors dramatiquement amplifiées
 
