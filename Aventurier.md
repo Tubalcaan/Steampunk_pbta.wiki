@@ -19,6 +19,9 @@ Tu as +1
 Tu as 12 + SOL
 
 # Moves de rôle
+## Aventurier
+Tu gagnes +1 en CEL
+
 ## Faire des pieds et des mains (CEL)
 Quand tu veux accomplir des actions athlétiques ou acrobatiques, lance CEL
 * Sur 10+, tes talents physiques te permettent d'arriver à tes fins
