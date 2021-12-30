@@ -29,7 +29,7 @@ Quand tu vises ou attaques un ennemi à distance, lance CEL
 * Sur 10+, c’est un coup au but, inflige tes dommages
 * Sur 7-9, inflige tes dommages et choisis une option :
   * Tu t'exposes au danger pour tirer (au choix du MC).
-  * Tu tires au jugé : -1d6 dégâts.
+  * Tu tires au jugé : divise tes dommages par 2.
   * Tu dois t'y reprendre à plusieurs fois : épuise 1 munition.
 
 > Balancer un projectile correspond à une séquence de tir complète, à savoir, préparer une arme de jet ou de lancer, viser puis tirer. L’avantage d’utiliser une arme à distance, c’est que l’attaquant est moins susceptible de prendre des coups en retour. Évidemment, il faut quand même avoir une ligne de tir et des munitions.
