@@ -26,10 +26,12 @@ Quand tu _Enquêtes_ ou que tu _Révèles_, tu as +1
 
 ## Spécialité élémentaire
 Choisis un élément qui sera ta spécialité.
-* Air
-* Terre
-* Feu
-* Eau
+* Air (ESP)
+* Terre (SOL)
+* Feu (TEM)
+* Eau (CEL)
+
+Tu gagnes +1 dans l'attribut correspondant.
 
 Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
 * L'Air et la Terre sont opposés
@@ -47,7 +49,7 @@ Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
 
 > Tu peux choisir d'être un Élémentaliste de l'Ether. Cependant, c'est illégal. Ces magiciens sont chassés et tués à vue, car jugés extrêmement dangereux et imprévisibles.
 
-> Si tu es un Élémentaliste de l'Ether, tu ne peux choisir aucun autre élément que l'Ether, qui est donc ta spécialité.
+> Si tu es un Élémentaliste de l'Ether, tu ne peux choisir aucun autre élément que l'Ether, qui est donc ta spécialité. Tu gagnes +1 en DES.
 
 ## Energie élémentaire
 Tu as 2 points d'énergie par niveau de magie (Novice, Avancé, etc.). Lorsque tu n'as plus de point, tu ne peux plus _Lancer un sort_ de ce niveau.  
