@@ -19,8 +19,10 @@ Tu as +0
 Tu as 8 + SOL
 
 # Moves de rôle
+## Mécano
+Tu gagnes +1 en ESP ou en CEL au choix
 
-## Der grüne Punkt
+## Der grüne Punkt (ESP)
 Quand tu veux faire de la récup' et remettre en état un objet, qu'il soit normal ou Nae mineur, en ayant les composants nécessaires, lance ESP
 * Sur 12+, tu as remis l'objet en état, il est quasi comme neuf. Un objet Nae aura un marqueur n-Fiable d'une valeur de 2 + CEL, comme si un Ingénieur l'avait fabriqué lui-même
 * Sur 10+, l'objet fonctionne correctement. Pas neuf, mais c'est tout comme. Un objet Nae aura un marqueur n-Fiable d'une valeur de 1 + CEL
@@ -28,7 +30,7 @@ Quand tu veux faire de la récup' et remettre en état un objet, qu'il soit norm
 
 > Le MC indiquera quels matériels sont nécessaires à la réparation. Ce Move n'inclut pas l'obtention de ces composants
 
-## Gadget
+## Gadget (DES)
 Quand tu as besoin d'un petit gadget qui pourrait t'aider, lance DES
 * Sur 10+, prévoyant, tu l'as dans ta poche ! Choisis deux options dans la liste
 * Sur 7-9, tu as sur toi un objet utile, mais pas exactement celui qu'il te faut. Choisis une option dans la liste
@@ -41,7 +43,7 @@ Quand tu as besoin d'un petit gadget qui pourrait t'aider, lance DES
 ## Atelier
 Tu possèdes un atelier à l'abri des regards indiscrets pour réparer tes objets. Tu as +1 quand tu y fais _Der grüne Punkt_.
 
-## Marché noir
+## Marché noir (ESP)
 Réparer c'est bien, mais encore faut-il avoir accès à du matériel. Quand tu veux savoir où trouver un objet réparable qui t'intéresse, lance ESP
 * Sur 10+, tu sais où trouver ce que tu cherches. Il te reste encore à _Négocier_ pour l'obtenir
 * Sur 7-9, tu sais où trouver ton bonheur, mais... Choisis une option dans la liste
