@@ -19,6 +19,8 @@ Tu as +1
 Tu as 5 + SOL
 
 # Moves de rôle
+## Mandataire
+Tu gagnes +1 en ESP ou en TEM au choix
 
 ## Politicien
 Quand tes Bonnes manières sont mises à l'épreuve, tu as +1
