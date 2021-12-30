@@ -164,13 +164,13 @@ Quand tu interagis avec cette personne, utilise ton crédit pour poser une quest
 # Acheter (RIC)
 Quand tu vas acheter quelque chose de spécial, d'inhabituel ou de rare et que tu as assez d'argent, lance RIC
 * Sur 10+, tu trouves l'objet à un prix convenable
-* Sur 7-9, l'objet est à toi si tu le veux, mais avec quelques déconvenues. Le MC choisit une option dans la liste
+* Sur 7-9, l'objet est à toi si tu le veux, mais avec quelques déconvenues. Choisis une option dans la liste
   * l'objet n'est pas exactement ce que tu voulais, mais il faudra faire avec
   * l'objet est abîmé et fonctionnera moins bien tant qu'il ne sera pas réparé
   * l'origine de l'objet est floue, tu risques un retour de bâton d'ici peu
 
 # Abuser d’un Objet Nae
-Quand tu utilises de manière intensive un objet Nae, au-delà de son utilisation normale, soit en temps, soit en capacité ou bien si tu fais un échec en l'utilisant, jette 1d6. Si tu fais un résultat strictement supérieur à la Fiabilité de cet objet, choisis entre
+Quand tu utilises de manière intensive un objet Nae, au-delà de son utilisation normale, soit en temps, soit en puissance ou bien si tu fais un échec en l'utilisant, jette 1d6. Si tu fais un résultat strictement supérieur à la Fiabilité de cet objet, choisis entre
 * Un Move du MC
 * Une perte définitive de 1 de Fiabilité de cet Objet
 
@@ -187,7 +187,7 @@ Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l
 > Dans tous les cas, tu dois diminuer de 1 ta DES. D'ailleurs, si tu as déjà 0 en DES au moment de rendre ton dernier soupir, même pas la peine de lancer le dé, c'est bye bye.
 
 # Fin de session
-Les PJs remettent à plein le nombre de points de Destin.
-Ils font le bilan de ce qu'il s'est déroulé et ce qu'ils ont appris. Le MC distribue les XP en conséquence.
-
-Les PJs peuvent ensuite dépender l'expérience acquise s'ils le veulent et le peuvent.
+Quand une session de jeu se termine :
+- remets à plein tes points de Destin
+- fais le point sur ce que tu as fait, appris et dans quelle mesure tu as fait avancer l'histoire et tu as participé à la bonne marche de la partie. Le MC distribuera les XP en conséquence.
+- [dépense ton XP](Experience) si tu le souhaites
