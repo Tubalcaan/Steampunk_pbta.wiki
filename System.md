@@ -46,3 +46,20 @@ Le MC peut réagir à des situations ou relancer l'histoire en cas de réussite 
 Tu trouveras des Marqueurs pour différentes choses : sorts, matériel, etc.
 
 Un Marqueur sert à décrire une chose et indiquer certaines de ses propriétés.
+
+# Combat
+## Initiative
+Il n'y a pas d'initiative. Le MC, sauf si les PJs sont surpris, donnera la priorité aux PJs.
+
+## Infliger des dommages
+Lorsqu'un PJ utilise une arme qui n'est pas une arme à feu, il inflige des dommages en fonction de sa SOL.
+| SOL | Dommages |
+| :--- | :--- |
+| -2 | 1d4 - 2 |
+| -1 | 1d4 |
+| +0 | 1d6 |
+| +1 | 1d8 |
+| +2 | 1d10 |
+| +3 | 1d12 |
+
+Une arme à feu inflige par défaut 1d6 auquel on ajoute le bonus de dommages de l'arme.
