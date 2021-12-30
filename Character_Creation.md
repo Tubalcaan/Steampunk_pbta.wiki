@@ -12,7 +12,7 @@ Les attributs sont notés de -2 à +3.
 
 A la création, un personnage a les modificateurs suivants à répartir parmi **Célérité (CEL)**, **Solidité (SOL)**, **Tempérament (TEM)** et **Esprit (ESP)** : 0, 0, -1, +1.
 
-**Destinée** prend la valeur +1. Le PJ a ainsi 1 point de Destin.
+**Destinée (DES)** prend la valeur +1. Le PJ a ainsi 1 point de Destin.
 
 ## Santé
 Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il effectue son [Dernier soupir](Basic_Moves#dernier-soupir-des)
