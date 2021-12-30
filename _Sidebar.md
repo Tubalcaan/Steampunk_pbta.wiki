@@ -8,12 +8,6 @@
 
 ## Personnages
 [Création de personnages](Character_Creation)
-* [Caractéristiques](Character_Creation#1-caractéristiques)
-* [Rang](Character_Creation#2-rang)
-* [Rôles](Character_Creation#3-rôle)
-* [Richesse](Character_Creation#4-richesse)
-* [Equipement](Character_Creation#5-equipement)
-* [Liens](Character_Creation#6-liens)
 
 [Moves basiques](Basic_Moves)
 
