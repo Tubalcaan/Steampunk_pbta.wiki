@@ -19,7 +19,10 @@ Tu as +0
 Tu as 12 + SOL
 
 # Moves de rôle
-## Passer entre les gouttes
+## Sicaire
+Tu gagnes +1 en CEL
+
+## Passer entre les gouttes (CEL)
 Quand tu veux te faufiler ou te cacher sans te faire détecter par des ennemis sur leurs gardes, lance CEL
 * Sur 10+, tu passes inaperçu, tu as +1 à suivre sur ta prochaine action dans ce lieu
 * Sur 7-9, tu es discret, mais la situation se complique pour toi. Le MC t'indiquera ce qu'il se passe
@@ -58,7 +61,7 @@ Ce poison n'est pas _Dangereux_ pour toi
 
 > Note que certains poisons sont appliqués, ce qui requiert de les administrer précautionneusement à la cible, dans une nourriture ou boisson qu’elle absorbera. D’autres poisons nécessiteront simplement de toucher la victime, ce qui peut notamment se faire en enduisant une lame
 
-## Attaque sournoise
+## Attaque sournoise (CEL)
 Quand tu attaques un ennemi sans défense ou par surprise avec une arme de mêlée, inflige tes dommages directement ou lance CEL
 * Sur 10+, choisis deux options dans la liste
 * Sur 7-9, choisis une option dans la liste
