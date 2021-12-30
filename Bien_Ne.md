@@ -1,0 +1,60 @@
+# Le Bien-né
+
+Blabla de présentation
+
+# Nom
+Choisis un prénom et un nom de famille, si possible parmi les familles puissantes
+
+# Aspect
+Choisis un de chaque :
+- Regard condescendant, regard interrogateur, yeux amusés
+- Coiffure recherchée, cheveux en bataille, couvre-chef hors de prix
+- Peau laiteuse, peau bronzée, boutonneux
+- Embonpoint, corps svelte, maigrichon
+
+# Richesse
+Tu as +1
+
+# Santé
+Tu as 8 + SOL
+
+# Moves de rôle
+## Bien-né
+Tu gagnes +1 en TEM
+
+## Héritier
+Choisis une option dans la liste
+* Tu es l'aîné de la famille et donc l'héritier direct
+  * tu as +1 RIC
+  * tu as +1 pour _En imposer_ au nom de ta famille
+  * un ou plusieurs membres de ta fratrie veulent ta place et peuvent aller très loin pour l'avoir
+* Tu es le cadet, tout le monde te trouve sympathique et tes actes ont peu d'importance
+  * choisis deux options dans la liste des hobbies
+  * un échec en _Bonnes manières_ est considéré comme 7-9
+  * ta famille ne prend jamais ta défense publiquement et n'ira pas loin pour t'aider en cas de coup dur
+* Tu es le préféré, pour une raison que tu dois expliquer, on te passe toutes tes bêtises, et il y en a eu beaucoup
+  * tu as le Move _Basse cour_ des Bougres
+  * tu as +1 pour _Advienne que pourra_
+  * tu as plusieurs frères et soeurs, tous te détestent et te rendent la vie impossible
+
+### Hobbies
+- Épéiste : +1 pour _Sortir la lame_
+- Chasseur : +1 pour _Balancer un projectile_
+- Diplomate : +1 pour _Lire l'attitude_
+- Chercheur : +1 pour _Gamberger_
+
+## Garçonnière
+Bien que tu aies ta place dans la maison familiale, tu as aussi une demeure rien qu'à toi, pour faire tes petites affaires au calme.
+
+## Un Lannister paie toujours ses dettes (TEM)
+Quand tu veux qu'une personne ou un groupe te vienne en aide, lance TEM
+* Sur 10+, ils sont ravis d'engranger une dette de ta famille et t'aident volontiers, même si tu n'as aucune intention d'honorer cette dette et que tu ne le feras probablement jamais
+* Sur 7-9, tu reçois leur aide, mais ils sauront se rappeler à toi si tu reviens les voir
+
+# Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+- __________ et moi nous connaissons depuis l'enfance, il peut compter sur moi.
+- Je suis certain que __________ travaille à me faire perdre mon statut.
+- __________ est beaucoup trop sérieux, je vais lui apprendre à profiter de la vie.
+- __________ n'est pas ce qu'il paraît être.
+
