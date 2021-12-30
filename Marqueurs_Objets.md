@@ -28,7 +28,7 @@
 * `n Perforant` : cette arme traverse les armures. Quand tu infliges des dommages avec n Perforant, soustrais n du montant d’armure de l’ennemi.
 * `Puissant` : peut repousser quelqu’un, voire lui faire perdre l’équilibre.
 * `Dévastateur` : l’arme inflige des dommages particulièrement spectaculaires. Êtres vivants ou objets sont déchiquetés.
-* `Précis` : cette arme favorise la finesse et utilise CEL au lieu de SOL pour _Sortir sa lame_.
+* `Précis` : cette arme favorise la finesse et utilise CEL au lieu de SOL pour _Sortir sa lame_ et infliger des dommages.
 * `Recharge` : après une attaque, il faut du temps avant de s’en resservir.
 * `Assomme` : provoque des étourdissements au lieu de dommages normaux.
 * `Lancé` : projeté pour blesser quelqu’un. A usage unique. Un 7-9 sur _Balancer un projectile_ avec cette arme ne permet pas de supprimer une munition.
