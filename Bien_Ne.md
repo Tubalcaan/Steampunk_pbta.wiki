@@ -49,7 +49,7 @@ Bien que tu aies ta place dans la maison familiale, tu as aussi une demeure rien
 ## Un Lannister paie toujours ses dettes (TEM)
 Quand tu veux qu'une personne ou un groupe te vienne en aide, lance TEM
 * Sur 10+, ils sont ravis d'engranger une dette de ta famille et t'aident volontiers, même si tu n'as aucune intention d'honorer cette dette et que tu ne le feras probablement jamais
-* Sur 7-9, tu reçois leur aide, mais ils sauront se rappeler à toi si tu reviens les voir
+* Sur 7-9, tu reçois leur aide, mais ils sauront te retrouver pour que ta famille paie sa dette
 
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
