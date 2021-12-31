@@ -1,4 +1,4 @@
-# Le mandataire
+# Le Mandataire
 
 Blabla de présentation
 
