@@ -57,6 +57,8 @@ Quand tu veux prédire ce qu'il vaut mieux faire le lendemain, en fonction de la
   * 5: Eau (CEL)
   * 6: Ether (DES)
 
+> Tu peux utiliser l'_Astrologie_ sur toi ou sur une seule personne de ton choix chaque jour.
+
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
 * J'ai des informations compromettantes sur __________.
@@ -70,6 +72,7 @@ Quand tu _Lis l'attitude_, un échec équivaut à un 7-9.
 ## Comprendre les révélations
 Quand tu _Révèles_, tu as +2 au lieu de +1 sur ta prochaine action en lien avec les questions posées
 
+* Appliquer les Augures sur qqun d'autre que toi une fois par jour
 * Parler aux objets
 * Modifier le passé (inventer un fait) pour changer l'avenir
   * Lire un objet
