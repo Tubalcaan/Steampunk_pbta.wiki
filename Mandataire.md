@@ -30,7 +30,8 @@ Quand tu veux utiliser l'administration a tes propres fins, obtenir des informat
 * sur 10+, tu obtiens ce que tu voulais
 * Sur 7-9, tu obtiens à peu près ce que tu voulais, mais avec quelques soucis annexes (l'administration quoi) que le MC t'expliquera
 
-## A charge de revanche (TEM)
+## Choisis un des Moves suivants
+### A charge de revanche (TEM)
 Quand tu veux demander un service ou une faveur à quelqu'un que tu connais, contre un autre service, lance TEM
 * Sur 12+, tu obtiens ce service, car la personne t'était déjà redevable (à toi d'expliquer la situation)
 * Sur 10+, tu obtiens ce service, contre une petite faveur tout-à-fait convenable que tu promets d'honorer. Tu peux faire une proposition au MC ou bien celui-ci t'indiquera la nature de la faveur
@@ -40,7 +41,7 @@ Quand tu veux demander un service ou une faveur à quelqu'un que tu connais, con
 
 > Si tu ne tiens pas ta promesse le moment venu, attends-toi à des répercussions malheureuses, selon les capacités de la personne à te nuire...
 
-## Hommes de main
+### Hommes de main
 Quand tu dois faire appel à des [mercenaires](Recruitment) de ta connaissance pour exécuter des sales besognes à ta place, lance...
 
 RIC si tu comptes sur ton argent pour acheter leur loyauté et leur motivation au travail bien fait
