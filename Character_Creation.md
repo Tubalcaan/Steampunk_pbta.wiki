@@ -71,7 +71,7 @@ Liste des [Moves basiques](Basic_Moves)
 | [Fouineur](Fouineur) | Un enquêteur chevronné, toujours au courant de ce qui se dit dans la rue |
 | [Mécano](Mecano) | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
 | [Sicaire](Sicaire) | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
-| [Astrologue](Astrologue) | Savant qui sait lire dans les étoiles le passé et l'avenir |
+| [Devin](Devin) | Savant qui sait lire et prédire le passé et l'avenir |
 | ~~Elémentueur~~ | ~~Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles (Chasseur élémentaire, Bestiaire élémentaire, Pour la cause, Spécialité élémentaire)~~ |
 
 # 4. Richesse
