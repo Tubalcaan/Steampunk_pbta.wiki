@@ -47,7 +47,7 @@ Quand tu _Lis l'attitude_, garde 1 supplémentaire.
 ## Révélations
 Quand tu _Révèles_, pose une question supplémentaire.
 
-# Astrologie (DES)
+## Astrologie (DES)
 Quand tu veux prédire ce qu'il vaut mieux faire le lendemain, en fonction de la position des constellations, lance DES
 * Sur 12+, lance une fois 1d6. Tu as +1 en continu sur l'attribut correspondant
 * Sur 10+, lance deux fois 1d6 pour déterminer quels sont les éléments positifs du lendemain. Tu as +1 à suivre sur chacun de tes prochains tests sur l'attribut correspondant
