@@ -23,14 +23,18 @@ Tu as 8 + SOL
 Tu gagnes +1 en ESP ou en TEM au choix
 
 ## Mentaliste
-Quand tu lis l'attitude, tu peux poser une question supplémentaire. Le MC sera aussi plus conciliant avec toi en cas d'échec
+Quand tu _Lis l'attitude_, tu peux poser une question supplémentaire. Le MC sera aussi plus conciliant avec toi en cas d'échec
 
-## Reconstitution (ESP)
+## A l'aise partout
+Tu sais comment les Nobles fonctionnent et tu sais te comporter correctement avec eux. Tu as le Move _Bonnes manières_.
+
+## Choisis un des Moves suivants
+### Reconstitution (ESP)
 Quand tu es dans un lieu et que tu cherches à comprendre ce qu'il s'est passé, lance ESP
 * Sur 10+, tu es capable de reconstituer les événements récents sur la scène du mystère. Tu ne sais pas exactement qui ou quoi est intervenu, mais tu peux déterminer la suite d'événements, le nombre d'intervenants, etc. Et tu sais quoi chercher maintenant pour en savoir plus. Le MC t'indiquera tout ce que tu dois savoir
 * Sur 7-9, tu as les informations principales et les événements qui se sont déroulés. Il te manque quelques données essentielles pour savoir où chercher maintenant.
 
-## Rumoriste (TEM)
+### Rumoriste (TEM)
 Quand tu veux connaître les rumeurs et les ragots actuels concernant un milieu, une communauté, une personne ou un événement, lance TEM
 * Sur 10+, tu obtiens une rumeur dont tu es certain de la véracité, directement en rapport avec ce que tu cherches. Tu as +1 en continu sur tes prochaines recherches sur le sujet
 * Sur 7-9, tu obtiens quelques ragots dont certains sont véridiques ou ont une source véridique. Le MC t'en proposera quelques-uns
