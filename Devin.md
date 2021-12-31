@@ -41,6 +41,9 @@ Quand tu prédis ce qu'il va t'arriver le lendemain, lance DES
 
 > Le MC ou le PJ doit répondre sincèrement à tes questions, même s'il n'en connaît pas encore les réponses. Une fois dites, ces vérités sont écrites dans le marbre et ne pourront pas changer d'ici le jour suivant.
 
+## Connaisseur de l'âme humaine
+Quand tu _Lis l'attitude_, garde 1 supplémentaire.
+
 ## Révélations
 Quand tu _Révèles_, pose une question supplémentaire.
 
@@ -66,9 +69,6 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 * __________ a un passé trouble difficilement discernable, je dois en savoir plus.
 
 # Moves avancés
-## Connaisseur de l'âme humaine
-Quand tu _Lis l'attitude_, un échec équivaut à un 7-9.
-
 ## Comprendre les révélations
 Quand tu _Révèles_, tu as +2 au lieu de +1 sur ta prochaine action en lien avec les questions posées
 
