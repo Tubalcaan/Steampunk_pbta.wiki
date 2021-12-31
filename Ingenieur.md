@@ -42,6 +42,23 @@ Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à s
 ## Atelier
 Tu possèdes un atelier à l'abri des regards indiscrets pour fabriquer/étudier des objets Nae. Tu as +1 quand tu y Inventes un Objet Nae.
 
+## Choisis un des Moves suivants
+### Star system
+Tu es reconnu par une minorité de Nobles comme un Ingénieur star en devenir. Certains de tes mentors sont prêts à t'aider et à investir en toi. Tu as +1 pour _Négocier_ avec tes mentors afin qu'ils t'aident. A toi d'expliquer qui sont ces mentors.
+
+### Chercheur
+Tu as le droit de travailler sur des objets Nae faits à partir de gailletin et de les utiliser dans le cadre de tes recherches.
+
+### Savant fou
+Tu imagines sans cesse des nouveaux modèles d'objets Nae fabuleux, sans prendre la peine de vérifier leur sécurité. Seul compte le résultat. Tu peux _Inventer un objet Nae_ (mineur ou majeur) avec un bonus de +1. Cependant, cet objet sera _Dangereux_.
+
+# Liens
+Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
+- __________ et moi sommes en affaires ; je dois l'impressionner.
+- __________ ne m'inspire pas confiance.
+- __________ sait des choses compromettantes sur moi.
+
+# Moves avancés
 ## Doué avec la technologie (ESP)
 Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconnu, commun ou Nae, lance ESP
 
@@ -59,13 +76,6 @@ Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconn
 
 > Sur 7-9, il faudra faire des recherches plus approfondies sur l'objet pour pouvoir supprimer les effets négatifs
 
-# Liens
-Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
-- __________ et moi sommes en affaires ; je dois l'impressionner.
-- __________ ne m'inspire pas confiance.
-- __________ sait des choses compromettantes sur moi.
-
-# Moves avancés
 ## Inventer un objet Nae majeur (ESP)
 Quand tu souhaites fabriquer un objet Nae comportant plusieurs pierres Nae, en ayant les matériaux de base, à savoir les pierres Nae et un objet commun, lance ESP
 * Sur 10+, tu as fabriqué ton objet, choisis trois options dans la liste. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL
