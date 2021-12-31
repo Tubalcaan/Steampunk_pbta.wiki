@@ -42,7 +42,7 @@ Quand tu prédis ce qu'il va t'arriver le lendemain, lance DES
 > Le MC ou le PJ doit répondre sincèrement à tes questions, même s'il n'en connaît pas encore les réponses. Une fois dites, ces vérités sont écrites dans le marbre et ne pourront pas changer d'ici le jour suivant.
 
 ## Révélations
-Quand tu _Révèles_, pose une question supplémentaire. Tu as +2 au lieu de +1 sur ta prochaine action en lien avec les questions
+Quand tu _Révèles_, pose une question supplémentaire.
 
 # Astrologie (DES)
 Quand tu veux prédire ce qu'il vaut mieux faire le lendemain, en fonction de la position des constellations, lance DES
@@ -66,6 +66,9 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 # Moves avancés
 ## Connaisseur de l'âme humaine
 Quand tu _Lis l'attitude_, un échec équivaut à un 7-9.
+
+## Comprendre les révélations
+Quand tu _Révèles_, tu as +2 au lieu de +1 sur ta prochaine action en lien avec les questions posées
 
 * Parler aux objets
 * Modifier le passé (inventer un fait) pour changer l'avenir
