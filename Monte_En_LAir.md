@@ -21,6 +21,15 @@ Tu as 8 + SOL
 # Moves de rôle
 ## Monte en l'air
 Tu gagnes +1 en CEL ou en ESP au choix
+## Choisis un des Moves suivants
+### Underground (ESP)
+Quand tu veux des renseignements illégaux ou faire jouer tes relations dans le milieu, lance ESP
+* Sur 10+, tu obtiens ton information, tu contactes la bonne personne, etc.
+* Sur 7-9, tu obtiens quelque chose d'approchant, mais pas tout-à-fait ce que tu voulais. Un renseignement à la véracité douteuse, le bras droit plutôt que le chef de gang, etc.
+* Sur 6-, tu te grilles pour un temps, les gens te trouvent un peu trop fouineur à leur goût
+
+### Robin des bois
+Tu reverses régulièrement une partie de tes gains à la communauté Bougre. Les organisations mafieuses y voient de la concurrence pour le contrôle de la population, mais la majorité des gens savent que tu oeuvres pour eux. A moins d'appartenir à une organisation, aucun Bougre ne te fera du mal. Au pire, il évitera la confrontation.
 
 ## Chat perché (CEL)
 Quand tu veux te déplacer de toit en toit, de branche en branche ou en mode parkour, discrètement, rapidement ou pour le simple plaisir d'admirer la ville d'en haut, lance CEL
@@ -42,12 +51,6 @@ Quand tu veux alléger une personne de certains de ses possessions, argent, bijo
 * Sur 7-9, l'objet de ta convoitise est bien dans ta main, mais tu n'as pas été assez discret... Le MC prend la main
 
 > L'objet que tu convoites doit pouvoir être tenu d'une seule main et ne pas être trop évident. Si ta victime porte un seau d'eau, tu ne peux pas t'en saisir sans qu'elle ne le sache.
-
-## Underground (ESP)
-Quand tu veux des renseignements illégaux ou faire jouer tes relations dans le milieu, lance ESP
-* Sur 10+, tu obtiens ton information, tu contactes la bonne personne, etc.
-* Sur 7-9, tu obtiens quelque chose d'approchant, mais pas tout-à-fait ce que tu voulais. Un renseignement à la véracité douteuse, le bras droit plutôt que le chef de gang, etc.
-* Sur 6-, tu te grilles pour un temps, les gens te trouvent un peu trop fouineur à leur goût
 
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
