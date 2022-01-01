@@ -70,7 +70,7 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 
 # Moves avancés
 ## Comprendre les révélations
-Quand tu _Révèles_, tu as +2 au lieu de +1 sur ta prochaine action en lien avec les questions posées
+Quand tu _Révèles_, tu as +1 sur ta prochaine action en lien avec les questions posées
 
 * Appliquer les Augures sur qqun d'autre que toi une fois par jour
 * Parler aux objets
