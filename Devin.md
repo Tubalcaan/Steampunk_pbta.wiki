@@ -26,6 +26,13 @@ Tu as 5 + SOL
 ## Devin
 Tu gagnes +1 en DES
 
+## Choisis un des Moves suivants
+### Connaisseur de l'âme humaine
+Quand tu _Lis l'attitude_, garde 1 supplémentaire.
+
+### Révélations
+Quand tu _Révèles_, pose une question supplémentaire.
+
 ## Augures (DES)
 Quand tu prédis ce qu'il va t'arriver le lendemain, lance DES
 * Sur 12+, ta vision est limpide. Garde 2 et tu pourras dépenser 1 pour poser une question au MC ou à un PJ. De plus, tu as +1 à suivre sur n'importe quel Move demain
@@ -40,13 +47,6 @@ Quand tu prédis ce qu'il va t'arriver le lendemain, lance DES
 * Sur 6-, ta vision est faussée et te fera prendre les mauvaises décisions. Demain sera un très mauvais jour...
 
 > Le MC ou le PJ doit répondre sincèrement à tes questions, même s'il n'en connaît pas encore les réponses. Une fois dites, ces vérités sont écrites dans le marbre et ne pourront pas changer d'ici le jour suivant.
-
-## Choisis un des Moves suivants
-### Connaisseur de l'âme humaine
-Quand tu _Lis l'attitude_, garde 1 supplémentaire.
-
-### Révélations
-Quand tu _Révèles_, pose une question supplémentaire.
 
 ## Astrologie (DES)
 Quand tu veux prédire ce qu'il vaut mieux faire le lendemain, en fonction de la position des constellations, lance DES
