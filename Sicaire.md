@@ -27,7 +27,8 @@ Quand tu veux te faufiler ou te cacher sans te faire détecter par des ennemis s
 * Sur 10+, tu passes inaperçu, tu as +1 à suivre sur ta prochaine action dans ce lieu
 * Sur 7-9, tu es discret, mais la situation se complique pour toi. Le MC t'indiquera ce qu'il se passe
 
-## Faire cracher le morceau
+## Choisis un des Moves suivants
+### Faire cracher le morceau
 Quand tu veux soutirer des renseignements à une personne récalcitrante, pose une question claire et lance...
 
 TEM si tu veux la travailler psychologiquement  
@@ -39,12 +40,12 @@ CEL si tu veux la travailler physiquement
   * Pourquoi ne parles-tu pas ?
   * Quels sont tes objectifs immédiats ?
   * Que veux-tu contre... ?
-* Sur 7-9, tu as ta réponse, mais... Choisis une option de la liste
+* Sur 7-9, choisis une question, mais... Choisis une option de la liste
   * elle est prête à tout pour garder ses secrets, elle tentera de s'échapper par tous les moyens, même les plus extrêmes
-  * elle souhaite ta protection, tu dois lui prouver que tu la protègeras des conséquences de ses révélations
-  * elle jure qu'elle sera vengée de ce que tu lui as fait subit. Le MC s'en assurera
+  * elle souhaite ta protection, tu dois lui prouver que tu la protègeras des conséquences de ce qu'elle va te dire
+  * elle jure qu'elle sera vengée de ce que tu lui as fait subir. Le MC s'en assurera
 
-## Empoisonneur
+### Empoisonneur
 Tu es capable d'utiliser des poisons et d'en fabriquer, si tu as les bons ingrédients.
 
 Tu commences avec 3 doses d'un poison au choix dans la liste :
