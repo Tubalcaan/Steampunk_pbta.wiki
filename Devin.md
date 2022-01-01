@@ -41,10 +41,11 @@ Quand tu prédis ce qu'il va t'arriver le lendemain, lance DES
 
 > Le MC ou le PJ doit répondre sincèrement à tes questions, même s'il n'en connaît pas encore les réponses. Une fois dites, ces vérités sont écrites dans le marbre et ne pourront pas changer d'ici le jour suivant.
 
-## Connaisseur de l'âme humaine
+## Choisis un des Moves suivants
+### Connaisseur de l'âme humaine
 Quand tu _Lis l'attitude_, garde 1 supplémentaire.
 
-## Révélations
+### Révélations
 Quand tu _Révèles_, pose une question supplémentaire.
 
 ## Astrologie (DES)
