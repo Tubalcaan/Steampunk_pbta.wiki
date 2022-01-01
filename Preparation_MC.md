@@ -45,7 +45,7 @@ Un Front est une grande idée. Ex :
 - Découverte de ce qu'il s'est passé il y a 50 ans
 - Mages qui veulent retrouver leur gloire passée
 
-Un Front est composé de personnages, de groupes, de lieux, qui sont des Menaces pour les PJs. Les Menaces peuvent empirer et doivent être (pour l'instant, importantes pour le Front).
+Un Front est composé de personnages, de groupes, de lieux, qui sont des Menaces pour les PJs. Les Menaces peuvent empirer et doivent être ,pour l'instant, importantes pour le Front.
 
 Chaque Menace a un but, qui n'est pas forcément directement lié au Front (découvrir ce qu'il s'est passé, afin d'arriver à son but, par exemple pour détourner l'information)
 
