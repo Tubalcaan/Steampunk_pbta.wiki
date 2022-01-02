@@ -118,7 +118,8 @@ _Continu_
 
 Tu rends un objet, pas plus grand que toi, fragile et friable. L'utiliser risque fortement de le disloquer.
 
-### XXX
+### Piéger
+Tu crées un piège sur un objet en nommant les personnes qui peuvent le toucher. Si un être vivant le touche et qu'il n'est pas dans la liste, il subit immédiatement 3d6 dommages.
 
 ## Maître
 ### Repousser le métal
