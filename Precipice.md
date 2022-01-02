@@ -38,6 +38,7 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 - cavernes (maisons taillées dans la pierre)
 
 # Circuler dans Précipice
-- ponts
-- traboules
+- en Haute ville, les rues sont plus grandes et plates, surtout sur le mont nord
+- traverse : pont qui enjambe la Livine
+- brévie : passage qui relie deux rues à travers les immeubles
 - ruelles sinueuses et pentues
