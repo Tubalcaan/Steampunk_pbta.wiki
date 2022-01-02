@@ -40,7 +40,7 @@ _Concentration_
 
 Tu peux détecter, en écoutant une personne parler, si elle ment ou pas. Le MC te répond sincèrement "oui" ou "non" à la question "cette personne ment-elle à l'instant ?"
 
-### Rendre léger un objet
+### Diminuer le poids d'un objet
 _Continu_
 
 Tu rends un objet plus léger, environ 1/10ème de son poids d'origine. Cet objet ne peut pas faire plus d'une centaine de kilos à la base.
