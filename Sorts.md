@@ -1,3 +1,8 @@
+# Sorts
+Une pierre Nae ne peut jamais être la cible directe d'un Sort, quel qu'il soit. Les pierres Nae sont imperméables à la magie et ne peuvent être détruites ou modifiées par ce biais.
+
+Les conséquences indirectes peuvent bien sûr fonctionner.
+
 # Liste des sorts
 Pour choisir un sort d'un niveau supérieur, il faut avoir au moins 5 sorts du niveau inférieur.
 * Novice (niveau par défaut à la création du personnage)
