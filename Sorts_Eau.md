@@ -2,13 +2,9 @@ Vitesse, Accélération, Gravité, Déplacement, Agilité, Dextérité, Précisi
 
 Accélérer l’effet de quelque chose
 
-Mastery Level 1
-
-
 Mastery Level 2
 
 Projectiles de glace
-Augmentation armure pour les coups connus
 Voir un lieu à travers de l’eau
 Augmenter la vitesse d’un projectile
 Augmenter la vitesse de guérison
@@ -65,12 +61,21 @@ Tu infliges 2d4 dommages à une cible (portée Allonge).
 ### Augmenter la dextérité
 Tu as +1 à suivre pour tout Move basé sur la dextérité.
 
-### XXX
+### Esquiver
+_Continu_
+
+Tu as +1 armure pour tous les dommages dont tu connais l'origine.
 
 ### XXX
 
 ### XXX
+
+## Avancé
+
+## Expert
 
 ## Maître
-### Se déplacer
-Courir extrêmement vite, pour par ex, éviter une balle.
+### Être la vitesse
+_Continu, Douloureux_
+
+Tu cours extrêmement vite. Tu peux par exemple éviter une balle de pistolet.
