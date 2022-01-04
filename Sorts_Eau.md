@@ -28,7 +28,10 @@ Tu as +1 armure pour tous les dommages dont tu connais l'origine.
 ### Projeter de la glace
 Tu projettes (portée Courte) des aiguilles de glace, qui infligent 1d8 dommages.
 
-### XXX
+### Créer un mur
+_Continu_
+
+Tu crées un mur d'eau qui te donne +1 armure.
 
 ## Avancé
 ### Voir dans un miroir d'eau
@@ -62,11 +65,13 @@ _Continu_
 
 Tu peux liquéfier une dizaine de mètres carrés de sol. Y marcher impliquera de s'y enfoncer jusqu'au genou.
 
-### XXX
-### XXX
+### Liquéfier un objet
+_Continu_
 
-Accélérer l’effet de quelque chose
-Augmenter la vitesse de guérison
+Tu liquéfies un objet de 100 kilos maximum. Il garde sa matière, mais il est liquide.
+
+### Accélérer la guérison
+Tu soignes instantanément de 1d6. C'est une guérison naturelle (les membres ne repoussent pas par exemple).
 
 ## Expert
 ### Être léger
@@ -142,12 +147,15 @@ Tu es plus rapide que le mouvement d'un oeil. Un adversaire qui tente de t'infli
 ### Liquéfier un objet
 _Continu, Douloureux_
 
-Tu peux liquéfier un objet de ton choix. Il garde sa matière, mais il est liquide.
+Tu liquéfies un objet de ton choix. Il garde sa matière, mais il est liquide.
 
 ### Détruire la gravité
 _Continu, Douloureux_
 
 Dans une pièce, tu détruis toute gravité. Il n'y a plus aucun cohésion entre les éléments. Seul toi es immunisé.
 
-### XXX
+### Guérir
+_Douloureux_
+
+Tu soignes instantanément une personne. Les plaies se referment et le corps est réparé. Mais c'est une guérison naturelle (les bras ne repoussent pas par exemple).
 
