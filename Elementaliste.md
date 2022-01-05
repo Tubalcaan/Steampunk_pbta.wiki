@@ -1,6 +1,9 @@
 # L'Elémentaliste
 
-Blabla de présentation
+Les Éléméntalistes sont capables d'utiliser les forces élémentaires, le Feu, l'Air, l'Eau, la Terre ou même l'Ether, pour leurs propres objectifs.
+Souvent découverts dans leur petite enfance, ils sont ensuite placés à l'académie élémentaire.
+Autrefois la fierté de leur famille, ils ont aujourd'hui un peu perdu de leur superbe, du fait de la diminution de la puissance magique. Mais avoir un magicien dans la famille reste tout de même un atout non négligeable.
+
 La magie est basé sur la force du mage pour faire plier à sa volonté les forces élémentaires. Pour cela, il doit apprendre des sorts, qui sont en fait des moyens de forcer la nature sans qu'elle puisse se rebeller et demander contrepartie.
 
 # Nom
