@@ -34,7 +34,7 @@ Quand tu _Lis l'attitude_, garde 1 supplémentaire.
 Quand tu _Révèles_, pose une question supplémentaire.
 
 ## Augures (DES)
-Quand tu prédis ce qu'il va t'arriver le lendemain, lance DES
+Quand tu veux prédire ce qu'il va t'arriver le lendemain, lance DES
 * Sur 12+, ta vision est limpide. Garde 2 et tu pourras dépenser 1 pour poser une question au MC ou à un PJ. De plus, tu as +1 à suivre sur n'importe quel Move demain
 * Sur 10+, tu entrevois les événements du lendemain. Garde 2
 * Sur 7-9, l'avenir est assez floue. Garde 1
@@ -48,12 +48,12 @@ Quand tu prédis ce qu'il va t'arriver le lendemain, lance DES
 
 > Le MC ou le PJ doit répondre sincèrement à tes questions, même s'il n'en connaît pas encore les réponses. Une fois dites, ces vérités sont écrites dans le marbre et ne pourront pas changer d'ici le jour suivant.
 
-## Astrologie (DES)
-Quand tu veux prédire ce qu'il vaut mieux faire le lendemain, en fonction de la position des constellations, lance DES
-* Sur 12+, lance une fois 1d6. Tu as +1 en continu sur l'attribut correspondant
-* Sur 10+, lance deux fois 1d6 pour déterminer quels sont les éléments positifs du lendemain. Tu as +1 à suivre sur chacun de tes prochains tests sur l'attribut correspondant
+## Éphéméride (DES)
+Quand tu veux connaître l'élément bénéfique du jour, en fonction de la position des astres, lance DES
+* Sur 12+, lance deux fois 1d6 sur la table et choisis ton résultat préféré. Tu as +1 à suivre sur les 3 prochains tests de l'attribut correspondant
+* Sur 10+, lance deux fois 1d6 sur la table et choisis ton résultat préféré. Tu as +1 à suivre sur ton prochain test sur l'attribut correspondant
 * Sur 7-9, lance une fois 1d6. Tu as +1 à suivre sur ton prochain test sur l'attribut correspondant
-* Sur 6-, lance une fois 1d6 pour déterminer quel est l'élément négatif du lendemain. Tu as -1 en continu sur l'attribut correspondant
+* Sur 6-, lance une fois 1d6 pour déterminer quel est l'élément négatif. Tu as -1 en continu sur l'attribut correspondant
   * 1: Attribut au choix du MC
   * 2: Air (ESP)
   * 3: Terre (SOL)
@@ -61,7 +61,7 @@ Quand tu veux prédire ce qu'il vaut mieux faire le lendemain, en fonction de la
   * 5: Eau (CEL)
   * 6: Ether (DES)
 
-> Tu peux utiliser l'_Astrologie_ sur toi ou sur une seule personne de ton choix chaque jour.
+> Tu peux utiliser l'_Éphéméride_ sur toi ou sur une personne de ton choix chaque jour.
 
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
@@ -73,6 +73,8 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 ## Comprendre les révélations
 Quand tu _Révèles_, tu as +1 sur ta prochaine action en lien avec les questions posées
 
+* Horoscope
+  * choisir le domaine (amour, santé, travail, etc.)
 * Appliquer les Augures sur qqun d'autre que toi une fois par jour
 * Parler aux objets
 * Modifier le passé (inventer un fait) pour changer l'avenir
