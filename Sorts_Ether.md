@@ -1,74 +1,140 @@
-Probabilité, Temps, Espace, Causalité, Lien entre les choses
-Chance, Destin
-
-Mastery Level 1
-
-Voir et entendre tout dans un lieu qu’on connaît (50 miles)
-Gagner un point de Destin qui disparaît rapidement si pas utilisé
-Transformer un type pur de matière en un autre type pur de matière
-Savoir exactement l’heure et à quelle distance d’un point choisi
-Dévier le temps, la cible est désorientée
-Avoir une intuition du futur dans les 10 prochaines secondes, +1 à suivre
-
-Mastery Level 2
-
-Pouvoir lancer un sort Novice de n’importe quel élément, qui est forcément Douloureux
-Pouvoir poser des questions sur le passé ou le futur, les réponses étant énigmatiques
-Connaître les liens familiaux entre 2 personnes (même si elles ne le savent pas elles-mêmes)
-Connaître le destin d’un objet
-Déplacer un objet sans le toucher
-Toucher de déstructuration
-Enregistrer un son, qui sera porté à un moment choisi
-
-Mastery Level 3
-
-Empêcher le lancement d’un effet magique élémentaire
-Améliorer les chances d’un effet élémentaire
-Faire regagner 1 point de Destin à quelqu’un
-Montrer le destin à une personne
-Accélérer le vieillissement d’un objet
-Pouvoir lancer un sort Avancé de n’importe quel élément, qui est forcément Douloureux 
-Se rajeunir ou se vieillir
-Placer un sort dans un objet
-Forcer le Destin : toute dépense de Destin a un effet double
-Lire la vie d’un objet
-
-Mastery Level 4
-
-Changer la probabilité d’un événement, selon l’importance donné par le MC
-Aller d’une seconde en arrière ou en avant
-Se déplacer instantanément dans un lieu proche
-Attraper un objet dans un lieu qu’on connait
-Stopper le temps dans un petit espace
-Projectile de causalité
-
-Mastery Level 5
-
-Etre à deux endroits proches en même temps
-Réparer un objet non Nae en ayant tous les morceaux
-Modifier un objet définitivement : changer ses marqueurs
-
-Mastery Level 6
-
-Téléportation
-Voyage dans le temps
-Créer un objet à partir de n’importe quelle matière
-Changer la cause d’un événement
-Annuler la causalité
-Stopper le temps
-Poser une question
-Annuler l’existence d’un objet non Nae
 # Ether
 ## Novice
-### XXX
-### XXX
-### XXX
-### XXX
-### XXX
-### XXX
-### XXX
+### Voir et entendre à distance
+_Concentration_
+
+Tu vois en entends tout ce qu'il se passe dans un lieu que tu connais à moins de 10km, comme si tu y étais.
+
+### Gagner sa destinée
+Tu gagnes immédiatement un point de Destin. Tu peux dépasser ton maximum. Ce point disparait dans les 10 minutes.
+
+### Transformer les éléments
+_Continu_
+
+Tu transformes jusqu'à 1m3 de matière d'un élément pur (uniquement terre, uniquement eau, etc.) en une quantité équivalente d'un autre élément.
+
+### Savoir le moment et le lieu
+Tu sais immédiatement et avec exactitude l'heure qu'il est et la distance qui te sépare d'un lieu de ton choix.
+
+### Dévier le temps
+Tu dévies subtilement le cours du temps qui entoure une cible à vue. Elle est désorientée.
+
+### Sentir l'avenir
+Tu as une intuition de ton futur pour les 10 prochaines secondes. Tu as +1 à suivre à ton prochain test dans ce laps de temps.
+
+### Enregistrer un son
+Tu peux fixer un son de ton choix (bruit, une phrase dite, etc.) dans le temps et l'espace. Le son sera émis au moment de ton choix, depuis le lieu où tu l'as fixé (tu dois voir l'endroit au moment de lancer ton sort).
+
 ### XXX
 ### XXX
 
 ## Avancé
-### XXX
+### Etre un Novice des éléments
+_Douloureux_
+
+Tu lances un sort Novice d'un élément de ton choix comme si tu le connaissais.
+
+### Rêver le temps
+Tu entrevois les avants et après d'une situation. Si tu _Révèles_ pour comprendre cette situation, un échec devient un 7-9 et un 7-9 devient un 10+.
+
+### Connaître le sang
+Tu connais les liens familiaux (s'ils existent) entre 2 personnes dont tu connais le visage et le nom, même si ces personnes ne connaissent pas ces liens elles-mêmes.
+
+### Connaître le destin d'un objet
+Tu sais ce qu'il va se passer pour un objet dans les prochaines 24h.
+
+### Déplacer un objet
+Tu déplaces un objet que tu peux voir à la vitesse d'un homme qui court, sans même le toucher
+
+### Toucher déstructurant
+La prochaine personne que tu touches subit 2d6 dommages perforants.
+
+### Montrer le destin
+Tu donnes une vision fugace et cryptique de son avenir à une personne.
+
+### Forcer le destin
+_Continu_
+
+Tes dépenses de points de Destin comptent double.
+
+### Changer son âge
+_Continu, Douloureux_
+
+Tu te rajeunis ou tu te vieillis à volonté. Seul ton corps change d'aspect.
+
+## Expert
+Empêcher le lancement d’un effet magique élémentaire
+Améliorer les chances d’un effet élémentaire
+Faire regagner 1 point de Destin à quelqu’un
+Accélérer le vieillissement d’un objet
+Placer un sort dans un objet
+Stopper le temps dans un petit espace
+
+Etre à deux endroits proches en même temps
+### Etre un Avancé des éléments
+_Douloureux_
+
+Tu lances un sort Avancé d'un élément de ton choix comme si tu le connaissais.
+
+### Projeter des causalités
+Tu infliges 3d6 dommages perforants à une cible à vue. Elle est désorientée pendant plusieurs jours.
+
+### Attraper un objet
+Tu attrapes un objet (tenable avec une ou deux mains) dans un endroit que tu connais, où que tu sois.
+
+### Influer sur la probabilité
+Tu influes sur la probabilité qu'un événement se produise, en plus ou en moins. Selon l'importance et la probabilité d'origine de cet événement, le MC déterminera le changement opéré.
+
+### Aller avant ou après
+Tu vas quelques secondes avant ou après l'instant présent. Tu t'y rends physiquement.
+
+### Modifier un objet
+Tu changes les marqueurs existants d'un objet. Cet effet est définitif.
+
+### Lire un objet
+Tu vois tout ce qui est arrivé d'intéressant à cet objet depuis sa création jusqu'à maintenant.
+
+### Se déplacer instantanément
+Tu te déplaces en un clin d'oeil dans un lieu que tu vois.
+
+### Accélérer
+Tu fais tout dix fois plus vite, pendant une minute.
+
+## Maître
+### Se téléporter
+_Douloureux_
+
+Tu te déplaces instantanément dans un lieu que tu connais.
+
+### Voyager dans le temps
+_Douloureux_
+
+Tu te déplaces dans le temps (tu restes au même endroit) au moment de ton choix. Attention, si tu vas avant ta naissance ou après ta mort, tu meurs.
+
+### Rendre un objet éternel
+L'objet de ton choix que tu touches ne subit plus aucun effet. Il sera toujours dans le même état, quelque soit ce qui lui arrive.
+
+### Changer la causalité d’un événement
+_Douloureux_
+
+Tu décides de la cause d'un événement. Plus l'événement est important et a des causes multiples, plus ta décision sera minoritaire. Le MC règlera tout ça pour toi.
+
+### Réparer
+_Douloureux_
+
+Si tu as la majorité des morceaux d'un objet, tu le remets à neuf.
+
+### Stopper le temps
+_Douloureux_
+
+Tu stoppes le temps sur un rayon d'un kilomètre autour de toi. Seul toi est hors du phénomène.
+
+### Poser une question
+_Douloureux_
+
+Tu poses une question, qui doit recevoir une réponse honnête mais cryptique.
+
+### Annuler l’existence d’un objet
+_Douloureux_
+
+L'objet à vue de ton choix n'a jamais existé.
