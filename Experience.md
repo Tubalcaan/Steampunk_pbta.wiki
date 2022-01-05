@@ -23,6 +23,6 @@ Tu ne peux pas posséder autant ou moins de sorts de ta spécialités que de sor
 | Amélioration | Coût | Remarques |
 | :--- | :--- | :--- |
 | Obtenir un sort Novice | 3 XP |  |
-| Obtenir un sort Avancé | 4 XP |  |
+| Obtenir un sort Avancé | 4 XP | Tu dois posséder au moins 5 sorts Novice |
 | Obtenir un sort Expert | 6 XP | Tu dois posséder au moins 5 sorts Avancé |
 | Obtenir un sort Maître | 8 XP | Tu dois posséder au moins 5 sorts Expert |
