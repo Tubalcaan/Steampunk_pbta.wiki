@@ -82,7 +82,7 @@ Quand tu _Révèles_, tu as +1 sur ta prochaine action en lien avec les question
   * Lire une personne
 * Prévoir l'avenir d'une autre personne avec qui tu as un Lien
 * Passer une heure chaque nuit pour avoir +1 où on veut le lendemain sous certaines conditions à choisir dans une liste
-* Obtenir des visions sur la passé d'une personne dont on connaît qq informations (vrai nom, âge, profession)
+* Obtenir des visions sur la passé d'une personne dont on connaît qq informations (vrai nom, date de naissance, profession, lieu de naissance)
   * avantages
   * informations utiles ou informations tout court
   * secrets
