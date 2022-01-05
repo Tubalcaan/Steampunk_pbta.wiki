@@ -6,7 +6,7 @@ _Concentration_
 Tu vois en entends tout ce qu'il se passe dans un lieu que tu connais à moins de 10km, comme si tu y étais.
 
 ### Gagner sa destinée
-Tu gagnes immédiatement un point de Destin. Tu peux dépasser ton maximum. Ce point disparait dans les 10 minutes.
+Tu gagnes immédiatement un point de Destin. Tu peux dépasser ton maximum. Ce point disparait dans les 10 minutes s'il n'est pas utilisé.
 
 ### Transformer les éléments
 _Continu_
@@ -25,8 +25,11 @@ Tu as une intuition de ton futur pour les 10 prochaines secondes. Tu as +1 à su
 ### Enregistrer un son
 Tu peux fixer un son de ton choix (bruit, une phrase dite, etc.) dans le temps et l'espace. Le son sera émis au moment de ton choix, depuis le lieu où tu l'as fixé (tu dois voir l'endroit au moment de lancer ton sort).
 
-### XXX
-### XXX
+### Enregistrer un sort
+Tu places un de tes sorts Novice dans un objet. N'importe qui (conscient que l'objet contient un sort) peut le lancer, comme tu le ferais toi-même. Il bénéficiera des avantages mais subira aussi les conséquences en cas d'échec.
+
+### Créer une bulle de chance
+Une personne à vue de ton choix a +1 à suivre.
 
 ## Avancé
 ### Etre un Novice des éléments
@@ -44,7 +47,7 @@ Tu connais les liens familiaux (s'ils existent) entre 2 personnes dont tu connai
 Tu sais ce qu'il va se passer pour un objet dans les prochaines 24h.
 
 ### Déplacer un objet
-Tu déplaces un objet que tu peux voir à la vitesse d'un homme qui court, sans même le toucher
+Tu déplaces un objet que tu peux voir à la vitesse d'un homme qui court, sans le toucher.
 
 ### Toucher déstructurant
 La prochaine personne que tu touches subit 2d6 dommages perforants.
@@ -63,14 +66,6 @@ _Continu, Douloureux_
 Tu te rajeunis ou tu te vieillis à volonté. Seul ton corps change d'aspect.
 
 ## Expert
-Empêcher le lancement d’un effet magique élémentaire
-Améliorer les chances d’un effet élémentaire
-Faire regagner 1 point de Destin à quelqu’un
-Accélérer le vieillissement d’un objet
-Placer un sort dans un objet
-Stopper le temps dans un petit espace
-
-Etre à deux endroits proches en même temps
 ### Etre un Avancé des éléments
 _Douloureux_
 
