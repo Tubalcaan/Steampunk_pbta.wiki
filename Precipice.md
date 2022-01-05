@@ -22,6 +22,7 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 - quartier des ingénieurs
 - quartier des artistes
 - quartier des commerces
+- quartier de la fête
 - académie technologique
 - académie élémentaire
 - palais du conseil
@@ -35,7 +36,7 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 - plaisirs
 - mercenaires
 - fermes
-- port fluvial de la Livine
+- ports fluviaux de la Livine
 - traverses
 - brévies
 - cavernes (maisons taillées dans la pierre)
