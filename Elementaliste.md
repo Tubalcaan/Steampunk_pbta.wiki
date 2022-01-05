@@ -38,13 +38,13 @@ Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
 * L'Eau et le Feu sont opposés
 
 ```
-         Air
-          |
-          |
-  Feu --- + --- Eau
-          |
-          |
-        Terre
+           Air
+            |
+            |
+  Feu --- Ether --- Eau
+            |
+            |
+          Terre
 ```
 
 > Tu peux choisir d'être un Élémentaliste de l'Ether. Cependant, c'est illégal. Ces magiciens sont chassés et tués à vue, car jugés extrêmement dangereux et imprévisibles.
@@ -55,8 +55,14 @@ Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
 Tu as 2 points d'énergie par niveau de magie (Novice, Avancé, etc.). Lorsque tu n'as plus de point, tu ne peux plus _Lancer un sort_ de ce niveau.  
 Tu refais le plein d'énergie chaque nuit complète.
 
-## Etude académique
+## Prends le Move correspondant
+- Tu es un Élémentaliste d'un des 4 éléments, tu as fait tes études à l'académie comme tout magicien.
+### Etude académique
 Choisis 3 sorts Novice de ta spécialité et 1 sort Novice de chaque autre élément non opposé.
+
+- Tu es un Élémentaliste de l'Ether, tu as réussi à échapper aux autorités jusqu'ici, pour une raison que tu choisis. Mais ça ne durera peut-être pas...
+### Danger public
+Choisis 4 sorts Novice d'Ether.
 
 ## Lancer un sort
 Quand tu lances un sortilège, lance...  
