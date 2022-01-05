@@ -1,10 +1,10 @@
 # L'Elémentaliste
 
-Les Éléméntalistes sont capables d'utiliser les forces élémentaires, le Feu, l'Air, l'Eau, la Terre ou même l'Ether, pour leurs propres objectifs.
-Souvent découverts dans leur petite enfance, ils sont ensuite placés à l'académie élémentaire.
-Autrefois la fierté de leur famille, ils ont aujourd'hui un peu perdu de leur superbe, du fait de la diminution de la puissance magique. Mais avoir un magicien dans la famille reste tout de même un atout non négligeable.
+Les Éléméntalistes sont des magiciens capables d'utiliser les forces élémentaires, le Feu, l'Air, l'Eau, la Terre ou même l'Ether, pour leurs propres objectifs. Souvent découverts dans leur petite enfance, ils sont placés à l'académie élémentaire, pour y apprendre à maîtriser leurs capacités.
 
-La magie est basé sur la force du mage pour faire plier à sa volonté les forces élémentaires. Pour cela, il doit apprendre des sorts, qui sont en fait des moyens de forcer la nature sans qu'elle puisse se rebeller et demander contrepartie.
+Autrefois la fierté de leur famille, ils ont aujourd'hui un peu perdu de leur superbe, du fait de la diminution de la puissance magique et de l'abondance d'objets Nae. Mais posséder un magicien dans la famille reste tout de même un atout non négligeable.
+
+La magie est basé sur la force du mage pour faire plier à sa volonté les forces élémentaires. Pour cela, l'Élémentaliste doit apprendre des sorts, maintes fois répétés et affinés.
 
 # Nom
 Choisis un prénom et un nom de famille
