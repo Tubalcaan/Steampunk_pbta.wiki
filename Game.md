@@ -15,4 +15,4 @@ Les aventures se passent principalement dans Précipice, une ville-colline gigan
 Les PJs vivent dans cette ville. Ils devront faire face à différents problèmes
 - Les intrigues et affaires internes à Précipice : vol, corruption, attaques, jeux politiques, enjeux commerciaux, corporations
 - Lutte des classes : révolutions, émeutes, grèves, sabotages, magiciens/gens du commun
-- Les créatures : les combattre
+- Les élémentaires : que sont-ils, que veulent-ils ?
