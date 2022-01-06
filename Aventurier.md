@@ -1,6 +1,8 @@
 # L'Aventurier
 
-Blabla de présentation
+Que serait la vie sans le panache et la petite dose d'adrénaline ? Probablement une suite d'événements mornes et sans saveur. La vie de noble assis derrière un bureau, très peu pour toi !
+
+Tu as choisi une vie aventureuse, faite de dangers, de belles à libérer et de vilains à éliminer. Tu es toujours en vadrouille, que ce soit en ville pour sauver la veuve et l'orphelin, ou bien à l'extérieur pour découvrir des contrées encore inconnues.
 
 # Nom
 Choisis un prénom et un nom de famille
