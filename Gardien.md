@@ -2,7 +2,9 @@
 
 Tu es un membre des forces de l'ordre de Précipice. Entraîné plusieurs années, tu es là pour protéger la cité et la population des délits et crimes commis dans la cité, mais aussi des événements qui se déroulent aux abords. Et la plus grosse menace reste bien sûr les élémentaires !
 
-Ton rôle fait de toi quelqu'un de respecté et à qui on obéit. Que tu t'occupes des beaux quartiers ou de la basse-ville, tu es là pour faire régner l'ordre. la loi, c'est toi !
+Ton rôle fait de toi quelqu'un de respecté et à qui on obéit. Que tu t'occupes des beaux quartiers ou de la basse-ville, tu es là pour faire régner l'ordre.
+
+La loi, c'est toi !
 
 # Nom
 Choisis un prénom et un nom de famille
