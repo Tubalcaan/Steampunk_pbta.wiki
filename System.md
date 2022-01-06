@@ -51,6 +51,8 @@ Un Marqueur sert à décrire une chose et indiquer certaines de ses propriétés
 ## Initiative
 Il n'y a pas d'initiative. Le MC, sauf si les PJs sont surpris, donnera la priorité aux PJs.
 
+Les PJs sont invités à décrire ce qu'ils font, si possible de manière imagée et dynamique. Le MC se doit de mettre en avant leurs actions et ne fera que réagir (via des Moves) à que que tentent les PJs.
+
 ## Infliger des dommages
 Lorsqu'un PJ utilise une arme qui n'est pas une arme à feu, il inflige des dommages en fonction de sa SOL.
 | SOL | Dommages |
