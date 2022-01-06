@@ -1,6 +1,8 @@
 # Le Mandataire
 
-Blabla de présentation
+Tu es un employé de l'administration de Précipice.
+
+Tu connais les rouages de la politique, de la commuunauté Noble et du système dont tu fais partie. Tu n'hésites pas à en profiter, pour la bonne cause bien sûr. Tu sais aussi faire appel aux bonnes personnes pour qu'elles te rendent des services. Gagnant-gagnant ? C'est ta devise, surtout quand tu gagnes sur les deux tableaux.
 
 # Nom
 Choisis un prénom et un nom de famille
