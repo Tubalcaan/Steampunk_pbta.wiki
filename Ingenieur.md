@@ -1,6 +1,10 @@
 # L'Ingénieur
 
-Blabla de présentation
+Tu es un inventeur de génie, capable de comprendre le fonctionnement si particulier des pierres Nae et d'en faire des objets extraordinaires.
+
+Une table qui sent la fraise, une armure rebondissante, un train silencieux, aucun problème !
+
+Ton credo, c'est la recherche et la conception d'engins tous plus incroyables les uns que les autres. La science est la réponse à tous les problèmes de l'humanité et tu en es l'étendard !
 
 # Nom
 Choisis un prénom et un nom de famille
