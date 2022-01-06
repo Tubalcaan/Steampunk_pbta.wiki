@@ -1,6 +1,10 @@
 # Le Bien-né
 
-Blabla de présentation
+La cuillère dans la bouche ? En argent bien sûr !
+
+Tu es riche et tu as un nom qui rend tout le monde maniable et servile. La vie n'est-elle pas parfaite ?
+
+Tu comptes bien profiter de tous ces petits avantages.
 
 # Nom
 Choisis un prénom et un nom de famille, si possible parmi les familles puissantes
@@ -29,19 +33,17 @@ Choisis une option dans la liste
   * tu as +1 pour _En imposer_ au nom de ta famille
   * un ou plusieurs membres de ta fratrie veulent ta place et peuvent aller très loin pour l'avoir
 * Tu es le cadet, tout le monde te trouve sympathique et tes actes ont peu d'importance
-  * choisis deux options dans la liste des hobbies
+  * choisis deux options dans la liste des hobbies :
+    - Épéiste : +1 pour _Sortir la lame_
+    - Chasseur : +1 pour _Balancer un projectile_
+    - Diplomate : +1 pour _Lire l'attitude_
+    - Chercheur : +1 pour _Gamberger_
   * un échec en _Bonnes manières_ est considéré comme 7-9
   * ta famille ne prend jamais ta défense publiquement et n'ira pas loin pour t'aider en cas de coup dur
 * Tu es le préféré, pour une raison que tu dois expliquer, on te passe toutes tes bêtises, et il y en a eu beaucoup
   * tu as le Move _Basse cour_ des Bougres
   * tu as +1 pour _Advienne que pourra_
   * tu as plusieurs frères et soeurs, tous te détestent et te rendent la vie impossible
-
-### Hobbies
-- Épéiste : +1 pour _Sortir la lame_
-- Chasseur : +1 pour _Balancer un projectile_
-- Diplomate : +1 pour _Lire l'attitude_
-- Chercheur : +1 pour _Gamberger_
 
 ## Garçonnière
 Bien que tu aies ta place dans la maison familiale, tu as aussi une demeure rien qu'à toi, pour faire tes petites affaires au calme.
