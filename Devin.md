@@ -17,7 +17,7 @@ Choisis un de chaque :
 * Stature imposante, maigre, bien en chair
 
 # Richesse
-Tu as +0
+Tu as -1
 
 # Santé
 Tu as 5 + SOL
