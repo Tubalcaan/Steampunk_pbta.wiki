@@ -25,8 +25,8 @@ Quand tu souhaites donner un ordre à un Bougre, qu'il soit à ton service ou no
 * Sur 10+, le Bougre t'obéira et fera la besogne aussi bien qu'il le peut
 * Sur 7-9, le Bougre t'obéira, mais la mission ne sera pas aussi bien remplie que tu le souhaitais. Un délai plus grand, un résultat moindre, des ennuis collatéraux... Le MC t'indiquera les difficultés engendrées
 
-### Bonnes manières (TEM)
-Quand tu souhaites savoir comment réagir et ne pas commettre d'impair en bonne société, lance TEM
+### Bonnes manières (ESP)
+Quand tu souhaites savoir comment réagir et ne pas commettre d'impair en bonne société, lance ESP
 * Sur 10+, tu réagis correctement, flairant les pièges courtisans dans lesquels ne pas tomber
 * Sur 7-9, ta réaction est hésitante, tu ne commets pas de faute grave, mais la situation ne tourne pas à ton avantage. Le MC réagira en fonction de la situation
 
