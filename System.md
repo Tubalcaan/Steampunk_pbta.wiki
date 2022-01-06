@@ -8,7 +8,7 @@ Lorsqu'une action est incertaine, le PJ ou le MC propose un Move correspondant �
 
 > Afin d'améliorer le résultat du lancer, le PJ peut décider, une fois le résultat obtenu, de consommer tout ou partie de ses points de Destin. Le joueur est invité à expliquer clairement ce qu'il se passe et ce que le Destin a fait pour lui.
 
-Le résultat du test est interprété de la manière suivante :
+Un Move est toujours décrit de la même manière, afin de pouvoir interpréter le résultat du test :
 * `Sur 10+` : le résultat est supérieur ou égal à 10. C'est une réussite franche. Tu as réussi ton Move.
 * `sur 7-9` : le résultat est compris entre 7 et 9 inclus. C'est une réussite partielle. Considère que toi et le MC avez tous les deux réussi.
 * `Sur 6-` : le résultat est de 6 ou moins. Très souvent, cette partie n'est pas explicitée. C'est un échec. Quand tu fais un échec, attends-toi à de sacrées conséquences. Mais console-toi, tu gagnes 1 XP
