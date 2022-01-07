@@ -1,10 +1,10 @@
 # L'Elémentaliste
 
-Les Éléméntalistes sont des magiciens capables d'utiliser les forces élémentaires, le Feu, l'Air, l'Eau, la Terre ou même l'Ether, pour leurs propres objectifs. Souvent découverts dans leur petite enfance, ils sont placés à l'académie élémentaire, pour y apprendre à maîtriser leurs capacités. Seuls les pratiquants de l'Ether, quand ils sont détectés, sont tués, car jugés trop dangereux par la société.
+Tu es l'un des élus, capables d'utiliser les forces élémentaires, le Feu, l'Air, l'Eau, la Terre ou même l'Ether, pour tes propres besoins.
 
-Autrefois la fierté de leur famille, ils ont aujourd'hui un peu perdu de leur superbe, du fait de la diminution de la puissance magique et de l'abondance d'objets Nae. Mais posséder un magicien dans la famille reste tout de même un atout non négligeable.
+Découverts dans ta petite enfance, tu as été placé à l'académie élémentaire, pour y apprendre à maîtriser ton art.
 
-La magie est basé sur la force du mage pour faire plier à sa volonté les forces élémentaires. Pour cela, l'Élémentaliste doit apprendre des sorts, maintes fois répétés et affinés.
+Malgré ce que disent certains, la magie reste un signe que tu es unique, d'aucuns diraient même supérieur.
 
 # Nom
 Choisis un prénom et un nom de famille
