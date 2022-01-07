@@ -1,6 +1,10 @@
 # Le Monte en l'air
 
-Blabla de présentation
+Tu considères le monde comme un espace infini de jeu et tout ce qu'il contient... T'appartient !
+
+Tu cours sur les toits, tu rentres chez les gens, en toute discrétion. De ton perchoir, tu vois des choses que personne d'autre ne peut imaginer.
+
+Tu voles pour vivre, mais aussi pour le plaisir de la rapine. Et tu es plutôt doué.
 
 # Nom
 Choisis un prénom. Choisis aussi un nom de famille ou un surnom
