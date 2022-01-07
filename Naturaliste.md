@@ -1,8 +1,8 @@
 # Le Naturaliste
 
-Blabla de présentation
+Tu es de ceux qui ont été choisis par la nature pour accomplir une tâche que tu découvriras certainement un jour.
 
-Le naturaliste est en accord avec la nature et c'est de là qu'il tire ses capacités. Il sait la respecter et utilise les énergies élémentaires sans contrainte.
+Tout ce que tu sais, c'est que tu peux profiter de capacités extraordinaires de magicien, mais que c'est simplement un prêt, pas un don. La nature est partout et chacun doit être en accord avec elle, pas la maîtriser. Tu es là pour le rappeler régulièrement.
 
 # Nom
 Choisis un prénom. Choisis aussi un nom de famille ou un surnom
