@@ -1,10 +1,10 @@
 # Le Devin
 
-Blabla de présentation
+Certains diraient que tu es un charlatan, mais rien n'est moins vrai.
 
-Le Devin est capable de connaître le passé et l'avenir.
+Tu sens le flux du temps et le cours de la destinée, pour prévoir le futur et voir le passé.
 
-Mieux encore, il peut, en modifiant le passé, modifier l'avenir.
+Le temps n'est qu'un ruisseau, que tu peux dévier à ta guise.
 
 # Nom
 Choisis un prénom. Choisis aussi un nom de famille ou un surnom
