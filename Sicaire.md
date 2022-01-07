@@ -1,6 +1,8 @@
 # Le Sicaire
 
-Blabla de présentation
+Tu vis de l'extorsion et de l'assassinat. Tout un programme !
+
+Pour toi, c'est presque un art : s'approcher de sa cible en silence et sentir son corps se raidir quand ta lame s'enfonce sèchement. Du travail de professionnel, c'est ça ton credo.
 
 # Nom
 Choisis un prénom. Choisis aussi un nom de famille ou un surnom
