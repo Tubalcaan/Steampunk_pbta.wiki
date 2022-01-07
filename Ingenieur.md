@@ -28,7 +28,7 @@ Tu as 8 + SOL
 Tu gagnes +1 en ESP
 
 ## Inventer un objet Nae mineur (ESP)
-Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base, à savoir une pierre Nae et un objet commun, lance ESP
+Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base et une pierre Nae, lance ESP
 
 * Sur 10+, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL
 * Sur 7-9, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL. Choisis une option dans la liste
@@ -81,7 +81,7 @@ Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconn
 > Sur 7-9, il faudra faire des recherches plus approfondies sur l'objet pour pouvoir supprimer les effets négatifs
 
 ## Inventer un objet Nae majeur (ESP)
-Quand tu souhaites fabriquer un objet Nae comportant plusieurs pierres Nae, en ayant les matériaux de base, à savoir les pierres Nae et un objet commun, lance ESP
+Quand tu souhaites fabriquer un objet Nae comportant plusieurs pierres Nae, en ayant les matériaux de base et les pierres Nae, lance ESP
 * Sur 10+, tu as fabriqué ton objet, choisis trois options dans la liste. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL
 * Sur 7-9, tu as fabriqué ton objet, choisis deux options dans la liste. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL.
   * L'objet produit l'effet voulu
