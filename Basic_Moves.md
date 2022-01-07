@@ -135,13 +135,16 @@ Tu as +1 sur ta prochaine action en relation avec les réponses que tu as obtenu
 Bien sûr, certaines questions peuvent avoir une réponse négative, c’est possible. Si vraiment il n’y a rien d’utile ou de précieux ici, le MC répondra sans doute à cette question en disant « Rien, désolé. »
 
 # Enquêter (ESP)
-Quand tu veux obtenir des informations ou des preuves tangibles sur un mystère, lance ESP
-* Sur 10+, tu as en ta possession une connaissance ou des preuves tangibles de faits passés ou présents. Ils constituent une partie de l'explication du mystère
-* Sur 7-9, tu as vu, lu, trouvé les preuves, mais elles ne sont pas en ta possession. Tu devras trouver un autre moyen de les obtenir si toutefois tu les veux. Le fait d'avoir trouvé ces preuves a des conséquences : des personnes ont découvert que tu enquêtais, tu t'es mis des gens à dos, tu as laissé des traces, etc.
+Quand tu veux obtenir des informations sur une personne, un groupe, un lieu ou un objet, pose une question de la liste et lance ESP
+* Sur 10+, le MC répond honnêtement à ta question. Tu peux en poser une seconde et il y répondra de la même manière
+* Sur 7-9, le MC répond honnêtement à ta question. Cependant, les choses se compliquent : des personnes ont découvert que tu enquêtais, tu t'es mis des gens à dos, tu as laissé des traces, etc.
+  * Où puis-je trouver __________ ?
+  * Qui ou quoi est relié à __________ ?
+  * Quelle relation unit __________ et __________ ?
+  * Comment puis-je intéresser __________ ?
+  * Quels sont les faits passés intéressants à propos de __________ ?
 
 > Enquêter contient tout le processus d'investigation : recherches administratives, planques éventuelles, interrogatoires, visites aux protagonistes, fouilles, récupérations de documents financiers, judiciaires, policiers, etc.
-
-> Attention, certaines preuves demandent des connaissances particulières pour être comprises. Tu les as obtenues, mais cela ne veut pas dire que tu comprendras tous les tenants et aboutissants de ces preuves
 
 > Cette action résume à elle seule un potentiel long processus. Elle peut être utilisée pour dynamiser le jeu ou pour une action très précise que les joueurs n'ont pas l'envie ou le temps de jouer
 
