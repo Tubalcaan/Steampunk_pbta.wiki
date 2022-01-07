@@ -2,6 +2,8 @@
 
 De manière générale, un objet Nae mineur a une RIC supérieure de 1 au même objet classique, tant que l'objet classique est d'une taille raisonnable. La taille de la pierre est généralement proportionnelle à la taille de l'objet modifié. Et plus une pierre est grande, plus elle est chère.
 
+Un objet Nae original (qui n'a pas d'équivalent classique) a par défaut une RIC de +1. Mais bien sûr, cela peut aller beaucoup plus haut.
+
 Les modifications au Gailletin sont souvent plus chères.
 
 Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le MC. Seule restriction, pour les objets à base de Gailletin, c'est le MC qui a le dernier mot sur l'effet précis.
