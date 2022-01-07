@@ -1,4 +1,4 @@
 Penser à :
-- faire les descriptions de [chaque rôle](Character_Creation#3-rôle)
 - décrire [Précipice](Precipice)
 - décrire [autour de Précipice](Ailleurs)
+- faire les Moves avancés de chaque rôle
