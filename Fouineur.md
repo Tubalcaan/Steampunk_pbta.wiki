@@ -1,6 +1,8 @@
 # Le Fouineur
 
-Blabla de présentation
+Tu es un chercheur d'informations et un enquêteur. Tu mets ton nez partout et tu as appris à rester en bons termes avec les gens que tu harcèles.
+
+Une information a toujours de la valeur, il suffit de trouver pour qui.
 
 # Nom
 Choisis un prénom. Choisis aussi un nom de famille ou un surnom
