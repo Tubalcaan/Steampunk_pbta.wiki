@@ -1,6 +1,8 @@
 # Le Mécano
 
-Blabla de présentation
+Le roi du recyclage, c'est toi. Tu récupères tout ce que tu trouves et tu remets à neuf, pour la vente ou ta propre utilisation.
+
+Tu ne fréquentes pas forcément les meilleurs citoyens de Précipice, mais seul le résultat compte. Et puis, c'est pour le bien de la communauté, tout le monde a droit à la modernité !
 
 # Nom
 Choisis un prénom. Choisis aussi un nom de famille ou un surnom
