@@ -40,16 +40,15 @@ Tu gagnes +1 dans l'attribut correspondant.
 > Si tu es un Élémentaliste du Feu, de l'Eau, de la Terre ou de l'Air, tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
 > * L'Air et la Terre sont opposés
 > * L'Eau et le Feu sont opposés
-
-```
-           Air
-            |
-            |
-  Feu --- Ether --- Eau
-            |
-            |
-          Terre
-```
+> ```
+>            Air
+>             |
+>             |
+>   Feu --- Ether --- Eau
+>             |
+>             |
+>           Terre
+> ```
 
 > Si tu es un Élémentaliste de l'Ether, tu ne peux choisir que des sorts d'Ether.
 
