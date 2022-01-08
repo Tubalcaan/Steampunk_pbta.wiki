@@ -33,12 +33,13 @@ Choisis un élément qui sera ta spécialité.
 * Terre (SOL)
 * Feu (TEM)
 * Eau (CEL)
+* Ether (DES). Attention, c'est illégal. Ces magiciens sont chassés et tués à vue, car jugés extrêmement dangereux et imprévisibles.
 
 Tu gagnes +1 dans l'attribut correspondant.
 
-Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
-* L'Air et la Terre sont opposés
-* L'Eau et le Feu sont opposés
+> Si tu es un Élémentaliste du Feu, de l'Eau, de la Terre ou de l'Air, tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
+> * L'Air et la Terre sont opposés
+> * L'Eau et le Feu sont opposés
 
 ```
            Air
@@ -50,22 +51,23 @@ Tu ne peux pas apprendre de sort de l'élément opposé à ta spécialité
           Terre
 ```
 
-> Tu peux choisir d'être un Élémentaliste de l'Ether. Cependant, c'est illégal. Ces magiciens sont chassés et tués à vue, car jugés extrêmement dangereux et imprévisibles.
-
-> Si tu es un Élémentaliste de l'Ether, tu ne peux choisir aucun autre élément que l'Ether, qui est donc ta spécialité. Tu gagnes +1 en DES.
+> Si tu es un Élémentaliste de l'Ether, tu ne peux choisir que des sorts d'Ether.
 
 ## Energie élémentaire
 Tu as 2 points d'énergie par niveau de magie (Novice, Avancé, etc.). Lorsque tu n'as plus de point, tu ne peux plus _Lancer un sort_ de ce niveau.  
-Tu refais le plein d'énergie chaque nuit complète.
+Tu refais le plein d'énergie chaque nuit de repos complète.
 
-## Prends le Move correspondant
-- Tu es un Élémentaliste d'un des 4 éléments, tu as fait tes études à l'académie comme tout magicien.
-### Etude académique
+## Apprentissage
+### Si tu es un Élémentaliste d'un des 4 éléments classiques, tu as fait tes études à l'académie comme tout magicien.
+#### Etude académique
 Choisis 3 sorts Novice de ta spécialité et 1 sort Novice de chaque autre élément non opposé.
 
-- Tu es un Élémentaliste de l'Ether, tu as réussi à échapper aux autorités jusqu'ici, pour une raison que tu choisis. Mais ça ne durera peut-être pas...
-### Danger public
+### Si tu es un Élémentaliste de l'Ether, tu as réussi à échapper aux autorités jusqu'ici, pour une raison que tu choisis. Mais ça ne durera peut-être pas...
+#### Danger public
 Choisis 4 sorts Novice d'Ether.
+
+#### Mentor
+Tu as un Lien avec une personne ou un groupe qui t'a guidé dans ton apprentissage des forces de l'Ether. C'est peut-être ton _Mentor_ qui a découvert tes capacités, ou bien t'a-t-il recueilli... A toi de décider de son identité et de ton Lien avec lui
 
 ## Lancer un sort
 Quand tu lances un sortilège, lance...  
