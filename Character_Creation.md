@@ -20,27 +20,12 @@ Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il e
 # 2. Rang
 Le joueur choisit ensuite le rang de son personnage : Noble ou Bougre. Il note ses Moves de rang.
 ## Noble
-### Holà Mon bon (TEM)
-Quand tu souhaites donner un ordre à un Bougre, qu'il soit à ton service ou non mais que cette demande peut lui causer des problèmes mineurs ou ne l'arrange pas, lance TEM
-* Sur 10+, le Bougre t'obéira et fera la besogne aussi bien qu'il le peut
-* Sur 7-9, le Bougre t'obéira, mais la mission ne sera pas aussi bien remplie que tu le souhaitais. Un délai plus grand, un résultat moindre, des ennuis collatéraux... Le MC t'indiquera les difficultés engendrées
-
 ### Bonnes manières (ESP)
 Quand tu souhaites savoir comment réagir et ne pas commettre d'impair en bonne société, lance ESP
 * Sur 10+, tu réagis correctement, flairant les pièges courtisans dans lesquels ne pas tomber
 * Sur 7-9, ta réaction est hésitante, tu ne commets pas de faute grave, mais la situation ne tourne pas à ton avantage. Le MC réagira en fonction de la situation
 
 ## Bougre
-### Tenir jusqu'au lendemain
-Quand tu veux voir le soleil se lever de nouveau, ne pas mourir de faim ou de soif ou tout simplement arriver à survivre au quotidien malgré ton manque de ressources, lance...
-
-CEL : si tu veux profiter de ta dextérité pour récupérer de quoi survivre encore un misérable jour  
-ESP : si tu veux monter un stratagème ou une embrouille pour arriver à tes fins
-
-* Sur 10+, tu parviens à récupérer de quoi ne pas aggraver ta situation
-* Sur 7-9, tu verras le prochain lever de soleil, mais en moins bonne forme que la veille. Le MC t'indiquera comment les choses ont évolué
-* Sur 6-, ton état de santé empire dramatiquement
-
 ### Basse cour (ESP)
 Quand tu souhaites comprendre le fonctionnement de la communauté Bougre et l'utiliser sans te mettre dans de sales draps, lance ESP
 * Sur 10+, tu parviens à tes fins sans encombre. Tu peux rencontrer un Bougre sans risquer ta peau, tu peux naviguer dans les rues sans te faire trancher la gorge, etc.
