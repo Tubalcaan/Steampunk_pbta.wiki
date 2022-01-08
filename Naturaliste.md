@@ -1,6 +1,6 @@
 # Le Naturaliste
 
-Tu es de ceux qui ont été choisis par la nature pour accomplir une tâche que tu découvriras certainement un jour.
+Tu es de ceux qui ont été choisis par la nature pour accomplir une tâche que tu découvriras certainement un jour. Tu apprends le fragile équilibre entre ce que tu peux faire et ce que cela coûte, au jour le jour.
 
 Tout ce que tu sais, c'est que tu peux profiter de capacités extraordinaires de magicien, mais que c'est simplement un prêt, pas un don. La nature est partout et chacun doit être en accord avec elle, pas la maîtriser. Tu es là pour le rappeler régulièrement.
 
@@ -32,9 +32,6 @@ Tu gagnes 1 point d'équilibre par heure passée à méditer dans un lieu nature
 
 ## La nature est mon amie
 Quand tu es dans un espace naturel, tu es à l'aise. Tu reconnais les plantes les plus communes, tu es capable de te nourrir, les animaux sauvages ont un comportement neutre avec toi, tant que tu ne déranges pas l'ordre établi.
-
-## Mentor
-Tu as un Lien avec une personne qui t'a guidé dans ton apprentissage des forces élémentaires et du subtil équilibre entre toi et la nature. C'est peut-être cette personne qui a découvert tes capacités et c'est certainement elle aussi un Naturaliste. A toi de décider de son identité et de ton Lien avec elle
 
 ## Choisis un des Moves suivants
 ### Chaman
