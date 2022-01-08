@@ -26,7 +26,7 @@ Tu as 8 + SOL
 ## Bien-né
 Tu gagnes +1 en TEM
 
-## Héritier
+## Famille
 Choisis une option dans la liste
 * Héritier : tu es l'aîné de la famille et donc l'héritier direct
   * tu as +1 RIC
