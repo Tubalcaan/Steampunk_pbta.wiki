@@ -34,11 +34,16 @@ Tu gagnes 1 point d'équilibre par heure passée à méditer dans un lieu nature
 Quand tu es dans un espace naturel, tu es à l'aise. Tu reconnais les plantes les plus communes, tu es capable de te nourrir, les animaux sauvages ont un comportement neutre avec toi, tant que tu ne déranges pas l'ordre établi.
 
 ## Choisis un des Moves suivants
-### Chaman
-Tu as le don extrêmement rare de pouvoir soigner les êtres vivants. Tu peux faire _Appel aux forces élémentaires_ pour donner 1d6 Santé.
+### Guérisseur
+Quand tu veux soigner un être de chair et de sang, touche ta cible et fais _Appel aux forces élémentaires_ en utilisant la SOL de ta cible pour lui faire gagner 1d6+1 Santé.
 
-### Combattant
+> C'est un soin extrêmement puissant et rare, qui permet d'enlever les cicatrices éventuelles, de faire repousser les membres, etc. Il ne permet pas de soigner un être qui aurait 0 Santé.
+
+### Guerrier
 Tu as +1 quand tu fais _Appel aux forces élémentaires_ pendant un combat.
+
+### Chaman
+Dans la communauté Bougre, si tu te présentes comme Chaman, tu as +1 à suivre pour les tests utilisant TEM.
 
 ## Appel aux forces élémentaires
 Quand tu souhaites que les forces du Feu, de l'Eau, de la Terre, de l'Air ou de l'Ether se manifestent en exécutant une tâche pour toi, lance...
