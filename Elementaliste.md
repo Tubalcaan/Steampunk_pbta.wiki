@@ -1,8 +1,8 @@
 # L'Elémentaliste
 
-Tu es l'un des élus, capables d'utiliser les forces élémentaires, le Feu, l'Air, l'Eau, la Terre ou même l'Ether, pour tes propres besoins.
+Tu es l'un des élus, capable d'utiliser les forces élémentaires, le Feu, l'Air, l'Eau, la Terre ou même l'Ether, pour tes propres besoins.
 
-Découverts dans ta petite enfance, tu as été placé à l'académie élémentaire, pour y apprendre à maîtriser ton art.
+Découvert dans ta petite enfance, tu as été placé à l'académie élémentaire, pour y apprendre à maîtriser ton art.
 
 Malgré ce que disent certains, la magie reste un signe que tu es unique, d'aucuns diraient même supérieur.
 
