@@ -7,7 +7,7 @@ Tu es riche et tu as un nom qui force le respect ou la crainte. La vie n'est-ell
 La vie est courte et tu as été gâté, ce serait dommage de ne pas en profiter...
 
 # Nom
-Choisis un prénom et un nom de famille, si possible parmi les familles puissantes
+Choisis un prénom et un nom de famille, les familles puissantes de Précipice.
 
 # Aspect
 Choisis un de chaque :
