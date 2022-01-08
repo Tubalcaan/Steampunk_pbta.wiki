@@ -28,19 +28,20 @@ Tu gagnes +1 en TEM
 
 ## Héritier
 Choisis une option dans la liste
-* Tu es l'aîné de la famille et donc l'héritier direct
+* Héritier : tu es l'aîné de la famille et donc l'héritier direct
   * tu as +1 RIC
-  * tu as +1 pour _En imposer_ au nom de ta famille
-  * un ou plusieurs membres de ta fratrie veulent ta place et peuvent aller très loin pour l'avoir
-* Tu es le cadet, tout le monde te trouve sympathique et tes actes ont peu d'importance
+  * tu as +1 pour _Négocier_ au nom de ta famille
+  * plusieurs membres de ta fratrie veulent ta place et peuvent aller très loin pour l'avoir
+* Dilettante : tu es le cadet et tes actes ont peu d'importance pour l'avenir de ta famille
   * choisis deux options dans la liste des hobbies :
     - Épéiste : +1 pour _Sortir la lame_
     - Chasseur : +1 pour _Balancer un projectile_
-    - Diplomate : +1 pour _Lire l'attitude_
+    - Courtisan : +1 pour _Lire l'attitude_
     - Chercheur : +1 pour _Gamberger_
+    - Enquêteur : +1 pour _Enquêter_
   * un échec en _Bonnes manières_ est considéré comme 7-9
-  * ta famille ne prend jamais ta défense publiquement et n'ira pas loin pour t'aider en cas de coup dur
-* Tu es le préféré, pour une raison que tu dois expliquer, on te passe toutes tes bêtises, et il y en a eu beaucoup
+  * ta famille ne prend jamais ta défense publiquement et fera le minimum pour t'aider
+* Chouchou : tu es le préféré, pour une raison que tu dois expliquer, on te passe toutes tes bêtises, et il y en a eu beaucoup
   * tu as le Move _Basse cour_ des Bougres
   * tu as +1 pour _Advienne que pourra_
   * tu as plusieurs frères et soeurs, tous te détestent et te rendent la vie impossible
