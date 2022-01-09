@@ -35,7 +35,7 @@ Choisis une option dans la liste
 * Dilettante : tu es le cadet et tes actes ont peu d'importance pour l'avenir de ta famille
   * choisis deux options dans la liste des hobbies :
     - Épéiste : +1 pour _Sortir la lame_
-    - Chasseur : +1 pour _Balancer un projectile_
+    - Chasseur : +1 pour _Tirer_
     - Courtisan : +1 pour _Lire l'attitude_
     - Chercheur : +1 pour _Gamberger_
     - Enquêteur : +1 pour _Enquêter_
