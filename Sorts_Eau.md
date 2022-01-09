@@ -6,7 +6,7 @@ Se déplacer plus vite
 Tu as +1 à suivre pour _Advienne que pourra_.
 
 ### Augmenter la précision
-Tu as +1 à suivre pour _Balancer un projectile_.
+Tu as +1 à suivre pour _Tirer_.
 
 ### Purifier l'eau
 Tu purifies une dizaine de litres d'eau.
