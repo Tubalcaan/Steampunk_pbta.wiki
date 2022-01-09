@@ -1,7 +1,7 @@
 Les Moves sont les actions que peuvent faire les PJs.
 
-[Sortir la lame](#sortir-la-lame-cel)  
-[Balancer un projectile](#balancer-un-projectile-cel)  
+[Sortir la lame](#sortir-la-lame-sol)  
+[Tirer](#tirer-cel)  
 [Advienne que pourra](#advienne-que-pourra)  
 [Aider ou interférer](#aider-ou-interférer)  
 [Négocier](#négocier-tem)  
@@ -16,7 +16,7 @@ Les Moves sont les actions que peuvent faire les PJs.
 [Fin de session](#fin-de-session)
 
 # Sortir la lame (SOL)
-Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou quand cet ennemi t'attaque et que tu le vois arriver), lance CEL
+Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou quand cet ennemi t'attaque et que tu le vois arriver), lance SOL
 * Sur 10+, tu infliges tes dommages à l'ennemi, en évitant une riposte. Tu peux décider de t'exposer à sa riposte pour infliger plus de dommages
 * Sur 7-9, tu infliges tes dommages à l'ennemi, mais tu subis une riposte de sa part
 
@@ -24,7 +24,7 @@ Quand tu attaques un ennemi en mêlée conscient de ce qui va lui arriver (ou qu
 
 > La contre-attaque de l’ennemi peut être n’importe quelle action du MC en rapport avec l’adversaire.
 
-# Balancer un projectile (CEL)
+# Tirer (CEL)
 Quand tu vises ou attaques un ennemi à distance, lance CEL
 * Sur 10+, c’est un coup au but, inflige tes dommages
 * Sur 7-9, inflige tes dommages et choisis une option :
@@ -32,11 +32,11 @@ Quand tu vises ou attaques un ennemi à distance, lance CEL
   * Tu tires au jugé : divise tes dommages par 2.
   * Tu dois t'y reprendre à plusieurs fois : épuise 1 munition.
 
-> Balancer un projectile correspond à une séquence de tir complète, à savoir, préparer une arme de jet ou de lancer, viser puis tirer. L’avantage d’utiliser une arme à distance, c’est que l’attaquant est moins susceptible de prendre des coups en retour. Évidemment, il faut quand même avoir une ligne de tir et des munitions.
+> _Tirer_ correspond à une séquence de tir complète, à savoir, préparer une arme de jet ou de lancer, une arme à feu, viser puis tirer. L’avantage d’utiliser une arme à distance, c’est que l’attaquant est moins susceptible de prendre des coups en retour. Évidemment, il faut quand même avoir une ligne de tir et des munitions.
 
 > Sur un 7-9, il faut lire « danger » au sens large. Cela peut être une chute ou se trouver sur la trajectoire d’une épée ou encore révéler sa cachette à ses ennemis. Quoi qu’il en soit, ce danger est imminent et obligera toujours le MC à demander : « Que fais-tu ? ». Assez souvent, cela t'amènera à défier le danger pour l’éviter.
 
-> Si tu lances quelque chose qui n’a pas de munitions (peut-être as-tu une action qui te permet de lancer ton bouclier), tu ne peux pas choisir d’en effacer une. Dans ce cas tu n’as accès qu’aux deux autres options.
+> Si tu tires (ou lances) quelque chose qui n’a pas de munitions (peut-être as-tu une action qui te permet de lancer ton bouclier), tu ne peux pas choisir d’en effacer une. Dans ce cas tu n’as accès qu’aux deux autres options.
 
 # Advienne que pourra
 Quand tu agis malgré une menace imminente ou que tu subis une catastrophe, décris la façon de t'y prendre et lance...
