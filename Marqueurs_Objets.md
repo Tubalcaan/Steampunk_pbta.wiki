@@ -31,7 +31,7 @@
 * `Précis` : cette arme favorise la finesse et utilise CEL au lieu de SOL pour _Sortir sa lame_ et infliger des dommages.
 * `Recharge` : après une attaque, il faut du temps avant de s’en resservir.
 * `Assomme` : provoque des étourdissements au lieu de dommages normaux.
-* `Lancé` : projeté pour blesser quelqu’un. A usage unique. Un 7-9 sur _Balancer un projectile_ avec cette arme ne permet pas de supprimer une munition.
+* `Lancé` : projeté pour blesser quelqu’un. A usage unique. Un 7-9 sur _Tirer_ avec cette arme ne permet pas de supprimer une munition.
 
 ### Armes de mêlée
 * `Contact` : l’arme sert pour le combat au corps à corps, les empoignades, pas plus.
