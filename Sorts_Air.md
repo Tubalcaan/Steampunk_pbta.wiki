@@ -29,7 +29,7 @@ Tu rends ta voix plus impressionnante et sûre d'elle. Tu as +1 à suivre pour _
 Tu rends plus rapide un projectile à vue. Il inflige 1d4 dommages supplémentaires.
 
 ### Guider un projectile
-Tu rends plus précis un projectile à vue. Celui qui _Balance un projectile_ a +1.
+Tu rends plus précis un projectile à vue (tu ne vois pas une balle). Celui qui _Tire_ a +1.
 
 ## Avancé
 ### Dévier un projectile
