@@ -29,7 +29,7 @@ Tu gagnes +1 en CEL
 Tu as +1 pour _En imposer_ par le charme ou la séduction
 
 ### Chasseur
-Quand tu _Balances un projectile_, inflige +1 dommage
+Quand tu _Tires_, inflige +1 dommage
 
 ## Faire des pieds et des mains (CEL)
 Quand tu veux accomplir des actions athlétiques ou acrobatiques, lance CEL
