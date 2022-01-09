@@ -16,7 +16,7 @@ _Continu_
 Tu rends une armure ou un bouclier plus efficace, qui donne +1 armure.
 
 ### Projeter des cailloux
-Tu _Balances un projectile_ fait des petits cailloux, qui inflige 1d6 dommages
+Tu projettes des petits cailloux, qui infligent 1d6 dommages
 
 ### Rendre inamovible
 _Continu_
