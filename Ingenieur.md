@@ -1,4 +1,4 @@
-# L'Ingénieur
+# L'Inventeur
 
 Tu es un inventeur de génie, capable de comprendre le fonctionnement si particulier des pierres Nae et d'en faire des objets extraordinaires.
 
@@ -24,7 +24,7 @@ Tu as 8 + SOL
 
 # Moves de rôle
 
-## Ingénieur
+## Inventeur
 Tu gagnes +1 en ESP
 
 ## Inventer un objet Nae mineur (ESP)
@@ -48,7 +48,7 @@ Tu possèdes un atelier à l'abri des regards indiscrets pour fabriquer/étudier
 
 ## Choisis un des Moves suivants
 ### Star system
-Tu es reconnu par une minorité de Nobles comme un Ingénieur star en devenir. Certains de tes mentors sont prêts à t'aider et à investir en toi. Tu as +1 pour _Négocier_ avec tes mentors afin qu'ils t'aident. A toi d'expliquer qui sont ces mentors.
+Tu es reconnu par une minorité de Nobles comme un Inventeur star en devenir. Certains de tes mentors sont prêts à t'aider et à investir en toi. Tu as +1 pour _Négocier_ avec tes mentors afin qu'ils t'aident. A toi d'expliquer qui sont ces mentors.
 
 ### Chercheur
 Tu as le droit de travailler sur des objets Nae faits à partir de gailletin et de les utiliser dans le cadre de tes recherches.
