@@ -1,4 +1,4 @@
-# Le Mandataire
+# Le Politicien
 
 Tu es un employé de l'administration de Précipice.
 
@@ -24,7 +24,7 @@ Tu as 5 + SOL
 ## Mandataire
 Tu gagnes +1 en ESP ou en TEM au choix
 
-## Politicien
+## Courtisan
 Quand tes Bonnes manières sont mises à l'épreuve, tu as +1
 
 ## Autorité administrative (ESP)
