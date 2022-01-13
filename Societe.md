@@ -57,8 +57,8 @@ Contrairement à la magie, la possession d'objets Nae est soumise au niveau de r
 ## Les Bougres
 Les Enchanteurs sont tout de même toujours très utiles à la communauté Bougre, puisque la possession d'objets technologiques est plus rare.
 
-## Les ingénieurs
-Les fabricants d'objets Nae ont gagné en réputation et certains sont considérés comme de vrais artistes et non plus comme des artisans. Certains ingénieurs très en vue font le régal des participants à un bal, faisant des démonstrations (parfois risquées) de leurs dernières inventions.
+## Les inventeurs
+Les fabricants d'objets Nae ont gagné en réputation et certains sont considérés comme de vrais artistes et non plus comme des artisans. Certains inventeurs très en vue font le régal des participants à un bal, faisant des démonstrations (parfois risquées) de leurs dernières inventions.
 
 # Les élémentaires
 Depuis plusieurs années, ces créatures attaquent les populations, dans les campagnes comme dans les villes. Des bâtiments, des véhicules mais aussi des centaines de personnes sont mortes.
