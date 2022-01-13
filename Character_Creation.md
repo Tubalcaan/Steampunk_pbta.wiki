@@ -44,7 +44,7 @@ Liste des [Moves basiques](Basic_Moves)
 | [Elémentaliste](Elementaliste) | Un magicien tout droit sorti de l'Académie des mages, spécialiste d'un élément [(Liste des sorts)](Elementaliste#liste-des-sorts) |
 | [Inventeur](Ingenieur) | Un spécialiste des objets Nae, capable de fabriquer toutes sortes de gadgets |
 | [Gardien](Gardien) | Un membre des forces de sécurité de Précipice, pour protéger les citoyens à l'intérieur et à l'extérieur |
-| [Mandataire](Mandataire) | Un représentant de Précipice, avec des responsabilités mais aussi du pouvoir [(Mercenaires)](Recruitment) |
+| [Politicien](Mandataire) | Un puissant de Précipice, avec des responsabilités mais aussi du pouvoir et un réseau [(Mercenaires)](Recruitment) |
 | [Aventurier](Aventurier) | Un casse-cou capable de se sortir des situations les plus périlleuses |
 | [Bien-né](Bien_Ne) | Un riche débrouillard qui profite de son statut pour arriver à ses fins |
 
