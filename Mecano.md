@@ -26,7 +26,7 @@ Tu gagnes +1 en ESP ou en CEL au choix
 
 ## Der grüne Punkt (ESP)
 Quand tu veux faire de la récup' et remettre en état un objet, qu'il soit normal ou Nae mineur, en ayant les composants nécessaires, lance ESP
-* Sur 12+, tu as remis l'objet en état, il est quasi comme neuf. Un objet Nae aura un marqueur n-Fiable d'une valeur de 2 + CEL, comme si un Ingénieur l'avait fabriqué lui-même
+* Sur 12+, tu as remis l'objet en état, il est quasi comme neuf. Un objet Nae aura un marqueur n-Fiable d'une valeur de 2 + CEL, comme si un Inventeur l'avait fabriqué lui-même
 * Sur 10+, l'objet fonctionne correctement. Pas neuf, mais c'est tout comme. Un objet Nae aura un marqueur n-Fiable d'une valeur de 1 + CEL
 * Sur 7-9, l'objet est fonctionnel, mais pas plus. On voit immédiatement que c'est de la seconde main, mais ça marche. Un objet Nae aura un marqueur n-Fiable d'une valeur de 0 + CEL
 
