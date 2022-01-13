@@ -57,6 +57,7 @@ Liste des [Moves basiques](Basic_Moves)
 | [Mécano](Mecano) | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
 | [Sicaire](Sicaire) | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
 | [Devin](Devin) | Savant qui utilise les forces du Destin, du passé et de l'avenir |
+| ~~Milicien / Bagarreur~~ | ~~...~~ |
 | ~~Elémentueur~~ | ~~Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles (Chasseur élémentaire, Bestiaire élémentaire, Pour la cause, Spécialité élémentaire)~~ |
 
 # 4. Richesse
