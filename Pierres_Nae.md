@@ -11,7 +11,7 @@ Il existe plusieurs types de pierres :
 | ⚪ | Ecume | ESP | Air | Optique, Son, Goût, Odeur, Toucher |
 | ⚫ | Gailletin | DES | Gailletin | Probabilité, Temps, Espace, Causalité, Lien entre les choses |
 
-Il est donc possible, en partant d'un objet commun et d'une pierre Nae de taille adéquate, de fabriquer un objet Nae. [L'Ingénieur](Ingenieur) est notamment capable de cette prouesse.
+Il est donc possible, en partant d'un objet commun et d'une pierre Nae de taille adéquate, de fabriquer un objet Nae. [L'Inventeur](Ingenieur) est notamment capable de cette prouesse.
 
 >  Un échec en utilisant un Gailletin a des conséquences imprévisibles et souvent inexplicables
 
