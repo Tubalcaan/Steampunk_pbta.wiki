@@ -6,7 +6,7 @@ D'abord considérées comme simples ornements, les pierres Nae ont été réelle
 
 A partir de là, une nouvelle "magie" apparut. Une magie technologique, accessible à tous (ou presque) et améliorant la vie du quotidien. Après plusieurs tatônnements, les pierres sont de mieux en mieux maîtrisées.
 
-Les Nobles se tournent désormais plus volontiers vers les ingénieurs que vers les mages, même si ceux-ci restent respectés. Quant aux Bougres,  ils continuent d'utiliser les talents des Enchanteurs, puisqu'ils ont moins accès à la technologie Nae.
+Les Nobles se tournent désormais plus volontiers vers les inventeurs que vers les mages, même si ceux-ci restent respectés. Quant aux Bougres,  ils continuent d'utiliser les talents des Enchanteurs, puisqu'ils ont moins accès à la technologie Nae.
 
 Quelques années après l'Agonie, des créatures étranges, les élémentaires, s'en sont prises à l'homme. Toutes les villes et campagnes sont touchées. Des habitations sont détruites, des gens tués, des événements étranges se produisent. Les Gardiens de la ville protègent maintenant les gens contre les gens, mais aussi les gens contre les élémentaires.
 
