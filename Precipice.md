@@ -19,7 +19,7 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 
 # Points d'intérêt
 ## Haute ville
-- quartier des ingénieurs
+- quartier des inventeurs
 - quartier des artistes
 - quartier des commerces
 - quartier de la fête
