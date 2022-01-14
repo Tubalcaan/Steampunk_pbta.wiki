@@ -43,7 +43,7 @@ Quand tu veux soigner un être de chair et de sang, touche ta cible et fais _App
 Tu as +1 quand tu fais _Appel aux forces élémentaires_ pendant un combat.
 
 ### Chaman
-Dans la communauté Bougre, si tu te présentes comme Chaman, tu as +1 à suivre pour les tests utilisant TEM.
+Dans la communauté Bougre, si tu te présentes comme Chaman, tu as +1 à suivre sur TEM.
 
 ## Appel aux forces élémentaires
 Quand tu souhaites que les forces du Feu, de l'Eau, de la Terre, de l'Air ou de l'Ether se manifestent en exécutant une tâche pour toi, lance...
