@@ -55,6 +55,7 @@ Liste des [Moves basiques](Basic_Moves)
 | [Naturaliste](Naturaliste) | Un magicien généraliste en accord avec la nature |
 | [Fouineur](Fouineur) | Un enquêteur chevronné, toujours au courant de ce qui se dit dans la rue |
 | [Mécano](Mecano) | Trafiquant d'objets Nae de seconde main, il n'a pas son pareil pour faire du neuf avec du vieux |
+| [Enfant des rues](Enfants_Des_Rues) | Un débrouillard bagarreur, qui connaît et contourne les dangers de la rue |
 | [Sicaire](Sicaire) | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
 | [Devin](Devin) | Savant qui utilise les forces du Destin, du passé et de l'avenir |
 | ~~Milicien / Bagarreur~~ | ~~...~~ |
