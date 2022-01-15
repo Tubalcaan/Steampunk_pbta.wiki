@@ -20,6 +20,7 @@
 
 ## Objets Nae
 * `n Fiabilité` : cet objet, si tu en [Abuses](Basic_Moves#abuser-dun-objet-nae), peut se détériorer
+* `Fragile`: si tu rates un test de Fiabilité, l'objet perd automatiquement 1 de Fiabilité, en plus des effets normaux
 
 ## Armes
 * `n Munitions` : désigne la quantité de munitions pour l’arme de jet correspondante. Le nombre indiqué ne représente pas un décompte précis de flèches, de carreaux ou de billes de frondes, mais une certaine quantité de projectiles.
