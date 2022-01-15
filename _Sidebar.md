@@ -30,6 +30,7 @@
 * [Les élémentaires](Elementaires_MC)
 * [Ambiance](Ambiance)
 * [Background](Background)
+* [Les différents groupes](groupes_MC)
 * [Moves spéciaux du MC](MC_Special_Moves)
 * [Préparer une aventure](Preparation_MC)
 * [PNJ instantanés](PNJ_instant)
