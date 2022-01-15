@@ -41,6 +41,7 @@ Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base et un
 > Il est interdit de fabriquer des objets Nae à base de gailletin. Ses effets sont aléatoires, inconstants et peu maîtrisés. Un objet au gailletin est illégal et son utilisateur est passible de prison (ainsi que le fabricant). Cependant,
 >  * Fabriquer un objet Nae à partir de Gailletin est plus compliqué et donne un malus de -1
 >  * La Fiabilité d'un objet fait avec un Gailletin est toujours baissée de 1 et les effets sont étranges
+>  * Un objet fait avec un Gailletin est _Dangereux_
 >  * Un échec en Inventant un objet Nae (mineur ou majeur) a souvent des conséquences catastrophiques, dont les répercussions les plus graves ne sont pas forcément immédiates. Le MC t'en dira plus si besoin
 
 ## Atelier
