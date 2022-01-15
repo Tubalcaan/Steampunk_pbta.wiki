@@ -11,3 +11,4 @@ Idées : `PENSER À DÉCOUPER ET ENCORE DÉCOUPER, POUR SCHÉMATISER L'HISTOIRE`
 - Les héritiers des mages qui ont causé le cataclysme et qui veulent de nouveau tenter de prendre le pouvoir
 - Les adversaires de ces mages, qui veulent éviter un nouveau cataclysme et qui sont pour une plus grande égalité
 - Comprendre que ce sont les pierres de Nae qui sont à l’origine des attaques
+- les défenseurs de la nature et des élémentaires
