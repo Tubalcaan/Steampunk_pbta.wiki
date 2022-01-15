@@ -44,7 +44,7 @@ Réparer c'est bien, mais encore faut-il avoir accès à du matériel. Quand tu 
   * l'objet est convoité par d'autres personnes
   * l'objet appartient à un PNJ important, et il n'est pas à vendre
 
-## Arnaqueur
+## Arnaqueur / Bagout
 
 ## Choisis un des Moves suivants
 ### Mafieux
