@@ -73,3 +73,6 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 - __________ est un mollasson, mais je vais en faire un dur à cuire, comme moi.
 - __________ est dans des affaires louches.
 
+# Moves avancés
+| Elémentueur | Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles (Chasseur élémentaire, Bestiaire élémentaire, Pour la cause, Spécialité élémentaire) |
+
