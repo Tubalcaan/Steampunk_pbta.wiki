@@ -8,6 +8,26 @@ Les modifications au Gailletin sont souvent plus chères.
 
 Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le MC. Seule restriction, pour les objets à base de Gailletin, c'est le MC qui a le dernier mot sur l'effet précis.
 
+## Idées d'objets à préciser
+- bombe sonore
+- lunettes infra-rouge
+- plaques photographiques
+- monocle amélioré (révéler avec des questions au choix)
+- flèche qui touche tout le temps, mais qui doit rester dans le noir
+- arme plus efficace contre les élémentaires
+- cape d'invisibilité
+- pendentif de probabilité (tord la réalité, convaincre un projectile de ne pas te cibler)
+- enregistreur de son
+- cornet d'écoute lointaine
+- longiverbe : talkie walkie
+- générateur d'air respirable
+- ailes mécaniques
+- baguette qui devient inamovible en l'air
+- bouclier magnétique désarmant
+- passe-partout
+- armure illusion beaux vêements
+- gants accrocheurs
+
 ## Armes
 ### Mêlée
 | Objet | Pierre Nae | Effet | Fiabilité | Prix |
@@ -61,4 +81,4 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | :--- | :--- | :--- | :--- | :--- |
 | Moteur Nae | 🔴 | multiplie l'énergie dégagée par le charbon pour plus de puissance et moins de consommation | 5 | +1 |
 | Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent, motorisé | 5 | +1 |
-| Sac sans fond | ⚫ | quand tu as besoin d’un objet, lance DES. Sur 10+, tu as un objet utile. Sur 7-9, tu as autre chose | 3 | +2 |
+| Sac sans fond | ⚫ | quand tu as besoin d’un objet, lance DES. Sur 10+, tu as un objet utile. Sur 7-9, tu as quelque chose (objet ou vivant) d'autre | 3 | +2 |
