@@ -28,40 +28,34 @@ Tu connais les us et coutumes des Bougres par coeur. Un échec en _Basse cour_ c
 ## Bagarreur
 Quand tu infliges des dommages à mains nues ou avec un arme marquée _Contact_, fais comme si tu avais +1 SOL. Au-delà de +3, lance 1d6 supplémentaire par niveau.
 
-## Der grüne Punkt (ESP)
-Quand tu veux faire de la récup' et remettre en état un objet, qu'il soit normal ou Nae mineur, en ayant les composants nécessaires, lance ESP
-* Sur 12+, tu as remis l'objet en état, il est quasi comme neuf. Un objet Nae aura un marqueur n-Fiable d'une valeur de 2 + CEL, comme si un Inventeur l'avait fabriqué lui-même
-* Sur 10+, l'objet fonctionne correctement. Pas neuf, mais c'est tout comme. Un objet Nae aura un marqueur n-Fiable d'une valeur de 1 + CEL
-* Sur 7-9, l'objet est fonctionnel, mais pas plus. On voit immédiatement que c'est de la seconde main, mais ça marche. Un objet Nae aura un marqueur n-Fiable d'une valeur de 0 + CEL
+## Rafistolage (DES)
+Tu es le roi de la récup' et de la réparation de fortune. Quand tu as besoin d'un petit gadget qui pourrait t'aider, lance DES
+* Sur 10+, prévoyant, tu l'as dans ta poche ! Choisis une option dans la liste
+* Sur 7-9, tu as sur toi un objet utile, mais pas exactement celui qu'il te faut. Choisis deux options dans la liste
+  * l'objet est _Dangereux_
+  * l'objet est _Lent_
+  * l'objet se casse dès sa première utilisation
 
-> Le MC indiquera quels matériels sont nécessaires à la réparation. Ce Move n'inclut pas l'obtention de ces composants
-
-## Marché noir (ESP)
-Réparer c'est bien, mais encore faut-il avoir accès à du matériel. Quand tu veux savoir où trouver un objet réparable ou du matériel qui t'intéresse, même si c'est illégal, lance ESP
-* Sur 10+, tu sais où trouver ce que tu cherches. Tu as +1 à suivre pour _Négocier_
-* Sur 7-9, tu sais où trouver ton bonheur, mais... Choisis une option dans la liste
-  * l'objet est difficile à trouver en ce moment, donc coûteux en argent ou en service
-  * l'objet est convoité par d'autres personnes
-  * l'objet appartient à un PNJ important, et il n'est pas à vendre
-
-## Arnaqueur / Bagout
+Tu as +1 à suivre sur ton prochain Move avec ce gadget.
 
 ## Choisis un des Moves suivants
 ### Mafieux
-### Freelance
+Tu fais partie d'une organisation mafieuse.
+* Tu as +1 pour _En imposer_ quand tu te déclares de cette organisation
+* Tu as +1 pour _Enquêter_ grâce au réseau de l'organisation
 
-### Toujours prêt (DES)
-Quand tu as besoin d'un petit gadget qui pourrait t'aider, lance DES
-* Sur 10+, prévoyant, tu l'as dans ta poche ! Choisis deux options dans la liste
-* Sur 7-9, tu as sur toi un objet utile, mais pas exactement celui qu'il te faut. Choisis une option dans la liste
-  * l'objet n'est pas _Dangereux_ lorsque tu l'utilises
-  * l'objet est un objet commun
-  * l'objet résiste à sa première utilisation
+### Mercenaire
+Tu vends tes services au plus offrant. Ajoute +1 à ta RIC et choisis ta profession :
+* voleur : tu as +1 pour des actions acrobatiques
+* gros bras : tu as +1 pour _En imposer_
+* assassin : tu as +1 quand tu dois être discret
+* espion : tu as +1 pour _Révéler_
 
-> Le PJ devrait expliquer pour quelle raison il avait justement cet objet sur lui. Il n'est pas obligé de le faire, mais c'est rigolo
+### Arnaqueur
+Quand tu _Négocies_, un 7-9 compte pour un 10+. Tu as +1 pour _Lire l'attitude_.
 
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
-* __________ est débrouillard, je vais le prendre sous mon aile.
-* __________ et moi, on est sur un coup.
-* __________ est moralement trop rigide pour moi, difficile de lui faire confiance.
+* __________ est incapable de survivre dans ce monde ; je vais l'aider.
+* On raconte pas mal de choses sur __________.
+* __________ est débrouillard, on pourrait travailler ensemble.
