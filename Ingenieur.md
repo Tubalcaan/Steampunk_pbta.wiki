@@ -34,7 +34,7 @@ Quand tu souhaites fabriquer un objet Nae, en ayant les matériaux de base et un
 * Sur 7-9, tu as fabriqué ton objet, à toi d'en décider l'effet en accord avec le MC. Cet objet a le marqueur n-Fiable égal à 2 + ton bonus de CEL. Choisis une option dans la liste
   * L'objet est moins Fiable que prévu, diminue de 1 son marqueur Fiable
   * L'objet est _Fragile_
-  * L'objet n'est pas si pratique que prévu et tu dois décider d'une contrainte d'utilisation handicapante
+  * L'objet a une contrainte d'[utilisation handicapante](Nae_Handicap)
 
 > Ce Move englobe tout le processus  de conception et de fabrication. Il ne prend pas en compte l'approvisionnement en ressources nécessaires à la fabrication elle-même, à savoir la pierre Nae et l'objet commun.
 
