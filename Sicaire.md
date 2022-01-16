@@ -24,6 +24,9 @@ Tu as 12 + SOL
 ## Sicaire
 Tu gagnes +1 en CEL
 
+## Contrat
+Quand un employeur te désigne une cible et qu'il compte te payer pour la tuer ou pour lui soutirer des informations
+
 ## Passer entre les gouttes (CEL)
 Quand tu veux te faufiler ou te cacher sans te faire détecter par des ennemis sur leurs gardes, lance CEL
 * Sur 10+, tu passes inaperçu, tu as +1 à suivre sur ta prochaine action dans ce lieu
