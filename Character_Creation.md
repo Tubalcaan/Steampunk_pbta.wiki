@@ -12,7 +12,10 @@ Les attributs sont notés de -2 à +3.
 
 A la création, un personnage répartir les modificateurs suivants comme il le souhaite parmi **Célérité (CEL)**, **Solidité (SOL)**, **Tempérament (TEM)** et **Esprit (ESP)** : -1, 0, 0, +1.
 
-**Destinée (DES)** prend la valeur +1. Le PJ a ainsi 1 point de Destin.
+**Destinée (DES)** prend la valeur +1.  
+Le PJ a ainsi 1 point de Destin.
+
+> Une valeur négative en DES permet au MC d'activer son Move spécial _Mauvaise destinée_ autant de fois par session que la valeur de DES (1 fois pour -1, 2 fois pour -2)
 
 ## Santé
 Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il effectue son [Dernier soupir](Basic_Moves#dernier-soupir-des)
