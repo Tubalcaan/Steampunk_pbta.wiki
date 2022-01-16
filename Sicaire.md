@@ -9,10 +9,10 @@ Choisis un prénom. Choisis aussi un nom de famille ou un surnom
 
 # Aspect
 Choisis un de chaque :
-Regard scrutateur, regard assassin, Yeux de défi
-Encapuchonné, chauve, tresses
-Habits sombres, habits de cuir, cape longue
-Corps svelte, corps tatoué, corps musclé
+* Regard scrutateur, regard assassin, Yeux de défi
+* Encapuchonné, chauve, tresses
+* Habits sombres, habits de cuir, cape longue
+* Corps svelte, corps tatoué, corps musclé
 
 # Richesse
 Tu as +0
