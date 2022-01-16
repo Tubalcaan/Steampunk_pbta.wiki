@@ -78,3 +78,7 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 * __________ n'a pas le courage d'aller jusqu'au bout ; il va falloir qu'il apprenne.
 * J'ai juré de protéger __________.
 * __________ ne sait pas qu'il y a un contrat sur un membre de sa famille.
+
+# Moves avancés
+## Professionnel
+Quand tu as une cible désignée par un employeur, tu as +1 contre tout moyen de pression qui est un obstacle pour parvenir jusqu'à elle (intimidation, torture, etc.)
