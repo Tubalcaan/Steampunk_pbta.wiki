@@ -29,5 +29,4 @@
 * `Maladroit`
 * `n Utilisations`
 * `Requiert`
-* `Fragile`
 * `Recharge`
