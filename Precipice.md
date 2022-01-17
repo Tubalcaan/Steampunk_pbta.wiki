@@ -44,7 +44,8 @@ Quartier de la Ravine
 - cavernes (maisons taillées dans la pierre)
 
 # Circuler dans Précipice
-- en Haute ville, les rues sont plus grandes et plates, surtout sur le mont nord
+- en Haute ville, les rues sont plus grandes et plates, surtout au faîte de la grande soeur
 - ruelles sinueuses et pentues dans les parties plus basses
 - traverse : pont qui enjambe la Livine
 - brévie : passage qui relie deux rues à travers les immeubles
+- une partie des habitations et magasins bougres se situent dans la montagne elle-même. la lumière du jour y pénètre rarement. Les ruelles sont sombres et humides, comme dans une grotte
