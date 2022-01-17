@@ -19,12 +19,12 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 
 # Points d'intérêt
 ## Haute ville
-- quartier des inventeurs
+- quartier des inventeurs : c'est là qu'on trouve les fabricants d'objets technologiques et d'objets Nae
 - quartier des artistes
 - quartier des commerces
 - quartier de la fête
-- académie technologique
-- académie élémentaire
+- académie technologique : c'est là que sont formés les inventeurs. Il existe des inventeurs qui ne sont pas passés par l'académie, mais ils ont plus de mal à mettre en avant leurs travaux. L'académie est dirigée par la très ferme Eudora Price, inventrice des Plumes, la fameuse armure automobile
+- académie élémentaire : c'est là que sont formés les élémentalistes les plus renommés. Placés dès leur plus jeune âge dans les mains de leurs professeurs, les étudiants, puis élémentalistes Novices, sont suivis tout au long de leur vie, car ils ne cessent de s'améliorer. Le Grand Maître n'est autre qu'Absolom Valori, le frère cadet d'Isabell Valori, dirigeante de la famille Valori
 - palais du conseil
 - balcons / terrasses
 - traverses
