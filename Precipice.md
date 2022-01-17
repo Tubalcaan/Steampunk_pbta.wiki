@@ -16,6 +16,16 @@ Il y a aux alentours de 300 000 personnes à Précipice
 
 # Le conseil de Précipice
 Précipice est dirigée par un conseil composé de délégués des familles les plus influentes, du délégué de l'académie élémentaire, du délégué de l'académie technologique ainsi que du bas-mestre, le représentant Bougre, qui n'a que rarement l'occasion de faire valoir ses droits.
+* Elizabeth Pankhurst
+* Marcellus Aldridge
+* Theophilus Harteau
+* Luther Devereaux
+* Beatrice Valori
+* Ermelinde Neumann
+* Nikolas Dahmer
+* Eudora Price, Directrice de l'académie technologique
+* Absolom Valori, Grand Maître de l'académie élémentaire
+* Jehtro Engelbach, représentant Bougre (et chef de la plus grande organisation mafieuse)
 
 # Points d'intérêt
 ## Haute ville
@@ -32,13 +42,12 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 - maisons falaises
 
 ## Basse ville
-Quartier de la Ravine
-
 - commerces
 - plaisirs
 - mercenaires
 - fermes
 - ports fluviaux de la Livine
+  - quartier de la Ravine
 - traverses
 - brévies
 - cavernes (maisons taillées dans la pierre)
