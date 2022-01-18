@@ -45,12 +45,13 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 - commerces
 - plaisirs
 - mercenaires
-- fermes
+- fermes : à l'extérieur de la ville, par-delà l'enceinte
 - ports fluviaux de la Livine
   - quartier de la Ravine
 - traverses
 - brévies
 - cavernes (maisons taillées dans la pierre)
+- industries : situées en bas de la ville
 
 # Circuler dans Précipice
 - en Haute ville, les rues sont plus grandes et plates, surtout au faîte de la grande soeur
