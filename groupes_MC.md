@@ -11,10 +11,9 @@ Révolutionnaires, anarchistes, grévistes, saboteurs, syndicats
 Ils sont pour la technologie et contre les mages
 ## Les grandes familles
 Lister les principales familles et leur sphère d'influence (charbon, métal, fermage, Nae, etc.)
-## Le conseil
-Lister les membres et l'influence qu'ils ont
 ## Les élémentaires
 Et leurs défenseurs
 ## Les élémentalistes
+Ceux qui se battent pour l'arrêt de la technologie Nae  
 Ceux qui ont causé l'Agonie et qui veulent retenter de mêler magie et pierres Nae  
 Leurs adversaires
