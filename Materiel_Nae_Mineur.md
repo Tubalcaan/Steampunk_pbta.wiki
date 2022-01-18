@@ -8,26 +8,6 @@ Les modifications au Gailletin sont souvent plus chères. Un objet au gailletin 
 
 Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le MC. Seule restriction, pour les objets à base de Gailletin, c'est le MC qui a le dernier mot sur l'effet précis.
 
-## Idées d'objets à préciser
-- bombe sonore
-- lunettes infra-rouge
-- plaques photographiques
-- monocle amélioré (révéler avec des questions au choix)
-- flèche qui touche tout le temps, mais qui doit rester dans le noir
-- arme plus efficace contre les élémentaires
-- cape d'invisibilité
-- pendentif de probabilité (tord la réalité, convaincre un projectile de ne pas te cibler)
-- enregistreur de son
-- cornet d'écoute lointaine
-- longiverbe : talkie walkie
-- générateur d'air respirable
-- ailes mécaniques
-- baguette qui devient inamovible en l'air
-- bouclier magnétique désarmant
-- passe-partout
-- armure illusion beaux vêements
-- gants accrocheurs
-
 ## Armes
 ### Mêlée
 | Objet | Pierre Nae | Effet | Fiabilité | Prix |
@@ -77,6 +57,25 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Précipice Express | 🔴 | équipé d'un moteur Nae, motorisé | 5 | +6 |
 
 ## Objets et outils communs
+- bombe sonore
+- lunettes infra-rouge
+- plaques photographiques
+- monocle amélioré (révéler avec des questions au choix)
+- flèche qui touche tout le temps, mais qui doit rester dans le noir
+- arme plus efficace contre les élémentaires
+- cape d'invisibilité
+- pendentif de probabilité (tord la réalité, convaincre un projectile de ne pas te cibler)
+- enregistreur de son
+- cornet d'écoute lointaine
+- longiverbe : talkie walkie
+- générateur d'air respirable
+- ailes mécaniques
+- baguette qui devient inamovible en l'air
+- bouclier magnétique désarmant
+- passe-partout
+- armure illusion beaux vêements
+- gants accrocheurs
+
 | Objet | Pierre Nae | Effet | Fiabilité | Prix |
 | :--- | :--- | :--- | :--- | :--- |
 | Moteur Nae | 🔴 | multiplie l'énergie dégagée par le charbon pour plus de puissance et moins de consommation | 5 | +1 |
