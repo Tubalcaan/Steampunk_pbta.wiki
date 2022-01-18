@@ -58,26 +58,35 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 
 ## Objets et outils communs
 - bombe sonore
-- lunettes infra-rouge
 - plaques photographiques
 - monocle amélioré (révéler avec des questions au choix)
 - flèche qui touche tout le temps, mais qui doit rester dans le noir
 - arme plus efficace contre les élémentaires
-- cape d'invisibilité
-- pendentif de probabilité (tord la réalité, convaincre un projectile de ne pas te cibler)
 - enregistreur de son
 - cornet d'écoute lointaine
-- longiverbe : talkie walkie
-- générateur d'air respirable
 - ailes mécaniques
-- baguette qui devient inamovible en l'air
 - bouclier magnétique désarmant
 - passe-partout
-- armure illusion beaux vêements
-- gants accrocheurs
+- armure illusion beaux vêtements
+
+| Couleur | Nom | Attribut | Elément | Influence |
+| :--- | :---  | :--- | :--- | :--- |
+| 🔵 | Goutte | CEL | Eau | Vitesse, Accélération, Gravité, Déplacement |
+| 🟢 | Bourgeon | SOL | Terre | Structure, Densité, Magnétisme, Dureté |
+| 🔴 | Escarbille | TEM | Feu | Energie, Electricité, Chaleur, Lumière |
+| ⚪ | Ecume | ESP | Air | Optique, Son, Goût, Odeur, Toucher |
+| ⚫ | Gailletin | DES | Gailletin | Probabilité, Temps, Espace, Causalité, Lien entre les choses |
 
 | Objet | Pierre Nae | Effet | Fiabilité | Prix |
 | :--- | :--- | :--- | :--- | :--- |
 | Moteur Nae | 🔴 | multiplie l'énergie dégagée par le charbon pour plus de puissance et moins de consommation | 5 | +1 |
 | Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent, motorisé | 5 | +1 |
 | Sac sans fond | ⚫ | quand tu as besoin d’un objet, lance DES. Sur 10+, tu as un objet utile. Sur 7-9, tu as quelque chose (objet ou vivant) d'autre | 3 | +2 |
+| Longiverbe | ⚪ | 2 boîtiers qui permettent de discuter à 2 personnes jusqu'à 500 mètres de distance en terrain dégagé | 5 | +2 |
+| Gants d'escalade | 🟢 | +2 pour grimper | 5 | +2 |
+| Invisibiliseur | ⚪ | Rend son utilisateur invisible en intérieur, 1 fois par jour | 4 | +1 |
+| Cube inamovible | 🟢 | Activé, ce cube reste à l'endroit où il a été activé et ne peut être bougé | 4 | +1 |
+| Lunettes nocturnes | 🔴 | Permet de voir les êtres vivants par la chaleur | 4 | +2 |
+| Bulleur | ⚪ | Génère des bulles d'air respirable | 3 | +1 |
+| Pendentif de probabilité | ⚫ | Permet d'éviter un événement qui impacte directement le porteur, 1 fois par jour | 3 | +3 |
+| Flèche sombre | ⚫ | Touche automatiquement n'importe quelle cible accessible dans un rayon de 100m. Une exposition à la lumière détruit l'objet | 3 | +3 |
