@@ -66,37 +66,37 @@
 | 64 | Améliorer le royaume | Beau parleur | Inventif |
 | 65 | Prendre sa retraite | Lignée | Généreux |
 | 66 | Retrouver un souvenir perdu | Un charme inné | Paranoïaque |
-| 67 | Se battre | Équilibre |  |
-| 68 | Devenir la terreur des criminels | Âmes |  |
-| 69 | Élever des dragons | Vitesse |  |
-| 70 | Répondre aux attentes | Un sens du bien et du mal |  |
-| 71 | Devenir quelqu’un d’autre | Certitude |  |
-| 72 | Faire ce qui ne peut être fait | Le souci du détail |  |
-| 73 | Être remémoré dans les chansons | Abnégation héroïque |  |
-| 74 | Être oublié | Sens de l’orientation |  |
-| 75 | Trouver l’amour véritable | Une grande idée |  |
-| 76 | Perdre la tête | Une entrée cachée de la ville |  |
-| 77 | Se faire plaisir | L’amour de quelqu’un de puissant |  |
-| 78 | Tirer le meilleur parti de quelque chose | Fidélité inconditionnelle |  |
-| 79 | Trouver l’être unique | Fruit exotique |  |
-| 80 | Détruire un artefact | Poison |  |
-| 81 | En mettre plein la vue | Mémoire parfaite |  |
-| 82 | Déclencher un été sans fin | Le langage des oiseaux |  |
-| 83 | Voler dans les airs | La clé d’une porte importante |  |
-| 84 | Trouver l’homme aux six doigts | Travail des métaux |  |
-| 85 | Réveiller les anciens qui sommeillent | Bienfaiteurs mystérieux |  |
-| 86 | Divertir | Nerfs d’acier |  |
-| 87 | Suivre un ordre | Bluffer |  |
-| 88 | Mourir glorieusement | Un loup domestiqué |  |
-| 89 | Être prudent | Un frère perdu depuis longtemps et retrouvé |  |
-| 90 | Faire preuve de gentillesse | Une flèche avec votre nom dessus |  |
-| 91 | Ne pas tout gâcher | Un vrai nom |  |
-| 92 | Découvrir le passé | La chance |  |
-| 93 | Aller là où aucun homme n’est allé avant | L’attention de pouvoirs surnaturels |  |
-| 94 | Faire le bien | Gentillesse |  |
-| 95 | Devenir une bête | Tatouages étranges |  |
-| 96 | Répandre le sang | Une majestueuse barbe |  |
-| 97 | Vivre éternellement | Un livre dans une langue étrange |  |
-| 98 | Chasser la proie la plus dangereuse | Puissance écrasante |  |
-| 99 | Haïr | La folie des grandeurs |  |
-| 100 | Fuir | Le vent dans le dos et une sacré pêche |  |
+| 67 | Se battre | Équilibre | Nerveux |
+| 68 | Devenir la terreur des criminels | Âmes | Heureux |
+| 69 | Élever des dragons | Vitesse | Souriant |
+| 70 | Répondre aux attentes | Un sens du bien et du mal | Apathique |
+| 71 | Devenir quelqu’un d’autre | Certitude | Enjoué |
+| 72 | Faire ce qui ne peut être fait | Le souci du détail | Suspicieux |
+| 73 | Être remémoré dans les chansons | Abnégation héroïque | Grandiloquent |
+| 74 | Être oublié | Sens de l’orientation | Réservé |
+| 75 | Trouver l’amour véritable | Une grande idée | Timide |
+| 76 | Perdre la tête | Une entrée cachée de la ville | Extraverti |
+| 77 | Se faire plaisir | L’amour de quelqu’un de puissant | Vicieux |
+| 78 | Tirer le meilleur parti de quelque chose | Fidélité inconditionnelle | Calculateur |
+| 79 | Trouver l’être unique | Fruit exotique | Fuyant |
+| 80 | Détruire un artefact | Poison | Amical |
+| 81 | En mettre plein la vue | Mémoire parfaite | Occupé |
+| 82 | Déclencher un été sans fin | Le langage des oiseaux | Rêveur |
+| 83 | Voler dans les airs | La clé d’une porte importante | Amusant |
+| 84 | Trouver l’homme aux six doigts | Travail des métaux | Blagueur |
+| 85 | Réveiller les anciens qui sommeillent | Bienfaiteurs mystérieux | Grinçant |
+| 86 | Divertir | Nerfs d’acier | Perfide |
+| 87 | Suivre un ordre | Bluffer | Enfantin |
+| 88 | Mourir glorieusement | Un loup domestiqué | Préoccupé |
+| 89 | Être prudent | Un frère perdu depuis longtemps et retrouvé | Discret |
+| 90 | Faire preuve de gentillesse | Une flèche avec votre nom dessus | Saoul |
+| 91 | Ne pas tout gâcher | Un vrai nom | Nostalgique |
+| 92 | Découvrir le passé | La chance | Triste |
+| 93 | Aller là où aucun homme n’est allé avant | L’attention de pouvoirs surnaturels | Etrange |
+| 94 | Faire le bien | Gentillesse | Intéressant |
+| 95 | Devenir une bête | Tatouages étranges | A l'écoute |
+| 96 | Répandre le sang | Une majestueuse barbe | Maniaque |
+| 97 | Vivre éternellement | Un livre dans une langue étrange | Ignorant |
+| 98 | Chasser la proie la plus dangereuse | Puissance écrasante | Eduqué |
+| 99 | Haïr | La folie des grandeurs | Inspirant |
+| 100 | Fuir | Le vent dans le dos et une sacré pêche | Travailleur |
