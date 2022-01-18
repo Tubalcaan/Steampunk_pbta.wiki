@@ -1,6 +1,7 @@
 # Les forces en présence
 ## La mafia
-Lister les principales organisations mafieuses
+Lister les principales organisations mafieuses  
+Les "oncles" (conseil des parrains)
 ## Les corporations
 Lister les différents corps de mercenaires + marchands + services publics
 ## Les Nobles
