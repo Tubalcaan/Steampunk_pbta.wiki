@@ -187,7 +187,9 @@ Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l
 * Sur 7-9, la Mort te propose un marché. Si ne l'acceptes pas, bye bye
 * Sur 6-, bye bye
 
-> Dans tous les cas, tu dois diminuer de 1 ta DES. D'ailleurs, si tu as déjà 0 en DES au moment de rendre ton dernier soupir, même pas la peine de lancer le dé, c'est bye bye.
+> Dans tous les cas, tu dois diminuer de 1 ta DES. D'ailleurs, si tu as déjà 0 ou moins en DES au moment de rendre ton dernier soupir, même pas la peine de lancer le dé, c'est bye bye.
+
+> Tu peux décider de ne même pas lancer les dés et ce sera bye bye directement
 
 # Fin de session
 Quand une session de jeu se termine :
