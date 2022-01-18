@@ -20,6 +20,8 @@ Un Move est toujours décrit de la même manière, afin de pouvoir interpréter 
 
 > Rarement, le MC peut décider d'appliquer un malus de -1 pour des actions extrêmement complexes.
 
+> De manière générale, un échec qui concerne l'utilisation de l'Ether ou du gailletin a tendance à être plus grave.
+
 ## Probabilités
 | Bonus | 7+ | 10+ | 12+ |
 | :--- | :--- | :--- | :--- |
