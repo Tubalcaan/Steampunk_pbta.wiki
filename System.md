@@ -2,7 +2,6 @@ Le jeu est basé sur un système PBTA.
 
 Les PJs peuvent donc agir via des Moves et le MC a aussi des Moves pour réagir et faire avancer l'histoire.  
 Le MC ne fait pas jet de dés. Il ne fait que réagir à ce qu'il se passe et relance l'action quand nécessaire, souvent en disant `Que fais-tu ?`
-
 # Utiliser les Moves
 Lorsqu'une action est incertaine, le PJ ou le MC propose un Move correspondant à ce qu'il veut faire. Il doit alors, le plus souvent, lancer 2d6 et ajouter l'attribut nécessaire.
 
