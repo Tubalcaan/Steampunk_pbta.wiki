@@ -57,26 +57,6 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Précipice Express | 🔴 | équipé d'un moteur Nae, motorisé | 5 | +6 |
 
 ## Objets et outils communs
-- bombe sonore
-- plaques photographiques
-- monocle amélioré (révéler avec des questions au choix)
-- flèche qui touche tout le temps, mais qui doit rester dans le noir
-- arme plus efficace contre les élémentaires
-- enregistreur de son
-- cornet d'écoute lointaine
-- ailes mécaniques
-- bouclier magnétique désarmant
-- passe-partout
-- armure illusion beaux vêtements
-
-| Couleur | Nom | Attribut | Elément | Influence |
-| :--- | :---  | :--- | :--- | :--- |
-| 🔵 | Goutte | CEL | Eau | Vitesse, Accélération, Gravité, Déplacement |
-| 🟢 | Bourgeon | SOL | Terre | Structure, Densité, Magnétisme, Dureté |
-| 🔴 | Escarbille | TEM | Feu | Energie, Electricité, Chaleur, Lumière |
-| ⚪ | Ecume | ESP | Air | Optique, Son, Goût, Odeur, Toucher |
-| ⚫ | Gailletin | DES | Gailletin | Probabilité, Temps, Espace, Causalité, Lien entre les choses |
-
 | Objet | Pierre Nae | Effet | Fiabilité | Prix |
 | :--- | :--- | :--- | :--- | :--- |
 | Moteur Nae | 🔴 | multiplie l'énergie dégagée par le charbon pour plus de puissance et moins de consommation | 5 | +1 |
@@ -90,3 +70,14 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Bulleur | ⚪ | Génère des bulles d'air respirable | 3 | +1 |
 | Pendentif de probabilité | ⚫ | Permet d'éviter un événement qui impacte directement le porteur, 1 fois par jour | 3 | +3 |
 | Flèche sombre | ⚫ | Touche automatiquement n'importe quelle cible accessible dans un rayon de 100m. Une exposition à la lumière détruit l'objet | 3 | +3 |
+| Bombe sonore | ⚪ | Au bout de 10s, génère un bruit assourdissant à une cinquantaine de mètres à la ronde | 5 | +2 |
+| Ailes planantes | 🔵 | Lancé d'une hauteur, le porteur peut planer sur quelques kilomètres | 4 | +2 |
+
+- plaques photographiques
+- monocle amélioré (révéler avec des questions au choix)
+- arme plus efficace contre les élémentaires
+- enregistreur de son
+- cornet d'écoute lointaine
+- bouclier magnétique désarmant
+- passe-partout
+- armure illusion beaux vêtements
