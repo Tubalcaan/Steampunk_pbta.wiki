@@ -1,4 +1,14 @@
 Penser à :
+- remplir les [forces en présence](groupes_MC)
+- décrire les différents secteurs d'activités
+  - industrie du métal
+  - industrie du charbon
+  - exploitation/vente des pierres Nae
+  - exploitation des fermes
+  - bâtiment
+  - transports (notamment fluviaux)
+  - activités portuaires
+  - commerces divers
 - décrire [autour de Précipice](Ailleurs)
 - faire les Moves avancés de chaque rôle
 - gestion des duels par un Move
