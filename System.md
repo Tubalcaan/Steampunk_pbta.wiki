@@ -66,11 +66,11 @@ Les PJs sont simplement invités à décrire ce qu'ils font, si possible de mani
 Lorsqu'un PJ utilise une arme qui n'est pas une arme à feu, il inflige des dommages en fonction de sa SOL.
 | SOL | Dommages |
 | :--- | :--- |
-| -2 | 1d4 - 2 |
-| -1 | 1d4 |
+| -2 | 1d6 - 4 |
+| -1 | 1d6 - 2 |
 | +0 | 1d6 |
-| +1 | 1d8 |
-| +2 | 1d10 |
-| +3 | 1d12 |
+| +1 | 1d6 + 2 |
+| +2 | 1d6 + 4 |
+| +3 | 1d6 + 6 |
 
 Une arme à feu inflige par défaut 1d6 auquel on ajoute le bonus de dommages de l'arme.
