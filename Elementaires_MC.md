@@ -1,9 +1,18 @@
 # Les élémentaires
+Les élémentaires ont été créés par l'Agonie.
+
 Lors de l'Agonie, un des instigateurs a été traversé par une infinie énergie élémentaire. Il s'en est sorti, mais il a été transformé. Il a pris le rôle de leader des élémentaires.
 
 Il se trouve au milieu d'une zone envahie par la magie élémentaire et les élémentaires viennent régulièrement le voir pour se ressourcer. Sa mission est simple : arrêter l'utilisation des pierres Nae et la magie des Élémentalistes.
 
 Son lieu de résidence est caché derrière une porte magique, que seuls les élémentaires puissants sont capables d'ouvrir.
+
+## Croiser des élémentaires
+Les élémentaires entrent dans les villes et villages. Cependant, plus l'endroit est sauvage et loin de la civilisation, plus les élémentaires sont présents. Ils ne sont pas forcément agressifs, mais leur présence seule peut engendrer des problèmes.
+
+Une forêt, un lac, une montagne peuvent être le lieu de villégiature d'un individu ou d'un groupe.
+
+Ils peuvent aussi être présents dans des lieux fortement imprégnés par les forces élémentaires.
 
 # Marqueurs d'élémentaires
 ## Marqueurs généraux
