@@ -59,3 +59,6 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 * __________ est incapable de survivre dans ce monde ; je vais l'aider.
 * On raconte pas mal de choses sur __________.
 * __________ est débrouillard, on pourrait travailler ensemble.
+
+# Moves avancés
+En tirer la leçon : quand tu fais un échec, tu gagnes +1 à suivre sur ton prochain test du même Move
