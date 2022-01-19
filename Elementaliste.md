@@ -83,6 +83,8 @@ DES pour un sort d'Ether
   * tu attires l'attention ou tu t'exposes. Le MC t'indiquera comment
 * Sur 6-, le sort est raté, tu perds un point d'énergie et ton sort a des conséquences incontrôlables. Si c'est un sort d'Ether, les conséquences sont alors dramatiquement amplifiées
 
+> Un sort _Douloureux_ peut cumuler un autre marqueur _Douloureux_.
+
 [Liste des Sorts](Sorts)
 
 # Liens
