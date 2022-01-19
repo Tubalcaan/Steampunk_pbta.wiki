@@ -1,3 +1,8 @@
+# Les élémentaires
+Lors de l'Agonie, un des instigateurs a été traversé par une infinie énergie élémentaire. Il s'en est sorti, mais il a été transformé. Il a pris le rôle de leader des élémentaires.
+
+Il se trouve au milieu d'une zone envahie par la magie élémentaire et les élémentaires viennent régulièrement le voir pour se ressourcer. Sa mission est simple : arrêter l'utilisation des pierres Nae et la magie des Élémentalistes.
+
 # Marqueurs d'élémentaires
 ## Marqueurs généraux
 * Fourbe : Il est dangereux au-delà du simple fracas des armes.
