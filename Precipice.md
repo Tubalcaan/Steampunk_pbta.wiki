@@ -27,6 +27,15 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 * Absolom Valori, Grand Maître de l'académie élémentaire
 * Jehtro Engelbach, représentant Bougre (et chef de la plus grande organisation mafieuse)
 
+# Les grandes familles Nobles
+* Pankhurst
+* Aldridge
+* Harteau
+* Devereaux
+* Valori
+* Neumann
+* Dahmer
+
 # La mafia
 La mafia est partout dans la communauté Bougre. Il en existe des dizaines, mais certaines sont sorties du lot.
 * Die Familie, dirigée par Jehtro Engelbach
