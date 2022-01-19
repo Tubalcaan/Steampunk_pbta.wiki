@@ -3,6 +3,8 @@ Lors de l'Agonie, un des instigateurs a été traversé par une infinie énergie
 
 Il se trouve au milieu d'une zone envahie par la magie élémentaire et les élémentaires viennent régulièrement le voir pour se ressourcer. Sa mission est simple : arrêter l'utilisation des pierres Nae et la magie des Élémentalistes.
 
+Son lieu de résidence est caché derrière une porte magique, que seuls les élémentaires puissants sont capables d'ouvrir.
+
 # Marqueurs d'élémentaires
 ## Marqueurs généraux
 * Fourbe : Il est dangereux au-delà du simple fracas des armes.
