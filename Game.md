@@ -1,4 +1,4 @@
-La civilisation a découvert l'existence des pierres de Nae il y a plus de 200 ans. A cette époque, la magie, réservée à quelques chanceux à la naissance, avait l’avantage sur la simple technologie.
+La civilisation a découvert l'existence des pierres de Nae il y a plus de 200 ans. A cette époque, la magie, réservée à quelques chanceux à la naissance, avait l’avantage sur la technologie, encore peu développée.
 
 Il y a 100 ans, du jour au lendemain, la magie est devenue moins puissante. Les mages avaient perdu de leurs capacités, sans même savoir pourquoi. Certains prétendent avoir ressenti comme une onde de choc, d'autres assurent avoir vu des traînées multicolores dans le ciel. La seule chose certaine, c'est que la magie est depuis ce jour amoindrie. De nombreux magiciens ont senti dans leur propre corps comme un mal intense, qui les a changés à vie. Les nouveaux magiciens sont eux aussi affaiblis par rapport à ce qu'étaient les magiciens précédents. Cet événement a été nommé l'Agonie.
 
