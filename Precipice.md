@@ -31,7 +31,10 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 La mafia est partout dans la communauté Bougre. Il en existe des dizaines, mais certaines sont sorties du lot.
 * Die Familie, dirigée par Jehtro Engelbach
 * The Sugarman gang, dirigé par Obediah Gunn
-* Les Claude, dirigé par Lorraine Vaugeois 
+* Les Claude, dirigé par Lorraine Vaugeois
+
+## Les "oncles"
+Ce conseil regroupe les principaux chefs mafieux. Les débats sont souvent houleux, les trahisons courantes, mais c'est une des seules manières de pouvoir former un contre-poids au conseil de Précipice.
 
 # Points d'intérêt
 ## Haute ville
