@@ -1,6 +1,8 @@
 # L'Enfant des rues
 
-Bla bla
+Tu es né dans la rue, tu as vécu dans la rue, tu connais la rue.
+
+Depuis tout petit, tu as appris sur le tas toutes les ficelles de la survie dans la communauté bougre. Tu sais te défendre et tirer ton épingle du jeu dans ce monde impitoyable.
 
 # Nom
 Choisis un prénom. Choisis aussi un nom de famille ou un surnom
