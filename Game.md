@@ -7,7 +7,7 @@ Suite à cet événement, de nouvelles variétés de plantes sont apparues, des 
 
 Une centaine d'années plus tard, de nouveaux magiciens viennent au monde, au grand soulagement de la population. Mais le savoir s'est en majorité perdu à tout jamais. La magie revient dans les villes, mais lentement, car tout est à refaire. L'académie élémentaire reprend peu à peu du service.
 
-Malheureusement, les mages ont perdu de leur puissance. Leur magie est moins puissante et aussi plus dangereuse que ne le disent les légendes d'antan. Ils sont toutefois sources de convoitise et de pouvoir, car avoir un mage dans la famille reste un sérieux avantage.
+Malheureusement, les mages ont perdu de leur puissance. Leur magie est limitée mais aussi plus dangereuse que ne le disent les légendes d'antan. Ils sont toutefois sources de convoitise et de pouvoir, car avoir un mage dans la famille reste un sérieux avantage.
 
 # L'essor technologique
 Depuis très longtemps, les pierres Nae sont utilisées comme décorations.
