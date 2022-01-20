@@ -1,6 +1,8 @@
 # L'Oubli
-En un temps indéfini, tous les êtres humains, semble-t-il en même temps, s'endormirent. Avant leur sommeil, certains prétendaient avoir ressenti comme une onde de choc, d'autres assuraient avoir vu des traînées multicolores dans le ciel ou senti leur poitrine les brûler, mais tous se sont assoupis.  
-Après ce qu'il a semblé être plusieurs années (ou des siècles, qui sait), les humains se sont réveillés. Mais le temps avait passé, le monde avait changé, alors qu'eux, non. C'était il y a 500 ans. On nomme cet événement l'Oubli.  
+En un temps indéfini, tous les êtres humains, semble-t-il en même temps, s'endormirent. Avant leur sommeil, certains prétendaient avoir ressenti comme une onde de choc, d'autres assuraient avoir vu des traînées multicolores dans le ciel ou senti leur poitrine les brûler, mais tous se sont assoupis.
+
+Après ce qu'il a semblé être plusieurs années (ou des siècles, qui sait), les humains se sont réveillés. Mais le temps avait passé, le monde avait changé, alors qu'eux, non. C'était il y a 500 ans. On nomme cet événement l'Oubli.
+
 Seuls les mages ne se sont jamais réveillés. Tous ceux qui avaient le pouvoir étaient morts, raidis par la mort, mais à jamais inchangés, conservés pour l'éternité. Pire, plus aucun nouveau-né, dans les années qui suivirent, n'avait le pouvoir de commander aux forces élémentaires.
 
 # L'Eveil
