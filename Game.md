@@ -3,7 +3,7 @@ En un temps indéfini, tous les êtres humains, semble-t-il en même temps, s'en
 
 Après ce qu'il a semblé être plusieurs années (ou des siècles, qui sait), les humains se sont réveillés. Mais le temps avait passé, le monde avait changé, alors qu'eux, non. C'était il y a 500 ans. On nomme cet événement l'Oubli.
 
-Seuls les mages ne se sont jamais réveillés. Tous ceux qui avaient le pouvoir étaient morts, raidis par la mort, mais à jamais inchangés, conservés pour l'éternité. Pire, plus aucun nouveau-né, dans les années qui suivirent, n'avait le pouvoir de commander aux forces élémentaires.
+Seuls les mages ne se sont jamais réveillés. Tous ceux qui avaient le pouvoir étaient morts, mais à jamais inchangés, conservés pour l'éternité. Pire, plus aucun nouveau-né, dans les années qui suivirent, n'avait le pouvoir de commander aux forces élémentaires.
 
 # L'Eveil
 A leur réveil, de nouvelles variétés de plantes étaient apparues, des lacs s'étaient asséchés, des animaux étranges vivaient dans la nature, des reliefs avaient changé, etc.  
