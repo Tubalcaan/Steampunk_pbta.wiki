@@ -3,7 +3,8 @@ Il y a 500 ans, tous les magiciens sont morts en quelques heures, souffrant horr
 
 On se souvient très peu de ce que les mages parvenaient à faire avant et du monde avant l'Agonie. La seule chose dont on est sûr : les forces magiques ont changé et ont été profondément modifiées.
 
-Suite à cet événement, de nouvelles variétés de plantes sont apparues, des lacs se sont soudainement asséchés, des animaux différents sont apparus, des reliefs ont changé, etc. De nouvelles créatures sont aussi apparues, les élémentaires. Elles sont surtout présentes dans les lieux naturels et ne font que défendre leur territoire. Ce sont des créatures directement liées aux forces élémentaires, qui ont des effets divers et variés. Elles sont plus ou moins intelligentes, bien qu'on en ait jamais rencontré d'aussi intelligente qu'un humain.
+Suite à cet événement, de nouvelles variétés de plantes sont apparues, des lacs se sont soudainement asséchés, des animaux différents sont apparus, des reliefs ont changé, etc. Certaines zones ont des comportements étranges. On peut voir des incendies naturelles qui gèlent les arbres, des collines flotter au gré des vents ou bien des poissons étranges nager dans la terre.  
+De nouvelles créatures sont aussi apparues : les élémentaires. Elles sont surtout présentes dans les lieux naturels et ne font que défendre leur territoire. Ce sont des créatures directement liées aux forces élémentaires, qui ont des effets divers et variés. Elles sont plus ou moins intelligentes, bien qu'on en ait jamais rencontré d'aussi intelligente qu'un humain.
 
 Une centaine d'années plus tard, de nouveaux magiciens viennent au monde, au grand soulagement de la population. Mais le savoir s'est en majorité perdu à tout jamais. La magie revient dans les villes, mais lentement, car tout est à refaire. L'académie élémentaire reprend peu à peu du service.
 
