@@ -1,14 +1,16 @@
-# L'Agonie
-Il y a 500 ans, tous les magiciens sont morts en quelques heures, souffrant horriblement. Certains prétendent avoir ressenti comme une onde de choc, d'autres assurent avoir vu des traînées multicolores dans le ciel ou senti leur poitrine les brûler, mais tous ont succombé sans que personne ne puisse rien y faire. On appelle cet événement l'Agonie.
+# L'Oubli
+En un temps indéfini, tous les êtres humains, semble-t-il en même temps, s'endormirent. Avant leur sommeil, certains prétendaient avoir ressenti comme une onde de choc, d'autres assuraient avoir vu des traînées multicolores dans le ciel ou senti leur poitrine les brûler, mais tous se sont assoupis.  
+Après ce qu'il a semblé être plusieurs années (ou des siècles, qui sait), les humains se sont réveillés. Mais le temps avait passé, le monde avait changé, alors qu'eux, non. C'était il y a 500 ans. On nomme cet événement l'Oubli.  
+Seuls les mages ne se sont jamais réveillés. Tous ceux qui avaient le pouvoir étaient morts, raidis par la mort, mais à jamais inchangés, conservés pour l'éternité. Pire, plus aucun nouveau-né, dans les années qui suivirent, n'avait le pouvoir de commander aux forces élémentaires.
 
-On se souvient très peu de ce que les mages parvenaient à faire avant et du monde avant l'Agonie. La seule chose dont on est sûr : les forces magiques ont changé et ont été profondément modifiées.
-
-Suite à cet événement, de nouvelles variétés de plantes sont apparues, des lacs se sont soudainement asséchés, des animaux différents sont apparus, des reliefs ont changé, etc. Certaines zones ont des comportements étranges. On peut voir des incendies naturelles qui gèlent les arbres, des collines flotter au gré des vents ou bien des poissons étranges nager dans la terre.  
+# L'Eveil
+A leur réveil, de nouvelles variétés de plantes étaient apparues, des lacs s'étaient asséchés, des animaux étranges vivaient dans la nature, des reliefs avaient changé, etc.  
+Depuis cette période, certaines zones ont des comportements étranges. On peut voir des incendies naturelles qui gèlent les arbres, des collines qui flottent au gré des vents ou bien des poissons étranges nager dans la terre.  
 De nouvelles créatures sont aussi apparues : les élémentaires. Elles sont surtout présentes dans les lieux naturels et ne font que défendre leur territoire. Ce sont des créatures directement liées aux forces élémentaires, qui ont des effets divers et variés. Elles sont plus ou moins intelligentes, bien qu'on en ait jamais rencontré d'aussi intelligente qu'un humain.
 
-Une centaine d'années plus tard, de nouveaux magiciens viennent au monde, au grand soulagement de la population. Mais le savoir s'est en majorité perdu à tout jamais. La magie revient dans les villes, mais lentement, car tout est à refaire. L'académie élémentaire reprend peu à peu du service.
+Une centaine d'années plus tard, de nouveaux magiciens vinrent au monde, au grand soulagement de la population. Mais le savoir s'était perdu il y a longtemps déjà. La magie revint dans les villes, mais lentement, car tout était à refaire. L'académie élémentaire reprit peu à peu du service.
 
-Malheureusement, les mages ont perdu de leur puissance. Leur magie est limitée mais aussi plus dangereuse que ne le disent les légendes d'antan. Ils sont toutefois sources de convoitise et de pouvoir, car avoir un mage dans la famille reste un sérieux avantage.
+De plus, les mages ont perdu de leur puissance. Leur magie est limitée mais aussi plus dangereuse que ne le disent les légendes d'antan. Ils sont toutefois sources de convoitise et de pouvoir, car avoir un mage dans la famille reste un sérieux avantage.
 
 # L'essor technologique
 Depuis très longtemps, les pierres Nae sont utilisées comme décorations.
