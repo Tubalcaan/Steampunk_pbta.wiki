@@ -1,11 +1,11 @@
-# Le déclin de la magie
-Il y a 100 ans, tous les magiciens sont morts en quelques heures, souffrant horriblement. Certains prétendent avoir ressenti comme une onde de choc, d'autres assurent avoir vu des traînées multicolores dans le ciel ou senti leur poitrine les brûler, mais tous ont succombé sans que personne ne puisse rien y faire. On appelle cet événement l'Agonie.
+# L'Agonie
+Il y a 500 ans, tous les magiciens sont morts en quelques heures, souffrant horriblement. Certains prétendent avoir ressenti comme une onde de choc, d'autres assurent avoir vu des traînées multicolores dans le ciel ou senti leur poitrine les brûler, mais tous ont succombé sans que personne ne puisse rien y faire. On appelle cet événement l'Agonie.
 
-Suite à cet événement, de nouvelles variétés de plantes sont apparues, des lacs se sont soudainement asséchés, etc.
+Suite à cet événement, de nouvelles variétés de plantes sont apparues, des lacs se sont soudainement asséchés, des animaux différents sont apparus, des reliefs ont changé, etc. De nouvelles créatures sont aussi apparues, les élémentaires. Elles sont surtout présentes dans les lieux naturels et ne font que défendre leur territoire.
 
-Après quelques mois, certains nouveaux-nés furent détectés comme ayant des capacités magiques, ce qui fut un soulagement. Mais le savoir oral s'était à tout jamais perdu. Heureusement, des lieux comme l'académie élémentaire détenaient encore le savoir des anciennes générations et après des années de disette, l'académie était de nouveau un lieu de vie et de connaissance.
+Une centaine d'années plus tard, de nouveaux magiciens naissent, ce qui fut un soulagement. Mais le savoir s'est en majorité perdu à tout jamais. La magie revient dans les villes, mais lentement, car tout est à refaire. L'académie élémentaire reprend du service.
 
-Malheureusement, les mages avaient perdu de leur puissance. Ils s'aperçurent qu'ils n'étaient plus aussi puissants que l'étaient leurs prédécesseurs.
+Malheureusement, les mages ont perdu de leur puissance. Leur magie est moins puissante et aussi plus dangereuse.
 
 # L'essor technologique
 La civilisation a découvert l'existence des pierres de Nae il y a plus de 200 ans. A cette époque, la magie, réservée à quelques chanceux à la naissance, avait l’avantage sur la technologie, encore peu développée.
