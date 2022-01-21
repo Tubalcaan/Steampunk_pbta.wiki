@@ -12,5 +12,5 @@ Lister les principales familles et leur sphère d'influence (charbon, métal, fe
 Et leurs défenseurs
 ## Les élémentalistes
 Ceux qui se battent pour l'arrêt de la technologie Nae  
-Ceux qui ont causé l'Agonie et qui veulent retenter de mêler magie et pierres Nae  
+Ceux qui ont causé l'Agonie et qui veulent retenter de mêler magie et pierres Nae : le Conseil Infini  
 Leurs adversaires
