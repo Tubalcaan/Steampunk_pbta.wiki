@@ -26,6 +26,15 @@ Leur quotidien est épuisant et il est très difficile d'arriver à monter dans 
 
 Les relations entre Nobles et Bougres sont majoritairement professionnelles. Il n'est pas interdit à un Noble de se lier d'amitié avec un Bougre. Une relation amoureuse sera très mal vue, surtout pour des membres des familles majeures.
 
+### La mafia
+La mafia est partout dans la communauté Bougre. Il en existe des dizaines, mais certaines sont sorties du lot.
+* Die Familie, dirigée par Jehtro Engelbach
+* The Sugarman gang, dirigé par Obediah Gunn
+* Les Claude, dirigé par Lorraine Vaugeois
+
+### Les "oncles"
+Ce conseil regroupe les principaux chefs mafieux. Les débats sont souvent houleux, les trahisons courantes, mais c'est une des seules manières de pouvoir former un contre-poids au conseil de Précipice.
+
 # La justice
 La justice est appliquée dans les tribunaux. Les familles nobles ont très souvent à leur services des juristes et avocats. Les Bougres, eux, sont jugés de manière plus expéditive. Les preuves les plus évidentes sont souvent les meilleures, si l'on met à part les juges corrompus.
 
