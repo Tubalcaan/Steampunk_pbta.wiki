@@ -27,8 +27,8 @@ Leur quotidien est épuisant et il est très difficile d'arriver à monter dans 
 Les relations entre Nobles et Bougres sont majoritairement professionnelles. Il n'est pas interdit à un Noble de se lier d'amitié avec un Bougre. Une relation amoureuse sera très mal vue, surtout pour des membres des familles majeures.
 
 ### La mafia
-La mafia est partout dans la communauté Bougre. Il en existe des dizaines, mais certaines sont sorties du lot.
-* Die Familie, dirigée par Jehtro Engelbach
+La mafia est partout dans la communauté Bougre. Il en existe des dizaines, mais certaines sortent du lot.
+* Die Familie, dirigée par Jehtro Engelbach, la plus grande organisation
 * The Sugarman gang, dirigé par Obediah Gunn
 * Les Claude, dirigé par Lorraine Vaugeois
 
