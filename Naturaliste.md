@@ -93,9 +93,10 @@ DES pour un sort d'Ether. Attention, faire appel aux forces de l'Ether est illé
 >   * Augmenter la probabilité qu'un pont se brise sous le poids d'une armée
 > * Percevoir
 >   * Détecter et localiser un incendie, un cours d'eau, etc.
+>   * Détecter l'utilisation récente de la magie
 >   * Savoir exactement où tu es et quelle heure il est
 
-> Tu as accès à de grands pouvoirs, mais comme tu le sais, cela vient avec de grandes responsabilités. Si l'effet que tu choisis d'obtenir a un impact important (faire se déplacer un bâtiment entier, créer une tempête, etc.), le MC peut exceptionnellement te donner un malus de -1. Sache aussi que plus l'effet désiré est grandiose, plus l'échec sera catastrophique.
+> Tu as accès à de grands pouvoirs, mais comme tu le sais, cela vient avec de grandes responsabilités. Si l'effet que tu choisis d'obtenir a un impact important (faire se déplacer un bâtiment entier, créer une tempête, etc.), le MC peut exceptionnellement te donner un malus de -1 ou -2. Sache aussi que plus l'effet désiré est grandiose, plus l'échec sera catastrophique.
 
 # Liens
 Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec lesquels tu es lié :
