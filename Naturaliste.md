@@ -65,6 +65,8 @@ DES pour un sort d'Ether. Attention, faire appel aux forces de l'Ether est illé
 
 > Si tu as fait ta demande aux forces de l'Ether, un échec sera d'autant plus dramatique et aura des conséquences désastreuses.
 
+> Une pierre Nae ne peut jamais être une cible directe. Tu peux écraser une pierre sous une tonne de terre, laisser une pierre dans un incendie, aucun problème. Mais tu ne peux pas la cibler, l'incinérer directement, la faire passer par un vortex temporel, etc.
+
 > Les tâches demandées permettent d'interagir plus ou moins de ces manières-là. A toi d'être imaginatif
 > * Créer
 >   * Créer un monticule de terre
