@@ -1,4 +1,5 @@
 Penser à :
+- objets Nae polymorphes
 - remplir les [forces en présence](groupes_MC)
 - décrire les différents secteurs d'activités
   - industrie du métal
