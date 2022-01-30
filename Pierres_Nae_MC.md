@@ -16,6 +16,8 @@ La taille et la gravure sont des opérations très complexes car si l’on frapp
 
 La Magie Nae peut impacter le vivant.
 
+Une pierre Nae ainsi activée peut être mise sur un objet ou bien servir de catalyseur à un mage, qui pourra ainsi atteindre une puissance inégalée.
+
 # Runes Nae
 * Créer
 * Détruire
