@@ -20,6 +20,9 @@ Tu a donc 1 point de Destin.
 ## Santé
 Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il effectue son [Dernier soupir](Basic_Moves#dernier-soupir-des)
 
+## Etats
+Certains effets (magie, poison, choc, etc.) peuvent modifier l'état du personnage. Un état est en relation avec un attribut. Lorsqu'un état est coché, l'attribut est considéré comme ayant un malus continu de -1.
+
 # 2. Rôle
 Choisis ensuite ton rôle parmi :
 
