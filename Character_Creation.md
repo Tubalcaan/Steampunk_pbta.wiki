@@ -50,7 +50,7 @@ Liste des [Moves basiques](Basic_Moves)
 La Richesse traduit ta capacité à posséder des biens mobiliers, immobiliers ou pécuniaires.
 
 Tu peux acheter tout objet ou service d'un prix inférieur à ta RIC, en une dizaine d'exemplaires. Tu ne peux posséder qu'un ou deux objets dont le prix est égal à ta RIC. Pour payer un objet ou service d'un prix supérieur à sa RIC, choisis une option dans la liste :
-  * ta RIC baisse de 1 tant que tu n'as pas reçu une substantielle quantité d'argent
+  * tu coches ton statut "A sec"
   * tu as emprunté de l'argent à une personne ou un groupe qui a une RIC au moins égale à la tienne, tu as maintenant une dette. Indique qui t'a prêté de l'argent
 
 > A moins d'emprunter à quelqu'un qui a la RIC nécessaire, tu ne peux rien t'offrir dont le prix est supérieur à ta RIC de 2 ou plus. (ta RIC de +0 ne te permet pas d'acheter un objet dont le prix est de +2 ou supérieur)
