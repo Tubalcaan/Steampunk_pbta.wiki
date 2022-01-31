@@ -20,7 +20,7 @@ A préciser que certains objets magiques ne sont pas fabriqués. Ils peuvent avo
 * Lieux entièrement faits d'un élément
 * Hauts lieux des forces élémentaires ou chargés de magie
 
-## Magies (ou capacités particulières
+## Magies (ou capacités particulières)
 * Magie des serments
 * Magie des malédictions
 * Alchimie : produits basés sur la dissolution d'une pierre Nae et de différents ingrédients plus ou moins rares. Chaque type de potion a un effet particulier. Certaines potions peuvent aussi fonctionner exclusivement sur soi. D'autres sont des bombes
