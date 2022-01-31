@@ -107,6 +107,8 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 * __________ me doit un service en retour de mon aide.
 
 # Moves avancés
+Herboriste
+
 Changeforme ? Transformation en élément ? Au moins partie du corps ?
 
 Chimère
