@@ -8,7 +8,7 @@
 
 ## Personnages
 * [Création de personnages](Character_Creation)
-* [Rôles](Character_Creation#3-rôle)
+* [Rôles](Character_Creation#2-rôle)
 * [Moves basiques](Basic_Moves)
 * [Sorts](Sorts)
 * [Expérience](Experience)
