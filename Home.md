@@ -44,3 +44,4 @@ Commun
 * [Moves spéciaux du MC](MC_Special_Moves)
 * [Préparer une aventure](Preparation_MC)
 * [PNJ instantanés](PNJ_instant)
+* [Idées](idees_MC)
