@@ -62,3 +62,6 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 * __________ couvre mes arrières.
 * __________ connaît des détails compromettants sur moi.
 * Moi et __________ sommes tous les deux sur un « coup ».
+
+# Moves avancés
+## Bombes artisanales
