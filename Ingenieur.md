@@ -66,6 +66,9 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 ## Alchimiste
 Fabricant de potion à base de pierre Nae
 
+## Lancer une potion (Nécessite Alchimiste)
++1 pour Balancer un projectile qui est une de tes potions
+
 ## Doué avec la technologie (ESP)
 Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconnu, commun ou Nae, lance ESP
 
