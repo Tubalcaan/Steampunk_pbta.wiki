@@ -57,6 +57,7 @@ Leur but est de ramener les pierres Nae à la nature, pour rétablir la force pr
 ## Pression humanoïde (intelligente)
 ## Bulle
 ## Mur du son
+## Mousse oxygénante
 
 # Terre
 ## Rocher vivant
