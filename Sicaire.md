@@ -85,6 +85,10 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 * __________ ne sait pas qu'il y a un contrat sur un membre de sa famille.
 
 # Moves avancés
+## Antidotes (nécessite Empoisonneur)
+
+## Cobaye (Sérum) (Nécessite Caméléon)
+
 ## Professionnel
 Quand tu as un contrat, tu as +1 contre tout moyen de pression qui est un obstacle pour le remplir (intimidation, torture, etc.)
 
