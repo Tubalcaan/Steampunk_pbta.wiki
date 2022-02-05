@@ -23,5 +23,4 @@ A préciser que certains objets magiques ne sont pas fabriqués. Ils peuvent avo
 ## Magies (ou capacités particulières)
 * Magie des serments
 * Magie des malédictions
-* Alchimie : produits basés sur la dissolution d'une pierre Nae et de différents ingrédients plus ou moins rares. Chaque type de potion a un effet particulier. Certaines potions peuvent aussi fonctionner exclusivement sur soi. D'autres sont des bombes
 * Magie des constellations (pour le devin) : Constellation de la Vérité. Lorsqu'elle se trouve au milieu du ciel, ce qui arrive trois jours d'affilée tous les trentes, il est impossible de prononcer à haute voix un mensonge. Bien que l'on n'en sache pas grand chose, il existe aussi des constellation d'amour et de fécondité, ou de guérison et de guerre.
