@@ -63,6 +63,9 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 - __________ sait des choses compromettantes sur moi.
 
 # Moves avancés
+## Alchimiste
+Fabricant de potion à base de pierre Nae
+
 ## Doué avec la technologie (ESP)
 Quand tu veux savoir les effets et le fonctionnement d'un objet qui t'est inconnu, commun ou Nae, lance ESP
 
