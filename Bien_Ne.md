@@ -71,3 +71,6 @@ Quand tu fais valoir ta compétence dans un domaine particulier, lance DES
   - Tu attires une attention malvenue
 
 > Tu ne peux avoir qu’un hobby à la fois.
+
+## Emploi du temps chargé
+Lorsque tu utilises ton _Hobby_, un 7-9 équivaut à un 10+
