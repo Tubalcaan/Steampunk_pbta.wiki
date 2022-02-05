@@ -21,7 +21,7 @@ A préciser que certains objets magiques ne sont pas fabriqués. Ils peuvent avo
 * Hauts lieux des forces élémentaires ou chargés de magie
 
 ## Magies (ou capacités particulières)
-* Magie des serments
+* Magie des serments / pactes
 * Magie des malédictions
 * Magie de la fusion avec un élémentaire
 * Magie sacrificielle
