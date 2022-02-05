@@ -64,10 +64,10 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 # Moves avancés
 ## Hobby
 Quand tu fais valoir ta compétence dans un domaine particulier, lance DES
-Sur 10+, tu obtiens +1 continu pour tous les lancers en rapport avec ce domaine, choisis 1
-Sur 7-9, tu obtiens +1 continu pour tous les lancers en rapport avec ce domaine, choisis 2
-- Tu prends sur toi, utilise 1 point de Destin
-- Il te faut du temps pour que ça revienne
-- Tu attires une attention malvenue
+* Sur 10+, tu obtiens +1 continu pour tous les lancers en rapport avec ce domaine, choisis 1
+* Sur 7-9, tu obtiens +1 continu pour tous les lancers en rapport avec ce domaine, choisis 2
+  - Tu prends sur toi, utilise 1 point de Destin
+  - Il te faut du temps pour que ça revienne
+  - Tu attires une attention malvenue
 
 > Tu ne peux avoir qu’un hobby à la fois.
