@@ -58,4 +58,8 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 ## Casse-cou
 Quand tu utilises le Move Advienne que pourra avec SOL ou CEL, un 7-9 est considéré comme un 10+
 
+## Trompe-la-mort
+Tu ne consommes pas le point de Destin quand tu pousses ton _Dernier soupir_
 
+## Sauveur
+Quand tu agis pour sauver quelqu'un d'un danger immédiat, tu as +1 continu à tes actions physiques
