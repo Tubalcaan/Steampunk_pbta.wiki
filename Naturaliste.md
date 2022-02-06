@@ -107,6 +107,9 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 * __________ me doit un service en retour de mon aide.
 
 # Moves avancés
+## Sacrifice
+Coche un statut quand tu as fait * Appel aux forces élémentaires pour transformer un 7-9 en 10+
+
 Herboriste
 
 Changeforme ? Transformation en élément ? Au moins partie du corps ?
