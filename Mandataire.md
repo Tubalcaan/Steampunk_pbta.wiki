@@ -76,6 +76,14 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 - __________ est très prometteur ; je peux en faire quelqu'un d'important.
 
 # Moves avancés
+## Carriériste
+Tu as un poste plus élevé dans la hiérarchie, tu gagnes 1 en RIC
 
-## Carrièriste
-TU as un poste plus élevé dans la hiérarchie, tu gagnes 1 en RIC
+## Petits oiseaux
+Tu as des petits espions partout, qui te permettent de savoir ce qu'il se passe en ville
+
+## Chantage
+Pouvoir avoir un levier de négociation contre quelqu'un
+
+## Bonne réputation
+Quand tu utilises _A charge de revanche_ ou _Hommes de main_, un 7-9 est considéré comme 10+.
