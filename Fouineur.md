@@ -55,3 +55,7 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 ## Faux et usage de faux
 Quand tu fais de faux documents, lance CEL
 
+## Crochetage
+
+## Connaissance de la société
+Quand tu gamberges au sujet de la société ou des membres influents de la société, tu peux poser une question générale au MC, qui te répondra honnêtement
