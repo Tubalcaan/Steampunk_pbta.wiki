@@ -82,3 +82,8 @@ A mains nues ou avec une arme blanche, tu infliges +2 dommages
 ## For the watch
 Quand tu as moins de PV que ton bonus de SOL (ou 1), tu as +1 en continu
 
+## Sir yes sir
+Quand tu donnes une ordre clair, les exécutants gagnent +1 à suivre
+
+## Protect and serve
+Quand tu combats, tes alliés proches ont +1 armure
