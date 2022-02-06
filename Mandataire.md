@@ -87,3 +87,6 @@ Pouvoir avoir un levier de négociation contre quelqu'un
 
 ## Bonne réputation
 Quand tu utilises _A charge de revanche_ ou _Hommes de main_, un 7-9 est considéré comme 10+.
+
+## Travail de sape
+Quand tu veux saper la réputation d'une personne ou d'un groupe
