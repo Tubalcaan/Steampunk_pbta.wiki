@@ -63,4 +63,8 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 * __________ est débrouillard, on pourrait travailler ensemble.
 
 # Moves avancés
-En tirer la leçon : quand tu fais un échec, tu gagnes +1 à suivre sur ton prochain test du même Move
+## Dur à cuire
+Tu as +1 en continu pour ton _Dernier soupir_.
+
+## En tirer la leçon
+Quand tu fais un échec, tu gagnes +1 à suivre sur ton prochain test du même Move
