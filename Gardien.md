@@ -62,7 +62,7 @@ Quand tu veux entrer dans la communauté que tu as choisie et que tu veux être 
 > Ce Move indique aussi la facilité avec laquelle le personnage peut accéder à certains notables de la communauté
 
 ## Entraîné
-Quand tu infliges des dommages, ajoute +1d4 dommages
+Quand tu infliges des dommages, inflige max(2d6)
 
 > Ces dommages supplémentaires sont appliqués quelque soit le type d'arme que tu utilises. Tu as été entraîné, par de bons profs.
 
