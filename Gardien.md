@@ -79,3 +79,6 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 ## Cogneur
 A mains nues ou avec une arme blanche, tu infliges +2 dommages
 
+## For the watch
+Quand tu as moins de PV que ton bonus de SOL (ou 1), tu as +1 en continu
+
