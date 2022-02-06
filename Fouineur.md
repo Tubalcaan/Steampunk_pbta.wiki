@@ -50,3 +50,8 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 * J'ai des informations compromettantes sur __________.
 * __________ cherche la vérité et n'a pas peur de la divulguer ; j'apprécie son comportement
 * __________ couvre mes arrières au cas où.
+
+# Moves avancés
+## Faux et usage de faux
+Quand tu fais de faux documents, lance CEL
+
