@@ -76,3 +76,6 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 # Moves avancés
 | Elémentueur | Un infatigable chasseur d'élémentaires, qui se bat avec les propres armes de ses cibles (Chasseur élémentaire, Bestiaire élémentaire, Pour la cause, Spécialité élémentaire) |
 
+## Cogneur
+A mains nues ou avec une arme blanche, tu infliges +2 dommages
+
