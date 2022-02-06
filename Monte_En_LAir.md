@@ -64,4 +64,35 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 * Moi et __________ sommes tous les deux sur un « coup ».
 
 # Moves avancés
-## Bombes artisanales
+## Fumigènes
+
+## Sixième sens
+On ne te prend jamais par surprise. Quand l’ennemi devrait te prendre de vitesse, tu peux quand même réagir avant lui.
+
+## Recel
+Quand tu examines un objet
+* Sur 10+ pose 3 questions
+* Sur 7-9, pose 1 question
+
+Qui y tient particulièrement ?
+Qui l’a fabriqué ?
+Qui l’a possédé précédemment ?
+Quelle en est la qualité ?
+Quelle est sa valeur ?
+
+## Marcheur d’ombre
+Personne ne peut vous apercevoir lorsque vous vous déplacez lentement dans l’ombre ou l’obscurité. Vous devez néanmoins veiller à ne pas faire de bruit.
+
+## Mouvement silencieux
+Vous ne faites aucun bruit en vous déplaçant tant que vous ne portez pas d’armure et que vous n’êtes pas en surcharge.
+
+## Issue de secours
+Quand vous y êtes jusqu’au cou et voulez prendre la poudre d’escampette, décrivez votre échappatoire et lancez 2d6+DEX. Sur 10+, vous disparaissez. Sur 7-9, vous pouvez rester ou vous en aller mais, si vous partez, il vous en coûte : laissez quelque chose derrière vous ou prenez quelque chose avec vous. Le MJ vous dira quoi.
+
+## Le casse du siècle
+Quand vous prenez le temps de planifier un casse, décrivez l’objet de votre convoitise et posez les questions qui suivent au MJ. Quand vous tenez compte des réponses pour agir vous et vos alliés avez +1 à votre action.
+
+Qui va remarquer son absence ?
+Quelle est sa meilleure protection ?
+Qui va chercher à le récupérer ?
+Qui d’autre le veut ?
