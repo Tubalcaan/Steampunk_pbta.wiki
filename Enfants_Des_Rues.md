@@ -68,3 +68,6 @@ Tu as +1 en continu pour ton _Dernier soupir_.
 
 ## En tirer la leçon
 Quand tu fais un échec, tu gagnes +1 à suivre sur ton prochain test du même Move
+
+## Rageux
+Tu peux cocher un statut pour transformer un 7-9 en 10+
