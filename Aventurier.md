@@ -63,3 +63,6 @@ Tu ne consommes pas le point de Destin quand tu pousses ton _Dernier soupir_
 
 ## Sauveur
 Quand tu agis pour sauver quelqu'un d'un danger immédiat, tu as +1 continu à tes actions physiques
+
+## Noircir le ciel
+Quand tu _Tires_, tu peux dépenser des munitions supplémentaires avant de jeter les dés. Pour chaque point de munition ainsi dépensé tu peux choisir une cible supplémentaire. Lance une seule fois les dés et inflige les dommages à toutes les cibles.
