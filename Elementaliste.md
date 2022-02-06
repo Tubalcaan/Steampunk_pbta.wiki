@@ -97,6 +97,13 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 ## Endurci
 Tu as 4 Santé max supplémentaire
 
+## Perfectionnement
+Choisis un sort Novice. Quand tu le lances, un 7-9 est considéré comme un 10+.
+
+## Bourreau de travail
+_Nécessite Perfectionnement_
+Choisis un sort Avancé. Quand tu le lances, un 7-9 est considéré comme un 10+.
+
 ## Plus d'énergie
 _Requiert Energie élémentaire_
 
