@@ -94,6 +94,9 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 - __________ manque cruellement de connaissances sur ce monde ; je vais lui apprendre tout ce que je pourrai.
 
 # Moves avancés
+## Endurci
+Tu as 4 Santé max supplémentaire
+
 ## Plus d'énergie
 _Requiert Energie élémentaire_
 
