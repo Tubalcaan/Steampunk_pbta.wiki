@@ -66,3 +66,6 @@ Quand tu agis pour sauver quelqu'un d'un danger immédiat, tu as +1 continu à t
 
 ## Noircir le ciel
 Quand tu _Tires_, tu peux dépenser des munitions supplémentaires avant de jeter les dés. Pour chaque point de munition ainsi dépensé tu peux choisir une cible supplémentaire. Lance une seule fois les dés et inflige les dommages à toutes les cibles.
+
+## Renverser le danger
+Quand tu utilises _Advienne que pourra_, sur 12+, non seulement tu évites le danger, mais le danger devient en ta faveur
