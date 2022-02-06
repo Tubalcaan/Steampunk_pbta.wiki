@@ -74,3 +74,9 @@ Quand tu fais valoir ta compétence dans un domaine particulier, lance DES
 
 ## Emploi du temps chargé
 Lorsque tu utilises ton _Hobby_, un 7-9 équivaut à un 10+
+
+## Vous me connaissez sûrement...
+Quand tu séduis une personne, lance TEM
+
+## Charmante soirée
+Quand tu organises une soirée mondaine
