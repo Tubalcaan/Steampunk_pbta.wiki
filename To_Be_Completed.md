@@ -1,0 +1,2 @@
+- Monde identique au nôtre ou qq différences (couleur du ciel par ex)
+- Emprise du conseil et vision de chaque membre
