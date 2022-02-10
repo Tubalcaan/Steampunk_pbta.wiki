@@ -67,6 +67,8 @@ DES pour un sort d'Ether. Attention, faire appel aux forces de l'Ether est illé
 
 > Une pierre Nae ne peut jamais être une cible directe. Tu peux écraser une pierre sous une tonne de terre, laisser une pierre dans un incendie, aucun problème. Mais tu ne peux pas la cibler, l'incinérer directement, la faire passer par un vortex temporel, etc.
 
+> Tu ne peux pas cibler directement ce qui constitue (ou est à l'intérieur) un être vivant ou qui traverse sa chair. Tu ne peux donc pas faire peser une tonne à sa boucle d'oreille ou faire bouillir son sang, on te voyait venir...
+
 > Les tâches demandées permettent d'interagir plus ou moins de ces manières-là. A toi d'être imaginatif
 > * Créer
 >   * Créer un monticule de terre
@@ -75,9 +77,9 @@ DES pour un sort d'Ether. Attention, faire appel aux forces de l'Ether est illé
 >   * Enflammer la lame d'une épée
 >   * Créer une seconde supplémentaire
 > * Détruire
->   * Supprimer l'air des poumons d'un être vivant
+>   * Supprimer l'air d'une pièce
 >   * Eteindre des flammes
->   * Faire un trou
+>   * Faire un trou dans un mur
 >   * Faire perdre 1 an à un objet
 > * Transformer
 >   * Faire geler de l'eau
