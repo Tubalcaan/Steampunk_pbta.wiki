@@ -1,5 +1,5 @@
 # Le Réveil
-L'humanité s'est réveillée il y a maintenant 1000 ans. Les humains ont ouvert les yeux et ont découvert le monde autour d'eux, comme s'ils avaient dormi, debout, à leur activité, etc. pendant un temps impossible à déterminer. Il leur semblait qu'il y avait quelque chose avant ce réveil, mais impossible de savoir quoi. Il fut observé que seules quelques humains ne s'éveillèrent pas et devaient rester figés pour l'éternité.
+L'humanité s'est réveillée il y a maintenant 1000 ans. Les humains ont ouvert les yeux et ont découvert le monde autour d'eux, comme s'ils avaient dormi, debout, à leur activité, etc. pendant un temps impossible à déterminer. Il leur semblait qu'il y avait quelque chose avant ce réveil, mais impossible de savoir quoi. Il fut observé que seuls quelques humains ne s'éveillèrent pas et devaient rester figés pour l'éternité.
 
 N'ayant aucune idée de ce qui les entouraient (les bâtiments, les outils, etc.) ils durent apprendre à maîtriser leur environnements, à survivre. Ils réutilisaient avant de fabriquer, tuaient avant d'élever, cueillaient avant de cultiver.
 
