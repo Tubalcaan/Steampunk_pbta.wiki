@@ -74,3 +74,6 @@ Lorsqu'un PJ utilise une arme qui n'est pas une arme à feu, il inflige des domm
 | +3 | 1d6 + 6 |
 
 Une arme à feu inflige par défaut 1d6 auquel on ajoute le bonus de dommages de l'arme.
+
+Quelques fois, on te demandera de lancer plusieurs dés et d'en garder uniquement un qui donne le meilleur ou le pire résultat.  
+Les dommages sont ainsi notés max(2d6), il faut lancer 2d6 et garder le meilleur, ou min(2d6), il faut lancer 2d6 et garder le pire.
