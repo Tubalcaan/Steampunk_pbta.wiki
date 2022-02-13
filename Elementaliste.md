@@ -85,6 +85,8 @@ DES pour un sort d'Ether
 
 > Un sort _Douloureux_ peut cumuler un autre marqueur _Douloureux_.
 
+> Lorsque tu _Lances un sort_, cela peut se voir. Tout dépend du type de sort lancé.
+
 [Liste des Sorts](Sorts)
 
 # Liens
