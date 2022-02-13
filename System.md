@@ -41,6 +41,7 @@ Le MC peut réagir à des situations ou relancer l'histoire en cas de réussite 
 * Créez une situation dans laquelle excelle un rôle
 * Déclenchez l’action d’un lieu, d’un danger ou d’un monstre
 * Épuisez les ressources des PJs
+* Faire perdre quelque chose au PJ (matériel, calme, équilibre, sens commun, information, etc.)
 * Mettez quelqu’un dans une situation difficile
 * Utilisez les inconvénients du rôle, du peuple ou de l’équipement des PJs
 * Retournez les actions des PJs contre eux
