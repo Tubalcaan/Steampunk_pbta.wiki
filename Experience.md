@@ -7,8 +7,8 @@ Lorsque la session a été un succès ou si les PJs ont résolu des affaires de 
 # Dépenser l'expérience
 | Amélioration | Coût | Remarques |
 | :--- | :--- | :--- |
-| Augmenter un attribut (SOL, CEL, TEM, ESP, DES) de 1 | 10 XP | Un attribut ne peut jamais dépasser +3 |
-| Augmenter RIC de 1 | 10 XP | Tu dois justifier de ce gain de RIC auprès du MC |
+| Augmenter un attribut (SOL, CEL, TEM, ESP, DES) de 1 | 5+cible XP | Un attribut ne peut jamais dépasser +3 |
+| Augmenter RIC de 1 | 5+cible XP | Tu dois justifier de ce gain de RIC auprès du MC |
 | Gagner un Move avancé | 4 XP |  |
 
 ## Multi-rôles
@@ -18,11 +18,11 @@ Lorsque la session a été un succès ou si les PJs ont résolu des affaires de 
 | Gagner un Move de rôle d'un autre rôle hors de ta communauté | 8 XP | Tu dois justifier au MC par quel biais tu peux prétendre à ce Move |
 
 ## Elémentaliste
-Tu dois toujours posséder plus de sorts de ta spécialité que de sorts des autres éléments réunis.
+Tu dois toujours posséder plus de sorts de ta spécialité que de sorts des autres éléments non opposés réunis.
 
 | Amélioration | Coût | Remarques |
 | :--- | :--- | :--- |
 | Obtenir un sort Novice | 3 XP |  |
-| Obtenir un sort Avancé | 4 XP | Tu dois posséder au moins 5 sorts Novice |
-| Obtenir un sort Expert | 6 XP | Tu dois posséder au moins 5 sorts Avancé |
-| Obtenir un sort Maître | 8 XP | Tu dois posséder au moins 5 sorts Expert |
+| Obtenir un sort Avancé | 3 XP | Tu dois posséder au moins 5 sorts Novice |
+| Obtenir un sort Expert | 3 XP | Tu dois posséder au moins 5 sorts Avancé |
+| Obtenir un sort Maître | 3 XP | Tu dois posséder au moins 5 sorts Expert |
