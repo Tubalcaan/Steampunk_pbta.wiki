@@ -184,7 +184,7 @@ Quand tu utilises de manière intensive un objet Nae, au-delà de son utilisatio
 # Dernier soupir (DES)
 Quand tu rends ton dernier soupir, tu as un bref aperçu de ce qui t'attend de l'autre côté. Le MC te dira quoi. Lance DES
 * Sur 10+, tu échappes à la mort. Dans un sale état mais toujours vivant
-* Sur 7-9, la Mort te propose un marché. Si ne l'acceptes pas, bye bye
+* Sur 7-9, le Destin te propose un marché. Si ne l'acceptes pas, bye bye
 * Sur 6-, bye bye
 
 > Dans tous les cas, tu dois diminuer de 1 ta DES. D'ailleurs, si tu as déjà 0 ou moins en DES au moment de rendre ton dernier soupir, même pas la peine de lancer le dé, c'est bye bye.
