@@ -22,7 +22,7 @@ Tu dois toujours posséder plus de sorts de ta spécialité que de sorts des aut
 
 | Amélioration | Coût | Remarques |
 | :--- | :--- | :--- |
-| Obtenir un sort Novice | 3 XP |  |
+| Obtenir un sort Novice | 1 XP |  |
 | Obtenir un sort Avancé | 3 XP | Tu dois posséder au moins 5 sorts Novice |
 | Obtenir un sort Expert | 3 XP | Tu dois posséder au moins 5 sorts Avancé |
 | Obtenir un sort Maître | 3 XP | Tu dois posséder au moins 5 sorts Expert |
