@@ -73,6 +73,9 @@ Choisis au moins un des liens ci-dessous et inscris le nom du ou des PJ avec les
 ## Comprendre les révélations
 Quand tu _Révèles_, tu as +1 sur ta prochaine action en lien avec les questions posées
 
+## Fortune cookie
+Tirer une citation, qui se produira
+
 * Horoscope
   * choisir le domaine (amour, santé, travail, etc.)
 * Appliquer les Augures sur qqun d'autre que toi une fois par jour
