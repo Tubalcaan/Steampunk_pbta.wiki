@@ -1,4 +1,10 @@
 # Idées
+
+* Monolithes de l'ancien monde
+* Un boucle temporelle 
+* D'autres dimensions accessibles depuis un endroit ?
+* Guerres entre les contrées 
+
 ## Objets magiques
 Les objets magiques sont forcément vieux pour plusieurs raisons
 * il n'y avait pas de technologie Nae avant
