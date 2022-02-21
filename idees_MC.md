@@ -3,7 +3,10 @@
 * Monolithes de l'ancien monde
 * Un boucle temporelle 
 * D'autres dimensions accessibles depuis un endroit ?
-* Guerres entre les contrées 
+* Guerres entre les contrées
+* Ville au fond de la mer/océan
+* L'Ordre Infini est parti sur un navire qui vogue entre les mondes ?
+* Des gens qui naviguent entre les mondes ?
 
 ## Objets magiques
 Les objets magiques sont forcément vieux pour plusieurs raisons
