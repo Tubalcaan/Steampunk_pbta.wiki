@@ -1,5 +1,18 @@
 # Idées
 
+Que s'est -il passé avant le Réveil ?
+
+L'Ordre Infini a trouvé comment utiliser les pierres Nae associées à la magie.
+
+Ils ont lancé un rituel aux 4 coins du continent afin de créer un portail vers d'autres dimensions, mais tout n'a pas fonctionné comme prévu.
+Une anomalie spatio-temporelle est apparue, qui a avalé les mages. Les humains se sont figés dans le temps et l'espace, pendant que le monde changeait autour d'eux.
+
+Certaines choses ont "coulé" d'une dimension vers la dimension du continent et des portes se sont ouvertes.
+- vers le Destin
+- de/vers d'autres mondes
+
+Le continent est donc devenu, sans que personne ne le sache, une sorte de hub de et vers d'autres mondes. Jusqu'ici, c'est passé assez inaperçu puisque les événements étaient assez rares, mais l'utilisation massive des pierres Nae a relancé le phénomène de porosité.
+
 * Monolithes de l'ancien monde
 * Un boucle temporelle 
 * D'autres dimensions accessibles depuis un endroit ?
