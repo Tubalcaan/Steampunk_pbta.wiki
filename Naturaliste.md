@@ -121,3 +121,5 @@ Chimère
 Communion avec la nature pour savoir ce qu'il s'est passé sous forme de visions plus ou moins claires
 
 Sanctuaire : créer un lieu naturel protégé
+
+Animal de compagnie
