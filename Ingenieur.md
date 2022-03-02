@@ -101,4 +101,4 @@ Quand tu souhaites fabriquer un objet Nae comportant plusieurs pierres Nae, en a
 >  * Si l'objet n'est pas contrôlable, lorsque sa Fiabilité est mise à l'épreuve, un échec a des conséquences plus dramatiques qu'avec un objet Nae mineur
 
 ## Commerce florissant
-Tu gagnes 1 en RIC
+XXX
