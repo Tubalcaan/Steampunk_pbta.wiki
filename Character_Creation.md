@@ -59,6 +59,7 @@ Choisis ensuite ton rôle parmi :
 | [Enfant des rues](Enfants_Des_Rues) | Un débrouillard bagarreur, qui connaît et contourne les dangers de la rue |
 | [Sicaire](Sicaire) | Un mercenaire, aussi efficace pour soutirer des informations que pour éliminer des gêneurs |
 | [Devin](Devin) | Savant qui utilise les forces du Destin, du passé et de l'avenir |
+| [Rebel]| https://www.dropbox.com/s/7jzvmq9bne4pem7/TheRebel.pdf |
 
 Liste des [Moves basiques](Basic_Moves)
 
