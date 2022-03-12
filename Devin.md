@@ -76,6 +76,9 @@ Quand tu _Révèles_, tu as +1 sur ta prochaine action en lien avec les question
 ## Fortune cookie
 Tirer une citation, qui se produira
 
+## Transe divinatoire
+XXX
+
 ## Lien avec le Destin
 Lier un objet/le destin avec une créature qui vient de mourir
 => Voir les totems du chaman
