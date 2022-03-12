@@ -78,6 +78,7 @@ Tirer une citation, qui se produira
 
 ## Lien avec le Destin
 Lier un objet/le destin avec une créature qui vient de mourir
+=> Voir les totems du chaman
 
 * Horoscope
   * choisir le domaine (amour, santé, travail, etc.)
