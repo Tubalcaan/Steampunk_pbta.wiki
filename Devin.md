@@ -76,6 +76,9 @@ Quand tu _Révèles_, tu as +1 sur ta prochaine action en lien avec les question
 ## Fortune cookie
 Tirer une citation, qui se produira
 
+## Lien avec le Destin
+Lier un objet/le destin avec une créature qui vient de mourir
+
 * Horoscope
   * choisir le domaine (amour, santé, travail, etc.)
 * Appliquer les Augures sur qqun d'autre que toi une fois par jour
