@@ -31,6 +31,9 @@ Un Move est toujours décrit de la même manière, afin de pouvoir interpréter 
 | +1 | 72% | 28% | 8% |
 | +2 | 83% | 42% | 17% |
 | +3 | 91% | 58% | 28% |
+| +4 | 97% | 72% | 42% |
+| +5 | 100% | 83% | 58% |
+| +6 | 100% | 91% | 72% |
 
 ## Moves du MC
 Le MC peut réagir à des situations ou relancer l'histoire en cas de réussite partielle ou d'échec.
