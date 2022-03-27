@@ -23,7 +23,7 @@ Le continent est donc devenu, sans que personne ne le sache, une sorte de hub de
 * Un cycle qui doit se terminer par une grande catastrophe ?
 * Des magiciens qui voulaient se débarrasser des Dieux ? Comment intégrer des Dieux ?
 * Corruption des élémentaires à chaque cycle ?
-* D'anciens autels qui donnent un pouvoir un certain nombre de fois
+* D'anciens autels qui donnent un pouvoir un certain nombre de fois avec une contrepartie (Douloureux)
 
 ## Objets magiques
 Les objets magiques sont forcément vieux pour plusieurs raisons
