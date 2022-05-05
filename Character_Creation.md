@@ -18,7 +18,7 @@ Tu a donc 1 point de Destin.
 > Une valeur négative en DES permet au MC d'activer un Move autant de fois par session que la valeur de DES (1 fois pour -1, 2 fois pour -2)
 
 ## Santé
-Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il effectue son [Dernier soupir](Basic_Moves#dernier-soupir-des)
+Les PV sont indiqués en fonction du Rôle du PJ. Lorsqu'un PJ arrive à 0, il pousse son [Dernier soupir](Basic_Moves#dernier-soupir-des)
 
 ## Etats
 Certains effets (magie, poison, situation particulière, etc.) peuvent modifier l'état du personnage. Un état est en relation avec un attribut. Tant qu'un état est coché, l'attribut correspondant est considéré comme ayant un malus continu de -1. Un personnage peut avoir plusieurs états cochés en même temps. Si un état est déjà coché, il ne peut pas être coché de nouveau (cela ne se cumule pas).  
