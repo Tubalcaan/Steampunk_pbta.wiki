@@ -35,3 +35,4 @@
 * [Préparer une aventure](Preparation_MC)
 * [PNJ instantanés](PNJ_instant)
 * [Idées](idees_MC)
+* [Scenarios](scenarios_root)
