@@ -8,7 +8,10 @@ Les PJs sont
 - Gardien
 - Elémentaliste
 - Enfant des rues
+
 On veut une situation où les 3 sont impliqués directement et qu'ils soient obligés de collaborer.
+
+***
 
 <table>
 <tr>
