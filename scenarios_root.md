@@ -1,3 +1,68 @@
+# Scénarios
+## Introduction
+> Lieu : Précipice  
+Factions impliquées : XXX  
+Avancée globale : 
+
+Les PJs sont
+- Gardien
+- Elémentaliste
+- Enfant des rues
+On veut une situation où les 3 sont impliqués directement et qu'ils soient obligés de collaborer.
+
+<table>
+<tr>
+<td> Quête </td> <td> Diagramme </td>
+</tr>
+<tr>
+<td> Ordre Infini </td>
+<td width="1500">
+
+```mermaid
+flowchart TD
+Ordre[Ordre Infini] --> Existence[Existence de l'Ordre]
+  Existence --> Descendants[Faction des descendants]
+
+Ordre --> Cataclysme
+  Cataclysme --> Reliques
+  Cataclysme --> Pilier
+
+Ordre --> Mères
+  Mères --> Découverte
+  Découverte --> Influence[Evénements étranges]
+  Découverte --> MagieNae[Magie Nae]
+
+Ordre --> Portails
+  Portails --> Trafic
+  Trafic --> Ressource(Un homme a trouvé par hasard un passage vers un autre plan.<br>Cela lui permet d'obtenir une denrée rare et de la revendre)
+```
+
+</td>
+</tr>
+<tr>
+<td> Pilier </td>
+<td width="1500">
+
+```mermaid
+flowchart TD
+Pilier --> Existence
+  Existence --> Sursaut
+
+Pilier --> Elémentaires
+  Elémentaires --> Combattre
+  Elémentaires --> Comprendre
+
+Pilier --> Globalistes[Globalistes / Extrêmistes]
+```
+
+</td>
+</tr>
+<tr>
+<td> Précipice </td>
+<td> - </td>
+</tr>
+</table>
+
 # Idées à prendre en compte
 
 - Les intrigues et affaires internes à la ville : vol, corruption, attaques, jeux politiques, enjeux commerciaux, corporations
@@ -13,22 +78,24 @@ Les membres de l'Ordre ont cherché pendant des siècles à totalement maîtrise
 
 Après le cataclysme, certains portails se sont refermés, mais d'autres sont restés soit ouverts, soit en attente d'ouverture.
 
-> [!TIP]
+> [!NOTE]
 > L'Ordre reviendra-t-il sur Avre après plus de 1000 ans ? Le peut-il ? Que sont devenus les Voyageurs après tout ce temps ?
 
 # Le Réveil
 On raconte que les premiers hommes se sont éveillés, comme s'ils sortaient d'un grand sommeil, mais qu'ils avaient tout oublié. Cette légende expliquerait les bâtiments anciens ou les objets inconnus que certains trouvent sur Avre.
 
-C'est effectivement ce qu'il s'es produit. Le cataclysme créé par l'ouverture des portails a modifié l'espace et le temps. Il a figé les hommes, a modifié leurs souvenirs, a rapidement changé le monde (géographie, climat, etc.). Le temps est ensuite reparti.
+C'est effectivement ce qu'il s'est produit. Le cataclysme créé par l'ouverture des portails a modifié l'espace et le temps. Il a figé les hommes, a modifié leurs souvenirs, a rapidement changé le monde (géographie, climat, etc.). Le temps est ensuite reparti.
 
 Il existe désormais des lieux totalement improbables, résultats du chaos élémentaire, aussi bien global que local.
 
 # Les Elémentaires et le Pilier
 Le Pilier est la source de toute magie, qu'elle soit élémentaire, contenue dans les pierres Nae ou bien potentiellement dans la Magie Nae. Plus on puise dans la magie, plus le Pilier se réveille de son éternel léthargie.
 
-Le Pilier était un membre de l'Ordre Infini, qui lors de l'ouverture des portails, est tombé du Vaisseau planaire et a été pris dans un tourbillon élémentaire. Il est devenu une source quasi inépuisable d'énergie élémentaire. Les Elémentaires sont issus de lui et viennent se ressourcer. Il est en léthargie et n'a qu'un rôle passif. Mais l'utilisation plus importante de la magie et des pierres Nae le sortent petit à petit de son sommeil. Son réveil complet pourrait avoir autant de conséquences que les actions de l'Ordre Infini.
+Le Pilier était un membre de l'Ordre Infini, qui lors de l'ouverture des portails, est tombé du Vaisseau planaire et a été pris dans un tourbillon élémentaire. Il est devenu une source quasi inépuisable d'énergie élémentaire. Les Elémentaires sont issus de lui et viennent se ressourcer. Il est en léthargie et n'a qu'un rôle passif. Mais l'utilisation plus importante de la magie et des pierres Nae le sortent petit à petit de son sommeil. A fortiori quand la Magie Nae sera utilisée.
 
-> [!TIP]
+Son réveil complet pourrait avoir autant de conséquences que les actions de l'Ordre Infini. Actuellement, il peut avoir des moments de "lucidité" très brefs, qui se font ressentir dans tout Avre.
+
+> [!NOTE]
 > Le Pilier sera-t-il du côté des descendants de l'Ordre ou non ? Laissera-t-il les élémentaires déferler sur le monde ? Il était à la base dans l'Ordre, mais son avis a-t-il changé sur les objectifs et les conséquences ?
 
 Les élémentaires commencent à s'attaquer aux humains. Cela a commencé il y a une 20aine d'années. Le nombre d'attaques et la férocité ne cessent d'augmenter. Certains ont émis l'hypothèse que ce serait lié à l'utilisation des pierres.
@@ -52,7 +119,7 @@ Dans Précipice, les Bougres et les Nobles tentent, pour les premiers, d'amélio
 
 # Les forces en présence
 ## Les descendants de l'Ordre
-Des documents et des traces de l'activité ancienne de l'Ordre ont été retrouvés et en partie compris par certains érudits. Ce groupe ultra-secret tente une fois de plus d'activer les 5 Mères (sans savoir où elles se trouvent) afin de rejoindre les Voyageurs planaires. Ils n'ont qu'une idée parcellaire de ce que / qui sont les Mères. Leurs recherches avancent depuis plus d'un siècle maintenant, les informations se passant de génération en génération.
+Des documents et des traces de l'activité ancienne de l'Ordre ont été retrouvés et en partie compris par certains érudits. Ce groupe ultra-secret tente une fois de plus d'activer les 5 Mères (Ils en connaissent 3 sur 5) afin de rejoindre les Voyageurs planaires. Leurs recherches avancent depuis plus d'un siècle maintenant, les informations se passant de génération en génération. Ils n'ont pas encore pu théoriser l'influence de la taille, de la gravure et du type de pierre Nae, pour arriver à un effet bien plus important.
 Le groupe se compose principalement d'Elémentalistes, mais quelques Naturalistes les ont rejoints. Evidemment, ceux qui travaillent pour eux n'ont aucune idée de ce qui se trame.
 ### Dissidents
 Certains membres tentent de comprendre ce qu'il s'est passé, mais sont plus réticents à retenter l'expérience, si c'est pour risquer de nouveau un cataclysme. Ils sont la "conscience" des descendants de l'Ordre, mais ne pourront vraiment agir que quand toutes les pièces seront réunies.
@@ -64,7 +131,7 @@ Pour arrêter son éveil, il faudrait stopper l'utilisation des pierres Nae, ce 
 Certains Naturalistes tentent de comprendre et de communiquer avec les élémentaires. Pour eux, tous doivent pouvoir cohabiter avec les humains.
 Certains extrêmistes pensent même que la société doit se terminer et que les hommes, ne valant pas mieux que les animaux ou les élémentaires, doivent obéir aux loins naturelles.
 
-> [!TIP]
+> [!NOTE]
 > Certaines personnes, plus sensibles aux éléments, peuvent être influencées par la présence du Pilier
 
 # Les PJs dans tout ça
