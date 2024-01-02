@@ -10,6 +10,7 @@
 
 ## La Magie Nae
 Elle consiste à mêler la magie élémentaire avec la taille et la gravure des pierres Nae. C'est un savoir perdu.
+[Pierres Nae](Pierres_Nae_MC)
 
 ## Les élémentaires et le Pilier
 Le Pilier est la source de toute magie, qu'elle soit élémentaire, contenue dans les pierres Nae ou bien potentiellement dans la Magie Nae. Plus on puise dans la magie, plus le Pilier se réveille de son éternel léthargie.
