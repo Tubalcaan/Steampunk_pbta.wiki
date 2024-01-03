@@ -25,6 +25,8 @@
 * [Matériel Nae mineur](Materiel_Nae_Mineur)
 * [Matériel Nae majeur](Materiel_Nae_Majeur)
 
+***
+
 # Livre du Maître (MC Only)
 * [Pierres Nae](Pierres_Nae_MC)
 * [Les élémentaires](Elementaires_MC)
