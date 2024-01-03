@@ -88,5 +88,6 @@ Leur but est de ramener les pierres Nae à la nature, pour rétablir la force pr
 ## Portail temporel
 ## Chien de malchance
 ## Vortex spatial
-## Homme en noir
+## Homme en noir : une silhouette totalement noire
 ## Distordeur temporel
+## reflet temporel : il apparaît, montre une scène du même endroit à une époque différente et disparaît
