@@ -1,5 +1,5 @@
 # Scénarios
-## Introduction
+## Combats clandestins
 > Lieu : Précipice  
 Factions impliquées : XXX  
 Avancée globale : 
@@ -9,8 +9,7 @@ Les PJs sont
 - Elémentaliste
 - Enfant des rues
 
-On veut une situation où les 3 sont impliqués directement et qu'ils soient obligés de collaborer.
-
+## Soirée de combats
 Ce soir, des combats clandestins sont organisés 
 - Seth combat (il n'a pas amené sa soeur), sponsorisé secrètement par Balthassar
 - Delphine assiste au combat, amenée "de force" par son mari, Balthassar, fan de la discipline (elle ne sait pas qu'il participe au mécénat de Seth)
@@ -22,14 +21,16 @@ Le renseignement anonyme a été donné par l'associé de Balthassar
 - Il a acquis une mine il y a quelques années, qui, sans que Delphine ne le sache, produit de temps en temps du gailletin
 - Il a décidé d'en faire un commerce illégal et travaille étroitement avec un membre de la mafia
 - Récemment, un accident a eu lieu dans la mine
-  - Un mineur est devenu un vieillard en quelques minutes et s'est décomposé sous les yeux des autres mineurs. Des mineurs sont allés voir Balthassar, qui a étouffé l'affaire
-- Balthassar, voyant l'effet réel du gailletin, a décidé de lever le pied, ce qui n'est pas au goût de son associé
+  - Un mineur est devenu un vieillard en quelques minutes et s'est décomposé sous les yeux des autres mineurs. Des mineurs sont allés voir Balthassar, qui a étouffé l'affaire. Il a stoppé la mine temporairement et a mis les mineurs dans d'autres mines
+- L'arrêt de la mine n'est pas au goût de son associé
 - Son associé veut lui faire passer le message en profitant de la soirée pour le passer à tabac. Malheureusement, Balthassar meurt de ses blessures
 
-Conséquences
+## Conséquences
 - Nathan est considéré responsable de la mort de Balthassar. A lui de trouver ce qu'il s'est passé
-- Delphine devient la propriétaire des richesses de son mari et prend aussi les quolibets de certains Nobles au sujet des passions de son mari
+- Delphine devient la propriétaire des richesses de son mari et une campagne de dénigrement au sujet des hobbies de son mari
 - L'associé n'a plus de source de revenu. Il punit le mercenaire chargé de tabasser Balthassar. Il cherche à reprendre l'activité, peut-être en contactant Delphine
+- Seth perd son mécène
+- L'effet du gailletin a ouvert un portail à taille humaine, totalement noir, qui donne vers la face nord du Milkar, dans le Royaume de Tixal. Il permet de gagner au minimum 3 semaines de voyage
 
 ***
 
