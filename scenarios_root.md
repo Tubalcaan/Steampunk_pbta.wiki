@@ -17,6 +17,7 @@ Ce soir, des combats clandestins sont organisés
 
 Le renseignement anonyme a été donné par l'associé de Balthassar
 - Balthassar est propriétaire de quelques mines de charbon situées dans la Milkar, qui lui rapportent de quoi vivre. Il faut 4 jours pour aller jusqu'aux mines depuis Précipice
+> XXX Mining Inc.
 - Son concurrent direct est Karl Dampffeld, un négociant lui aussi, qui tente d'acheter des mines à Balthassar depuis des années. Il va mener une campagne de dénigrement suite à l'affaire des combats clandestins
 - Il a acquis une mine il y a quelques années, qui, sans que Delphine ne le sache, produit de temps en temps du gailletin
 - Il a décidé d'en faire un commerce illégal et travaille étroitement avec un membre de la mafia
