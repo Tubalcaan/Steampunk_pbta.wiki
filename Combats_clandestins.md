@@ -1,6 +1,5 @@
 # Combats clandestins
 > Lieu : Précipice  
-Factions impliquées : XXX  
 Avancée globale : système de jeu, Précipice, pierres Nae, découverte des portails
 
 ## Avant tout ça
