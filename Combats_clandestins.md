@@ -3,6 +3,7 @@
 Avancée globale : système de jeu, Précipice, pierres Nae, découverte des portails
 
 # Avant tout ça
+
 ## Seth
 Depuis quelques mois, Seth profite des bienfaits d'un mécène : Balthassar Rossi. Celui-ci lui donne un peu d'argent et le supporte dans ses combats. Seth en sait peu sur Balthassar, mis à part le fait que c'est un Noble.
 
