@@ -66,6 +66,8 @@ Elle devient la cible d'une campagne de dénigrement de la part du concurrent di
 ## Seth
 A long terme, il perd son mécène. A court terme, il perd une somme d'argent que lui devait Balthassar.
 
+Il est menacé par les Cortesi pour récupérer leur argent. Ils savent que Seth a des contacts avec les Nobles et ils lui mettent la pression pour tenter le coup.
+
 ## Nemo et Peter
 Peter disparaît dès le lendemain et reste introuvable. Il sait qu'il a fauté et que les conséquences risquent d'être terribles. Nemo le retrouve dans un vieil hôtel dans le quartier marin de la petite soeur, et le tue froidement.
 
