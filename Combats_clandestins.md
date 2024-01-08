@@ -11,11 +11,11 @@ Balthassar, son mari, est le propriétaire de plusieurs mines de charbon dans le
 
 Balthassar a toujours eu un faible pour les activités de voyous. Il parie régulièrement sur les combats clandestins et y va incognito. Isabella sait qu'il s'est pris d'affection pour un certain Seth, un jeune fougueux peu fréquentable. Mais après tout, s'il peut aider... Et cela ne coûte en définitive que peu d'argent.
 
-> Le couple Rossi (sans enfants ?) habite sur les hauteurs moyennes de la petite soeur.
-
 > Balthassar est un homme simple, pragmatique et peu porté sur les jeux politiques. Mince, barbu, le regard amical. Il gère son affaire d'une main sûre, mais s'ennuie un peu dans son travail.
-> 
+
 > Propriétaire de "Rossi Mineraria", une compagnie de minage de charbon, dont les mines sont accessibles depuis Précipice en 4 jours de voyage.
+
+> Le couple Rossi (sans enfants ?) habite sur les hauteurs moyennes de la petite soeur.
 
 Depuis quelques mois, la mine 3 est la source de quelques petits gailletins. Illégale, cette pierre est censée être acheminée jusqu'aux autorités puis détruite.
 Cependant, Balthassar a été approché, il ne sait comment, par un acheteur - [Nemo](#nemo-1) - qui le "débarrasse" de ses trouvailles. Balthassar a accepté, voyant un moyen facile de gagner plus d'argent, mais aussi par peur d'être malmené par ce personnage peu recommandable.
