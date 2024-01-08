@@ -1,4 +1,3 @@
-# Combats clandestins
 > Lieu : Précipice  
 Avancée globale : système de jeu, Précipice, pierres Nae, découverte des portails
 
