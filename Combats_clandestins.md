@@ -15,7 +15,7 @@ Balthassar a toujours eu un faible pour les activités de voyous. Il parie régu
 
 > Propriétaire de "Rossi Mineraria", une compagnie de minage de charbon, dont les mines sont accessibles depuis Précipice en 4 jours de voyage.
 
-> Le couple Rossi (sans enfants ?) habite sur les hauteurs moyennes de la petite soeur.
+> Le couple Rossi (sans enfants ?) habite sur les hauteurs moyennes de la Petite Soeur.
 
 Depuis quelques mois, la mine 3 est la source de quelques petits gailletins. Illégale, cette pierre est censée être acheminée jusqu'aux autorités puis détruite.
 Cependant, Balthassar a été approché, il ne sait comment, par un acheteur - [Nemo](#nemo-1) - qui le "débarrasse" de ses trouvailles. Balthassar a accepté, voyant un moyen facile de gagner plus d'argent, mais aussi par peur d'être malmené par ce personnage peu recommandable.
@@ -34,7 +34,7 @@ Nemo est un membre du Sugarman gang. C'est un intermédiaire qui a pris contact 
 
 Il a donc planifié de mettre un coup de pression à Balthassar
 - il a contacté Nathan pour l'informer de la soirée de combats
-- il a fait pression sur Peter Elian, un gardien de la brigade de Nathan. Peter a quelques fois fréquenté des maisons closes et c'est venu aux oreilles de Nemo. Il lui a demandé de profiter du bazar ambiant pendant l'intervention pour passer à tabac Balthassar et lui faire passer le message que le trafic de gailletin devait continuer
+- il a fait pression sur Peter Elian, un gardien de la brigade de Nathan. Peter entretient une relation amoureuse avec une prostituée et subvient à ses besoins. C'est venu aux oreilles de Nemo. Il lui a demandé de profiter du bazar ambiant pendant l'intervention pour passer à tabac Balthassar et lui faire passer le message que le trafic de gailletin devait continuer
 
 # Soirée de combats
 Ce soir, des combats clandestins sont organisés dans un vieux hangar un peu en dehors des murs de Précipice.
@@ -69,7 +69,7 @@ A long terme, il perd son mécène. A court terme, il perd une somme d'argent qu
 Il est menacé par les Cortesi pour récupérer leur argent. Ils savent que Seth a des contacts avec les Nobles et ils lui mettent la pression pour tenter le coup.
 
 ## Nemo et Peter
-Peter disparaît dès le lendemain et reste introuvable. Il sait qu'il a fauté et que les conséquences risquent d'être terribles. Nemo le retrouve dans un vieil hôtel dans le quartier marin de la petite soeur, et le tue froidement.
+Peter disparaît dès le lendemain et reste introuvable. Il sait qu'il a fauté et que les conséquences risquent d'être terribles. Nemo le retrouve dans un vieil hôtel, "Le lit-vine", dans le quartier marin de la Petite Soeur. Il a réussi à avoir l'info via Kathy, la prostituée.
 
 En se renseignant, on peut remonter jusqu'à un certain Nemo, ancien boxeur, membre du Sugarman gang, concurrents des Fratelli Cortesi en ce qui concerne les combats clandestins. Il est resté dans le monde de la boxe clandestine et a pu être au courant du hobby de Balthassar. Seth a même pu l'apercevoir une fois ou deux en tant qu'observateur.
 
