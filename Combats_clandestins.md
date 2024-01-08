@@ -82,7 +82,9 @@ Les mineurs sont affectés aux autres mines des Rossi. Ils sont une dizaine. S'i
 Dans les dossiers, on peut trouver l'historique de ce qu'il s'est passé ces derniers mois
 - des rendez-vous avec un certain N.
 - des ré-affectations de mineurs de la mine 3 vers les autres mines
-- des sorties d'argent (quelques pièces) au même moment
+
+Des rentrées d'argent sont visibles dans ses comptes personnels. Il s'agit des ventes des gailletins à Nemo. Les dates correspondent à certains rendez-vous avec N.
+Des sorties d'argent (quelques pièces) au même moment que les ré-affectations
 
 ### la mort de Peter
 Peter a été tabassé à mort dans sa chambre, avec de nombreux coups aux organes vitaux. On peut reconnaître les coups typiques d'un boxeur. Les seuls témoins sont les tenanciers de l'hôtel, qui seront réticents à parler à des étrangers. Ils pourront décrire un homme costaud, qui portait un chapeau melon. Il y a eu quelques bruits et l'homme est ressorti un petit quart d'heure plus tard. Il semblait essoufflé.
