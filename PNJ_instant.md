@@ -7,6 +7,30 @@ Exemples de noms de famille
 | Voltigeux | Ironclad | Kesselhaus | Caldarota |
 | Escarpieux | Brassley | Rosthammer | Cogliero |
 
+Exemples de prénoms de famille
+
+| Prénoms Nobles | | | | | | | | | | |
+| :--- | :--- | :---  | :---  | :--- | :--- | :---  | :---  | :---  | :---  | :---  |
+| FR masculin | Augustin | Théophile | Anatole | Gaston | Jules | Gaspard | Cyprien | Léopold | Adrien | Félix |
+| FR féminin | Éléonore | Adèle | Rosalie | Hortense | Clémence | Apolline | Émilie | Constance | Sidonie | Marguerite |
+| EN masculin | Edgar | Alfred | Cedric | Oswald | Leofric | Godfrey | Athelstan | Eadric | Beowulf | Wulfric |
+| EN féminin | Edith | Agnes | Matilda | Winifred | Ethel | Beatrice | Constance | Mabel | Sybil | Euphemia |
+| DE masculin | Ludwig | Hermann | Gunther | Otto | Siegfried | Heinrich | Dietrich | Alarich | Engelbert | Konrad |
+| DE féminin | Adelheid | Brunhilde | Gertrud | Hildegard | Gisela | Mathilde | Walburga | Kunigunde | Agatha | Mechthild |
+| IT masculin | Alessandro | Francesco | Lorenzo | Giovanni | Piero | Giuseppe | Vincenzo | Matteo | Leonardo | Filippo |
+| IT féminin | Isabella | Bianca | Caterina | Antonia | Giovanna | Lucrezia | Beatrice | Margherita | Vittoria | Eleonora |
+
+| Prénoms Bougres | | | | | | | | | | |
+| :--- | :--- | :---  | :---  | :--- | :--- | :---  | :---  | :---  | :---  | :---  |
+| FR masculin | Gaspard | Mathurin | Jacquet | Pernelle | Guillaume | Hugues | Michelot | Colin | Renard | Robin |
+| FR féminin | Margot | Colette | Perrine | Jeannette | Colombe | Nanette | Lisette | Martinette | Gervaise | Isabeau |
+| EN masculin | Alfie | Archie | Bertie | Freddie | Jimmy | Tommy | Charlie | Teddy | Reggie | Willie |
+| EN féminin | Mabel | Edie | Millie | Bessie | Nellie | Peggy | Sally | Polly | Ada | Dolly |
+| DE masculin | Klaus | Dieter | Heinz | Jürgen | Helmut | Fritz | Rolf | Günther | Werner | Hermann |
+| DE féminin | Liesel | Gretchen | Ilse | Trudel | Hannelore | Ursula | Anneliese | Waltraud | Gisela | Ingrid |
+| IT masculin | Gino | Pasquale | Renato | Silvano | Luciano | Bruno | Attilio | Ettore | Dante | Adriano |
+| IT féminin | Pina | Assunta | Concetta | Gilda | Graziella | Nerina | Palmira | Carmela | Nunzia | Vittorina |
+
 
 | Numéro | Buts | Moyens | Traits |
 | :--- | :--- | :---  | :---  |
