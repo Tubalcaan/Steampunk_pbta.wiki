@@ -79,12 +79,13 @@ Les Dampffeld feront tout pour faire baisser la côte des Rossi, pour finalement
 Les mineurs sont affectés aux autres mines des Rossi. Ils sont une dizaine. S'ils voient la moindre faiblesse dans le discours d'Isabella, ils en profiteront pour obtenir plus d'argent ou bien des avantages quelconques. Ils pourront raconter ce qu'il s'est passé. Quant à accompagner les PJs dans les mines, il faudra être très convaincant.
 
 ### les dossiers de Balthassar
-Dans les dossiers, on peut trouver l'historique de ce qu'il s'est passé ces derniers mois
+Dans les dossiers de la compagnie, on peut trouver l'historique de ce qu'il s'est passé ces derniers mois
 - des rendez-vous avec un certain N.
 - des ré-affectations de mineurs de la mine 3 vers les autres mines
 
-Des rentrées d'argent sont visibles dans ses comptes personnels. Il s'agit des ventes des gailletins à Nemo. Les dates correspondent à certains rendez-vous avec N.
-Des sorties d'argent (quelques pièces) au même moment que les ré-affectations
+Dans les dossiers personnels
+- des rentrées d'argent. Il s'agit des ventes des gailletins à Nemo. Les dates correspondent à certains rendez-vous avec N.
+- des sorties d'argent (quelques pièces) au même moment que les ré-affectations des mineurs
 
 ### la mort de Peter
 Peter a été tabassé à mort dans sa chambre, avec de nombreux coups aux organes vitaux. On peut reconnaître les coups typiques d'un boxeur. Les seuls témoins sont les tenanciers de l'hôtel, qui seront réticents à parler à des étrangers. Ils pourront décrire un homme costaud, qui portait un chapeau melon. Il y a eu quelques bruits et l'homme est ressorti un petit quart d'heure plus tard. Il semblait essoufflé.
