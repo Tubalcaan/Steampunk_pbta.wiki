@@ -28,7 +28,7 @@ Nathan est le chef d'une équipe qui intervient notamment dans le quartier Bougr
 Il a pris une bonne dizaine de gardiens et a décidé d'intervenir en milieu de soirée.
 
 ## Nemo
-> Nemo est un homme imposant, le regard dur, la moustache drue, avec quelques cicatrices sur les mains. Il serait élégamment habillé si ses vêtements n'étaient manifestement pas de qualité discutable. Il est toujours affublé d'un antique chapeau melon.
+> Nemo est un ancien boxeur, un homme imposant, le regard dur, la moustache drue, le nez cassé, avec quelques cicatrices sur les mains. Il serait élégamment habillé si ses vêtements n'étaient manifestement pas de qualité discutable. Il est toujours affublé d'un antique chapeau melon.
 
 Nemo est un membre du Sugarman gang. C'est un intermédiaire qui a pris contact avec Balthassar pour racheter le gailletin produit dans la mine 3. Lorsque Balthassar lui a expliqué que la mine était arrêtée, Nemo n'a pas apprécié. Il a fait pression sur Balthassar, mais pour le moment sans succès.
 
@@ -71,7 +71,7 @@ Il est menacé par les Cortesi pour récupérer leur argent. Ils savent que Seth
 ## Nemo et Peter
 Peter disparaît dès le lendemain et reste introuvable. Il sait qu'il a fauté et que les conséquences risquent d'être terribles. Nemo le retrouve dans un vieil hôtel, "Le lit-vine", dans le quartier marin de la Petite Soeur. Il a réussi à avoir l'info via Iris, la prostituée.
 
-En se renseignant, on peut remonter jusqu'à un certain Nemo, ancien boxeur, membre du Sugarman gang, concurrents des Fratelli Cortesi en ce qui concerne les combats clandestins. Il est resté dans le monde de la boxe clandestine et a pu être au courant du hobby de Balthassar. Seth a même pu l'apercevoir une fois ou deux en tant qu'observateur.
+En se renseignant, on peut remonter jusqu'à un certain Nemo, membre du Sugarman gang, concurrents des Fratelli Cortesi en ce qui concerne les combats clandestins. Il est resté dans le monde de la boxe clandestine et a pu être au courant du hobby de Balthassar. Seth a même pu l'apercevoir une fois ou deux en tant qu'observateur.
 
 # Les pistes
 ### La concurrence
