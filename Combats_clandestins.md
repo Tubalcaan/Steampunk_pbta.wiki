@@ -37,7 +37,7 @@ Il a donc planifié de mettre un coup de pression à Balthassar
 - il a fait pression sur Peter Elian, un gardien de la brigade de Nathan. Peter entretient une relation amoureuse avec une prostituée et subvient à ses besoins. C'est venu aux oreilles de Nemo. Il lui a demandé de profiter du bazar ambiant pendant l'intervention pour passer à tabac Balthassar et lui faire passer le message que le trafic de gailletin devait continuer
 
 # Soirée de combats
-Ce soir, des combats clandestins sont organisés dans un vieux hangar un peu en dehors des murs de Précipice.
+Ce soir, des combats clandestins sont organisés dans un vieux hangar, dans le quartier du Chaudron, un peu en dehors des murs de Précipice.
 - Seth combat (il n'a pas amené sa soeur)
 - Isabella assiste au combat, convaincue par son mari de tester l'ambiance de l'événement
 - Nathan attend au dehors avec sa brigade
