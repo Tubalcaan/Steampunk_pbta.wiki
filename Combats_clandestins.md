@@ -90,7 +90,7 @@ Dans les dossiers personnels
 Les mineurs sont affectés aux autres mines des Rossi. Ils sont une dizaine. S'ils voient la moindre faiblesse dans le discours d'Isabella, ils en profiteront pour obtenir plus d'argent ou bien des avantages quelconques. Ils pourront raconter ce qu'il s'est passé. Quant à accompagner les PJs dans les mines, il faudra être très convaincant.
 
 ### La mort de Peter
-Peter a été tabassé à mort dans sa chambre, avec de nombreux coups aux organes vitaux. On peut reconnaître les coups typiques d'un boxeur. Les seuls témoins sont les tenanciers de l'hôtel, qui seront réticents à parler à des étrangers. Ils pourront décrire un homme costaud, qui portait un chapeau melon. Il y a eu quelques bruits et l'homme est ressorti un petit quart d'heure plus tard. Il semblait essoufflé.
+Peter a été tabassé à mort dans sa chambre, avec de nombreux coups aux organes vitaux. On peut reconnaître les coups typiques d'un boxeur. Les seuls témoins sont les tenanciers de l'hôtel, qui seront réticents à parler à des étrangers. Ils pourront décrire un homme costaud, le nez pas droit, qui portait un chapeau melon. Il y a eu quelques bruits et l'homme est ressorti un petit quart d'heure plus tard. Il semblait essoufflé.
 
 ### Isabella finit par être contactée par Nemo pour reprendre le business
 Isabella reçoit tout d'abord un message l'invitant à un rendez-vous, donné par un associé de son mari. Cette personne aimerait parler des affaires en cours, car il perd de l'argent.
