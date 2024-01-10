@@ -107,9 +107,9 @@ Le portail mène vers l'intérieur d'une caverne. L'obscurité n'est pas complè
 # PNJ
 ## Nemo
 _Chef, Costaud_  
-Boxe(1D6+1), 12 PV, 1 Armure
-- Mettre un bon coup au foie
-- Appeler ses sbires
+Boxe(1D6+2), 15 PV, 1 Armure
+- Sécher son adversaire
+- Appeler ses gars
 
 ## Nikolaus Dampffeld
 10 PV, 0 Armure
