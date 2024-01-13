@@ -69,7 +69,7 @@ A long terme, il perd son mécène. A court terme, il perd une somme d'argent qu
 Il est menacé par les Cortesi pour récupérer leur argent. Ils savent que Seth a des contacts avec les Nobles et ils lui mettent la pression pour tenter le coup.
 
 ## Nemo et Peter
-Peter disparaît dès le lendemain et reste introuvable. Il sait qu'il a fauté et que les conséquences risquent d'être terribles. Nemo le retrouve dans un vieil hôtel, "Le lit-vine", dans le quartier marin de la Petite Soeur. Il a réussi à avoir l'info via Iris, la prostituée dont Peter était amoureux, qui travaille dans la maison Close "La Chambre".
+Peter disparaît dès le lendemain et reste introuvable. Il sait qu'il a fauté et que les conséquences risquent d'être terribles. Nemo le retrouve dans un vieil hôtel, "Le lit-vine", dans le quartier marin de la Petite Soeur. Il a réussi à avoir l'info via Iris, la prostituée dont Peter était amoureux, qui travaille dans la maison Close "Harem".
 
 En se renseignant, on peut remonter jusqu'à un certain Nemo, membre du Sugarman gang, concurrents des Fratelli Cortesi en ce qui concerne les combats clandestins. Il est resté dans le monde de la boxe clandestine et a pu être au courant du hobby de Balthassar. Seth a même pu l'apercevoir une fois ou deux en tant qu'observateur.
 
