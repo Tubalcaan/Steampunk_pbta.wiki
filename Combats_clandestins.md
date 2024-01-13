@@ -95,7 +95,7 @@ Peter a été tabassé à mort dans sa chambre, avec de nombreux coups aux organ
 ### Isabella finit par être contactée par Nemo pour reprendre le business
 Isabella reçoit tout d'abord un message l'invitant à un rendez-vous, donné par un associé de son mari. Cette personne aimerait parler des affaires en cours, car il perd de l'argent.
 
-# La mine 3
+# La mine #3
 L'endroit est un peu dangereux, car laissé à l'abandon depuis quelques semaines, avec des instabilités de structure. Il faut connaître la mine pour s'y retrouver. Les anciens mineurs seront réticents à y retourner, surtout là où est mort leur collègue Lucius.
 
 Sur place, un ancien portail, à taille humaine, a été nourri par l'énergie libérée par le gailletin et par le temps "perdu" par Licius. Il n'inspire pas confiance. A proximité, on a l'impression que la vision est déformée et qu'il provoque des nausées. Il est totalement noir, opaque. Si l'on passe un objet, on ne voit pas la partie par-delà le portail.
