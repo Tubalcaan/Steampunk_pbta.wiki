@@ -37,7 +37,7 @@ Il a donc planifié de mettre un coup de pression à Balthassar
 - il a fait pression sur Peter Elian, un gardien de la brigade de Nathan. Peter entretient une relation amoureuse avec une prostituée et subvient à ses besoins. C'est venu aux oreilles de Nemo. Il lui a demandé de profiter du bazar ambiant pendant l'intervention pour passer à tabac Balthassar et lui faire passer le message que le trafic de gailletin devait continuer
 
 # Soirée de combats
-Ce soir, des combats clandestins sont organisés dans un vieux hangar, dans le quartier du Chaudron, un peu en dehors des murs de Précipice.
+Ce soir, des combats clandestins sont organisés dans un vieux hangar, dans le quartier des Brûlés, le quartier ouvrier sidérurgique, un peu en dehors des murs de Précipice.
 - Seth combat (il n'a pas amené sa soeur)
 - Isabella assiste au combat, convaincue par son mari de tester l'ambiance de l'événement
 - Nathan attend au dehors avec sa brigade
@@ -69,7 +69,7 @@ A long terme, il perd son mécène. A court terme, il perd une somme d'argent qu
 Il est menacé par les Cortesi pour récupérer leur argent. Ils savent que Seth a des contacts avec les Nobles et ils lui mettent la pression pour tenter le coup.
 
 ## Nemo et Peter
-Peter disparaît dès le lendemain et reste introuvable. Il sait qu'il a fauté et que les conséquences risquent d'être terribles. Nemo le retrouve dans un vieil hôtel, "Le lit-vine", dans le quartier marin de la Petite Soeur. Il a réussi à avoir l'info via Iris, la prostituée dont Peter était amoureux.
+Peter disparaît dès le lendemain et reste introuvable. Il sait qu'il a fauté et que les conséquences risquent d'être terribles. Nemo le retrouve dans un vieil hôtel, "Le lit-vine", dans le quartier marin de la Petite Soeur. Il a réussi à avoir l'info via Iris, la prostituée dont Peter était amoureux, qui travaille dans la maison Close "La Chambre".
 
 En se renseignant, on peut remonter jusqu'à un certain Nemo, membre du Sugarman gang, concurrents des Fratelli Cortesi en ce qui concerne les combats clandestins. Il est resté dans le monde de la boxe clandestine et a pu être au courant du hobby de Balthassar. Seth a même pu l'apercevoir une fois ou deux en tant qu'observateur.
 
