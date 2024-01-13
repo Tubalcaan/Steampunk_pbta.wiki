@@ -34,7 +34,9 @@ Nemo est un membre du Sugarman gang. C'est un intermédiaire qui a pris contact 
 
 Il a donc planifié de mettre un coup de pression à Balthassar
 - il a contacté Nathan pour l'informer de la soirée de combats
-- il a fait pression sur Peter Elian, un gardien de la brigade de Nathan. Peter entretient une relation amoureuse avec une prostituée et subvient à ses besoins. C'est venu aux oreilles de Nemo. Il lui a demandé de profiter du bazar ambiant pendant l'intervention pour passer à tabac Balthassar et lui faire passer le message que le trafic de gailletin devait continuer
+- il a fait pression sur Peter Elian, un gardien de la brigade de Nathan. Peter entretient une relation amoureuse avec une prostituée, Iris, et subvient à ses besoins. C'est venu aux oreilles de Nemo, car la maison close appartient au Sugarman gang.
+
+Il lui a demandé de profiter du bazar ambiant pendant l'intervention pour passer à tabac Balthassar et lui faire passer le message que le trafic de gailletin devait continuer
 
 # Soirée de combats
 Ce soir, des combats clandestins sont organisés dans un vieux hangar, dans le quartier des Brûlés, le quartier ouvrier sidérurgique, un peu en dehors des murs de Précipice.
