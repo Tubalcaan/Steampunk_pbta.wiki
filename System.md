@@ -73,9 +73,9 @@ Lorsqu'un PJ utilise une arme qui n'est pas une arme à feu, il inflige des domm
 | -2 | 1d6 - 4 |
 | -1 | 1d6 - 2 |
 | +0 | 1d6 |
-| +1 | 1d6 + 2 |
-| +2 | 1d6 + 4 |
-| +3 | 1d6 + 6 |
+| +1 | 1d6 + 1 |
+| +2 | 1d6 + 2 |
+| +3 | 1d6 + 3 |
 
 Une arme à feu inflige par défaut 1d6 auquel on ajoute le bonus de dommages de l'arme.
 
