@@ -9,7 +9,7 @@ Lorsque la session a été un succès ou si les PJs ont résolu des affaires de 
 | :--- | :--- | :--- |
 | Augmenter un attribut (SOL, CEL, TEM, ESP, DES) de 1 | 5+cible XP | Un attribut ne peut jamais dépasser +3 |
 | Augmenter RIC de 1 | 5+cible XP | Tu dois justifier de ce gain de RIC auprès du MC |
-| Gagner un Move avancé | 4 XP |  |
+| Gagner un Move avancé | 4 XP | Tu peux justifier l'obtention de Move, mais ce n'est pas obligatoire |
 
 ## Multi-rôles
 | Amélioration | Coût | Remarques |
