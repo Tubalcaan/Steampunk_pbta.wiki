@@ -53,7 +53,7 @@ Tu gagnes +1 dans l'attribut correspondant.
 > Si tu es un Élémentaliste de l'Ether, tu ne peux choisir que des sorts d'Ether.
 
 ## Energie élémentaire
-Tu as 2 points d'énergie par niveau de magie (Novice, Avancé, etc.). Lorsque tu n'as plus de point, tu ne peux plus _Lancer un sort_ de ce niveau.  
+Tu as 3 points d'énergie par niveau de magie (Novice, Avancé, etc.). Lorsque tu n'as plus de point, tu ne peux plus _Lancer un sort_ de ce niveau.  
 Tu refais le plein d'énergie chaque nuit de repos complète.
 
 ## Apprentissage
