@@ -1,6 +1,8 @@
 # Scénarios
 [Combats clandestins](Combats_clandestins)
 
+[Scénario 2](Scenario_2)
+
 [PNJs connus](Scenarios_PNJs)
 
 ## Idées
