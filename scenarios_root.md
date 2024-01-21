@@ -1,5 +1,6 @@
 # Scénarios
 [Combats clandestins](Combats_clandestins)
+[PNJs connus](Scenarios_PNJs)
 
 ## Idées
 - Vol d'un prototype d'objet Nae
