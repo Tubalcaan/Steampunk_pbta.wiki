@@ -44,6 +44,11 @@ Ordre --> Portails
 </td>
 </tr>
 <tr>
+</tr>
+<td colspan="2">
+Jehtro Engelbach est en fait un naturaliste qui est venu à connaître l'existence des descendants de l'Ordre. Il est un fervent partisan de rouvrir les portails, persuadé que ce serait dans le même temps un nouveau terrain de jeu, mais aussi un moyen de s'extraire de l'oppression des Nobles.
+</td>
+<tr>
 <td> Pilier </td>
 <td width="1500">
 
@@ -122,7 +127,7 @@ Les luttes d'influence se font bien sûr entre les familles de Précipice, mais 
 Dans Précipice, les Bougres et les Nobles tentent, pour les premiers, d'améliorer leur statut et pour les seconds, de garder leur acquis et d'obtenir toujours plus.
 
 # Les forces en présence
-## Les descendants de l'Ordre
+## Les descendants de l'Ordre : les Infinis
 Des documents et des traces de l'activité ancienne de l'Ordre ont été retrouvés et en partie compris par certains érudits. Ce groupe ultra-secret tente une fois de plus d'activer les 5 Mères (Ils en connaissent 3 sur 5) afin de rejoindre les Voyageurs planaires. Leurs recherches avancent depuis plus d'un siècle maintenant, les informations se passant de génération en génération. Ils n'ont pas encore pu théoriser l'influence de la taille, de la gravure et du type de pierre Nae, pour arriver à un effet bien plus important.
 Le groupe se compose principalement d'Elémentalistes, mais quelques Naturalistes les ont rejoints. Evidemment, ceux qui travaillent pour eux n'ont aucune idée de ce qui se trame.
 ### Dissidents
