@@ -1,6 +1,8 @@
 > Lieu : Précipice / Mines  
 Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal
 
+Faire des énigmens à base d'écriture tixal ?
+
 Des expériences sur du gailletin provoque des accidents spatio-temporels, sans que les expérimentateurs ne s'en aperçoivent
 
 Des élémentaires qui apparaissent vers les mines et qui posent des problèmes sur le parcours entre les mines et Précipice.
