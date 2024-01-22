@@ -21,4 +21,5 @@ Mafia
 - The Sugarman gang, dirigé par Obediah Gunn
 
 Décrire le Royaume de Tixal
+- la ville la plus proche est Uaxactun
 - les tixal voient d'un mauvais oeil des étrangers qui viennent d'une grotte profonde. Pour eux, ils empiètent sur le domaine des esprits
