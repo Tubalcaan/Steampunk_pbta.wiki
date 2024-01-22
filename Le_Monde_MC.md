@@ -8,7 +8,7 @@ Le royaume est inspiré de la culture maya.
 
 ## Généralités
 Le royaume est en réalité organisé en petits états indépendants, chacun dirigé par un chef. Chacun des chefs doit obéissance au Sian Ka’an (l'origine du ciel), le vrai Roi de Tixal.
-> Le roi possède 2 objets, qui ne sont pas contemporains
+> Le roi possède 2 objets, qui ne sont pas contemporains (une lampe de poche ? Voir Thoan)
 
 Les grandes villes ont chacune une ou plusieurs pyramides, dédiées aux grands esprits du ciel.
 
@@ -33,10 +33,12 @@ Les pierres Nae, ou pierres esprits pour les Tixal, ne sont pas exploitées, car
 
 De leur côté, les tixal apprécient peu le peuple de Perpiris. Ils voient en eux, surtout dernièrement, des gens trop peu portés sur le respect des forces naturelles. Ils ont plutôt de bonnes relations avec les naturalistes, mais ne comprennent pas les élémentalistes, qui tentent de contrôler la nature plutôt que de plaire aux esprits. Evidemment, l'utilisation des pierres Nae est un tabou et même un acte contre-nature.
 
+Des liens commerciaux limités se sont établis, poussés par certains dirigeants tixal, afin d'accumuler des richesses.
+
 ## Niveau technologique
 ### Armement
 Les armes tixal sont de très grande qualité. Leur savoir-faire métallurgique n'est plus à démontrer. Les armées tixal sont redoutables. Ce sont de grands cavaliers, leur matériel est de qualité et ils sont accompagnés d'animaux dressés pour le combat
-- jaguars pour des opérations de guerilla
+- jaguars pour des opérations de guerilla ou d'infiltration
 - aigles géants pour le transport et pour des attaques aériennes
 - grands loups pour leur hargne et leur efficacité
 
@@ -49,7 +51,7 @@ Pour certains trajets, ils utilisent leurs aigles géants.
 ### Magie des constellations
 
 ### Magie des esprits
-Certains prêtres sont capables, via des prières, d'en appeler aux esprits et d'obtenir des faveurs.
+Certains prêtres sont capables, via des prières, d'en appeler aux esprits et d'obtenir des faveurs. Les prêtres ont en général une capacité réduite de faveurs. Cependant, certains, notamment dans l'entourage de Sian Ka’an, peuvent accomplir de véritables miracles (en contrepartie de sacrifices ou de dons importants).
 
 ## Les esprits
 - [Ah Muzen Cab](https://fr.wikipedia.org/wiki/Ah-Muzen-Cab) - esprit des abeilles et du miel
