@@ -31,6 +31,8 @@ Les habitants de Perpiris échangent des biens avec le Tixal. Malgré une certai
 
 Les pierres Nae, ou pierres esprits pour les Tixal, ne sont pas exploitées, car elles contiendraient des esprits mineurs, qu'il ne faut pas déranger. Il n'est pas recommandé de montrer l'utilisation des pierres Nae aux tixal.
 
+De leur côté, les tixal apprécient peu le peuple de Perpiris. Ils voient en eux, surtout dernièrement, des gens trop peu portés sur le respect des forces naturelles. Ils ont plutôt de bonnes relations avec les naturalistes, mais ne comprennent pas les élémentalistes, qui tentent de contrôler la nature plutôt que de plaire aux esprits. Evidemment, l'utilisation des pierres Nae est un tabou et même un acte contre-nature.
+
 ## Niveau technologique
 ### Armement
 Les armes tixal sont de très grande qualité. Leur savoir-faire métallurgique n'est plus à démontrer. Les armées tixal sont redoutables. Ce sont de grands cavaliers, leur matériel est de qualité et ils sont accompagnés d'animaux dressés pour le combat
