@@ -36,17 +36,20 @@ De leur côté, les tixal apprécient peu le peuple de Perpiris. Ils voient en e
 ## Niveau technologique
 ### Armement
 Les armes tixal sont de très grande qualité. Leur savoir-faire métallurgique n'est plus à démontrer. Les armées tixal sont redoutables. Ce sont de grands cavaliers, leur matériel est de qualité et ils sont accompagnés d'animaux dressés pour le combat
-- jaguars
-- aigles géants
-- grands loups
+- jaguars pour des opérations de guerilla
+- aigles géants pour le transport et pour des attaques aériennes
+- grands loups pour leur hargne et leur efficacité
 
-### Déplacement
-A dos (ou porteur) d'aigles géants
+### Transports
+Ce sont des bons navigateurs, de par leur connaissance des étoiles. Ils ont des routes commerciales avec le Domaine.
+
+Pour certains trajets, ils utilisent leurs aigles géants.
 
 ## Magie
-Magie des constellations
+### Magie des constellations
 
-Magie des esprits
+### Magie des esprits
+Certains prêtres sont capables, via des prières, d'en appeler aux esprits et d'obtenir des faveurs.
 
 ## Les esprits
 - [Ah Muzen Cab](https://fr.wikipedia.org/wiki/Ah-Muzen-Cab) - esprit des abeilles et du miel
