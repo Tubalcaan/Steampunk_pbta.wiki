@@ -1,7 +1,7 @@
 # Avre
 Le monde entier est nommé en "Avre" par les habitants de Perpiris.
 
-<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/pbta_cycle.png" width="400"/>
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/Avre.png"/>
 
 # Royaume de Tixal
 Le royaume est inspiré de la culture maya.
