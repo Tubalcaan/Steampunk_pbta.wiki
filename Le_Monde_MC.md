@@ -11,6 +11,59 @@ Le royaume est en réalité organisé en petits états indépendants, chacun dir
 
 Les grandes villes ont chacune une ou plusieurs pyramides, dédiées aux grands esprits du ciel.
 
-La capitale se nomme Ka’am Muk’óola (la Forteresse dans le ciel). C'est une immense double pyramide qui flotte, relié au sol par de grands ponts de pierre. Au sommet règne le Sian Ka'an et les grands prêtres des esprits
+La capitale se nomme Ka’am Muk’óola (la Forteresse dans le ciel). C'est une immense double pyramide qui flotte, relié au sol par de grands ponts de pierre, traversée verticalement par un énorme conduit d'air dans lequel le vent s'engouffre. Au sommet règne le Sian Ka'an et les grands prêtres des esprits. Chacun de ses quatre angles est situé à un point cardinal et est représenté par une couleur :
+- le rouge à l’est (le feu, le soleil se lève)
+- le bleu au nord (l'eau, la mer intérieure)
+- le noir à l’ouest (le destin qui amène le temps et l'espace de l'obscurité)
+- le vert au sud (la terre)
+- Le centre est blanc (l'air qui circule dans la grande colonne de la pyramide).
+
+## Le culte
+Les chefs des états n'ont pas de fonction spirituelle, qui est affectée aux Tsikbalwinik, les prêtres, les hommes qui parlent aux esprits).
+
+Seul le grand roi a un rôle spirituel et dirige tous les prêtres de son royaume. Il est le lien parfait entre les hommes et les esprits.
+
+Les prêtres pratiquent aussi les dons de sang aux esprits, pour améliorer les récoltes, se faire pardonner ou à certaines dates précises.
+
+## Commerce
+Les habitants de Perpiris échangent des biens avec le Tixal. Malgré une certaine crainte, les commerçants n'hésitent pas à troquer des ressources (maïs, cacao, haricots, piments, miel, métaux précieux). La bière tixal n'a pas encore fait son entrée à Perpiris.
+
+Les pierres Nae, ou pierres esprits pour les Tixal, ne sont pas exploitées, car elles contiendraient des esprits mineurs, qu'il ne faut pas déranger.
+
+## Niveau technologique
+
+## Magie
+Magie des constellations
+
+Magie des esprits
 
 ## Les esprits
+- [Ah Muzen Cab](https://fr.wikipedia.org/wiki/Ah-Muzen-Cab) - esprit des abeilles et du miel
+- [Ah Puch](https://fr.wikipedia.org/wiki/Ah_Puch) - Esprit des grottes profondes et gardien des profondeurs
+- [Tuumax](https://fr.wikipedia.org/w/index.php?title=Tuumax&action=edit&redlink=1) - esprit des cauchemars
+- [Bacabs](https://fr.wikipedia.org/w/index.php?title=Bacabs&action=edit&redlink=1) - esprits cardinaux
+- [Buluc Chabtan](https://fr.wikipedia.org/wiki/Buluc_Chabtan) - Dieu de la mort violente
+- [Chicchan](https://fr.wikipedia.org/w/index.php?title=Chicchan&action=edit&redlink=1) - esprit de la pluie
+- [Ek Chuah](https://fr.wikipedia.org/wiki/Ek_Chuah) - esprit de la roche
+- [Ghanan](https://fr.wikipedia.org/w/index.php?title=Ghanan&action=edit&redlink=1) - esprit de l'agriculture et de la fertilité
+- [Hunabku](https://fr.wikipedia.org/wiki/Hunab_Ku) - esprit créateur
+- [Hunahpu et Ixbalanque](https://fr.wikipedia.org/wiki/Hunahpu_et_Ixbalanque) - Les jumeaux fondateurs de Ka’am Muk’óola
+- [Huracan](https://fr.wikipedia.org/wiki/Huracan_(mythologie)) - esprit du vent
+- [Itzamna](https://fr.wikipedia.org/wiki/Itzamna) - esprit du ciel, de la nuit et des constellations
+- [K'inich Ajaw](https://fr.wikipedia.org/wiki/K%27inich_Ajaw) - esprit du soleil
+- [Kukulkan](https://fr.wikipedia.org/wiki/Kukulkan) - esprit des cycles de l'univers
+- [Uayeb](https://fr.wikipedia.org/w/index.php?title=Uayeb&action=edit&redlink=1) - esprit de la mer
+- [Votan](https://fr.wikipedia.org/w/index.php?title=Votan&action=edit&redlink=1) - esprit de la terre et des tambours
+- [Vucub Caquix](https://fr.wikipedia.org/wiki/Vucub_Caquix) - Dieu orgueilleux vaincu par les jumeaux
+- [Xamen Ek](https://fr.wikipedia.org/w/index.php?title=Xamen_Ek&action=edit&redlink=1) - Le dieu guide
+- [Yum Kaax](https://fr.wikipedia.org/wiki/Yum_Kaax) - esprit du maïs
+- Ahal Tocob - esprit du froid et de la famine
+- Uk Puh - esprit des jaguars et de la douleur
+- Chamiabak - esprit de la maladie et de la décomposition
+- Hun Hau et son épouse Ixtab la déesse des suicides - esprit des morts
+- Kamazotz - esprit des chauve-souris
+- Ahal Mez - esprit et chef des Nahual
+- Cuchumaquic - esprit des animaux à corne
+- Xiquiripat - esprit du sang
+
+Patan, Ahal On, Chamia Bac, Chamia Holom, Ahal Mez, Ahal Tocob, Quic, Quic Xic, Quic Rixcac
