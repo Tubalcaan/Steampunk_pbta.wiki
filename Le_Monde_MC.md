@@ -29,7 +29,7 @@ Les prêtres pratiquent aussi les dons de sang aux esprits, pour améliorer les 
 ## Commerce
 Les habitants de Perpiris échangent des biens avec le Tixal. Malgré une certaine crainte, les commerçants n'hésitent pas à troquer des ressources (maïs, cacao, haricots, piments, miel, épices, encens, métaux précieux). La bière tixal et l'alcool de maïs n'ont pas encore fait leur entrée à Perpiris.
 
-Les pierres Nae, ou pierres esprits pour les Tixal, ne sont pas exploitées, car elles contiendraient des esprits mineurs, qu'il ne faut pas déranger.
+Les pierres Nae, ou pierres esprits pour les Tixal, ne sont pas exploitées, car elles contiendraient des esprits mineurs, qu'il ne faut pas déranger. Il n'est pas recommandé de montrer l'utilisation des pierres Nae aux tixal.
 
 ## Niveau technologique
 ### Armement
