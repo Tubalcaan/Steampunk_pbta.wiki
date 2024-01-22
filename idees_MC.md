@@ -34,6 +34,22 @@ A préciser que certains objets magiques ne sont pas fabriqués. Ils peuvent avo
 
 * Masques qui permettent de se changer en quelque chose. Peut-être enlevé ou non. Certains masques ont des effets indésirables, car ils sont des ratés de fabrication ou on tué leur porteur il y a longtemps. Les masques sont indestructibles et protégés contre la magie.
 
+## Penser à :
+- objets Nae polymorphes
+- remplir les [forces en présence](groupes_MC)
+- décrire les différents secteurs d'activités
+  - industrie du métal
+  - industrie du charbon
+  - exploitation/vente des pierres Nae
+  - exploitation des fermes
+  - bâtiment
+  - transports (notamment fluviaux)
+  - activités portuaires
+  - commerces divers
+- décrire [autour de Précipice](Ailleurs)
+- faire les Moves avancés de chaque rôle
+- gestion des duels par un Move
+
 ## Populations
 * Ville de créatures qui sont hors du temps
 * Animaux intelligents
