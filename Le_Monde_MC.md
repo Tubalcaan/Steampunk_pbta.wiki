@@ -8,6 +8,7 @@ Le royaume est inspiré de la culture maya.
 
 ## Généralités
 Le royaume est en réalité organisé en petits états indépendants, chacun dirigé par un chef. Chacun des chefs doit obéissance au Sian Ka’an (l'origine du ciel), le vrai Roi de Tixal.
+> Le roi possède 2 objets, qui ne sont pas contemporains
 
 Les grandes villes ont chacune une ou plusieurs pyramides, dédiées aux grands esprits du ciel.
 
@@ -26,11 +27,19 @@ Seul le grand roi a un rôle spirituel et dirige tous les prêtres de son royaum
 Les prêtres pratiquent aussi les dons de sang aux esprits, pour améliorer les récoltes, se faire pardonner ou à certaines dates précises.
 
 ## Commerce
-Les habitants de Perpiris échangent des biens avec le Tixal. Malgré une certaine crainte, les commerçants n'hésitent pas à troquer des ressources (maïs, cacao, haricots, piments, miel, métaux précieux). La bière tixal n'a pas encore fait son entrée à Perpiris.
+Les habitants de Perpiris échangent des biens avec le Tixal. Malgré une certaine crainte, les commerçants n'hésitent pas à troquer des ressources (maïs, cacao, haricots, piments, miel, épices, encens, métaux précieux). La bière tixal et l'alcool de maïs n'ont pas encore fait leur entrée à Perpiris.
 
 Les pierres Nae, ou pierres esprits pour les Tixal, ne sont pas exploitées, car elles contiendraient des esprits mineurs, qu'il ne faut pas déranger.
 
 ## Niveau technologique
+### Armement
+Les armes tixal sont de très grande qualité. Leur savoir-faire métallurgique n'est plus à démontrer. Les armées tixal sont redoutables. Ce sont de grands cavaliers, leur matériel est de qualité et ils sont accompagnés d'animaux dressés pour le combat
+- jaguars
+- aigles géants
+- grands loups
+
+### Déplacement
+A dos (ou porteur) d'aigles géants
 
 ## Magie
 Magie des constellations
@@ -55,7 +64,7 @@ Magie des esprits
 - [Uayeb](https://fr.wikipedia.org/w/index.php?title=Uayeb&action=edit&redlink=1) - esprit de la mer
 - [Votan](https://fr.wikipedia.org/w/index.php?title=Votan&action=edit&redlink=1) - esprit de la terre et des tambours
 - [Vucub Caquix](https://fr.wikipedia.org/wiki/Vucub_Caquix) - Dieu orgueilleux vaincu par les jumeaux
-- [Xamen Ek](https://fr.wikipedia.org/w/index.php?title=Xamen_Ek&action=edit&redlink=1) - Le dieu guide
+- [Xamen Ek](https://fr.wikipedia.org/w/index.php?title=Xamen_Ek&action=edit&redlink=1) - esprit des animaux sauvages
 - [Yum Kaax](https://fr.wikipedia.org/wiki/Yum_Kaax) - esprit du maïs
 - Ahal Tocob - esprit du froid et de la famine
 - Uk Puh - esprit des jaguars et de la douleur
