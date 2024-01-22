@@ -20,11 +20,11 @@ La capitale se nomme Ka’am Muk’óola (la Forteresse dans le ciel). C'est une
 - Le centre est blanc (l'air qui circule dans la grande colonne de la pyramide).
 
 ## Le culte
-Les chefs des états n'ont pas de fonction spirituelle, qui est affectée aux Tsikbalwinik, les prêtres, les hommes qui parlent aux esprits).
+Les chefs des états n'ont pas de fonction spirituelle, qui est affectée aux Tsikbalwinik, les prêtres (les hommes qui parlent aux esprits).
 
 Seul le grand roi a un rôle spirituel et dirige tous les prêtres de son royaume. Il est le lien parfait entre les hommes et les esprits.
 
-Les prêtres pratiquent aussi les dons de sang aux esprits, pour améliorer les récoltes, se faire pardonner ou à certaines dates précises.
+Les prêtres pratiquent aussi les dons de sang aux esprits, pour améliorer les récoltes, se faire pardonner, gagnez une guerre ou à certaines dates précises.
 
 ## Commerce
 Les habitants de Perpiris échangent des biens avec le Tixal. Malgré une certaine crainte, les commerçants n'hésitent pas à troquer des ressources (maïs, cacao, haricots, piments, miel, épices, encens, métaux précieux). La bière tixal et l'alcool de maïs n'ont pas encore fait leur entrée à Perpiris.
