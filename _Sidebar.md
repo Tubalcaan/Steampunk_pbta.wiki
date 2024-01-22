@@ -30,7 +30,6 @@
 # Livre du Maître (MC Only)
 * [Pierres Nae](Pierres_Nae_MC)
 * [Les élémentaires](Elementaires_MC)
-* [Ambiance](Ambiance)
 * [Background](Background)
 * [Les différents groupes](groupes_MC)
 * [Moves spéciaux du MC](MC_Special_Moves)
