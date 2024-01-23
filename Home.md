@@ -2,8 +2,6 @@
 
 ### ⚠️ [Penser à](Idees) (MC only)
 
-### [A déterminer](To_Be_Completed)
-
 # Livre des joueurs
 ## Le jeu
 * [Histoire](Game)
