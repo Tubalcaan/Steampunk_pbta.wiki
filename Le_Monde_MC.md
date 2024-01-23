@@ -8,7 +8,10 @@ Le royaume est inspiré de la culture maya.
 
 ## Généralités
 Le royaume est en réalité organisé en petits états indépendants, chacun dirigé par un chef. Chacun des chefs doit obéissance au Sian Ka’an (l'origine du ciel), le vrai Roi de Tixal.
-> Le roi possède 2 objets, qui ne sont pas contemporains (une lampe de poche ? Voir Thoan)
+> Le Roi possède 2 objets, qui se donnent de génération en génération :  
+> La Ceinture Rouge : elle le protège, grâce à une aura translucide, de toute attaque contre sa personne (ce que personne ne sait, c'est qu'un coup lent peut pénétrer l'armure)  
+> Le Sceptre Hurleur : quand le Roi brandit son bâton vers quelqu'un, il peut le blesser par le son de manière précise  
+> Ces objets ne sont pas fabriqués par les tixal, mais ont été trouvés il y a des centaines d'années. Ils sont originaires d'un autre cycle.
 
 Les grandes villes ont chacune une ou plusieurs pyramides, dédiées aux grands esprits du ciel.
 
