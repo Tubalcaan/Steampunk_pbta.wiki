@@ -8,29 +8,18 @@ Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal
 - Nemo est arrêté et Nathan ne s'est pas fait que des amis
 - Le trafic de gailletin est stoppé. A qui profitait-il au final ?
 
-# Perpiris
-
-# Tixal
-
-Faire des énigmes à base d'écriture tixal ?
-
-Des expériences sur du gailletin provoque des accidents spatio-temporels, sans que les expérimentateurs ne s'en aperçoivent
-
-Des élémentaires qui apparaissent vers les mines et qui posent des problèmes sur le parcours entre les mines et Précipice.
-
-Des reliques retrouvées
-
-Un convoi chargé de transporter une chose particulière (pierre / relique) est attaqué par une famille concurrente ou par les descendants de l'Ordre Infini, persuadés que ces trouvailles peuvent leur faire comprendre ce qu'il s'est passé et comment le refaire
-- Retrouvé dans une "grotte" taillée dans la pierre, qui est en fait un grand bâtiment
-- Seth embauché par les Sugarman pour attaquer ?
-- la relique est un ouvrage dans une langue inconnue. Il contient des illustrations et le papier semble fait d'une matière inconnue
-
-Un chef des mineurs qui pousse à la grève
+# Intrigues
+- Des convois d'Isabella attaqués par une famille concurrente. Contremaître de la mine pousse à la grève, supporté par plusieurs Bougres venus d'on ne sait où
+- Apparition d'élémentaires dans un quartier Bougre suite à des manipulations de pierres Nae (taille de pierre) parrainées par Die Familie
+- La grotte côté tixal, si elle est vraiment visitée, cache un ancien bâtiment enfoui, caché par une énigme en tixal légèrement différent. L'intérieur est protégé par un jaguar fait d'un métal doré, dont l'énergie vient d'une pierre Nae. Au centre se trouve un creux dans le sol, dont rayonnent des sillons eux aussi creusés. Le creux semble fait pour supporter un objet très grand.
+- Le bâtiment contient un ouvrage dans une langue inconnue. Il contient des illustrations et le papier semble fait d'une matière inconnue
 
 Mafia
 - Die Familie, dirigée par Jehtro Engelbach
 - The Sugarman gang, dirigé par Obediah Gunn
 
-Décrire le Royaume de Tixal
+# Perpiris
+
+# Tixal
 - la ville la plus proche est Uaxactun
 - les tixal voient d'un mauvais oeil des étrangers qui viennent d'une grotte. Pour eux, ils empiètent sur le domaine des esprits
