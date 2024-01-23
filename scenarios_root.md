@@ -7,6 +7,7 @@
 
 ## Idées
 - Vol d'un prototype d'objet Nae
+- Prototype de détecteur de pierres Nae
 - Dirigeable détourné
 - Une nouvelle invention pourrait provoquer la colère de rebelles ou d'ouvriers
 - Trafic de la "Fleur du ciel", une fleur rare et magique, qui ne pousse que dans des endroits particuliers
