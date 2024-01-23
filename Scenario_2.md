@@ -12,10 +12,11 @@ Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal
 - Des convois d'Isabella attaqués par une famille concurrente. Contremaître de la mine pousse à la grève, supporté par plusieurs Bougres venus d'on ne sait où
 - Apparition d'élémentaires dans un quartier Bougre suite à des manipulations de pierres Nae (taille de pierre) parrainées par Die Familie. Ils font des tests sur des humains, pour leur implanter des prothèses Nae.
  - Mettre les PJs directement dans la situation d'une apparition ou d'une conséquence directe d'une apparition (fuite d'une personne, incendie, etc.)
-- La grotte côté tixal, si elle est vraiment visitée, cache un ancien bâtiment enfoui, caché par une énigme en tixal légèrement différent `Lieu du jaguar de feu, fils de la mère pierre`. L'intérieur est protégé par un jaguar fait d'un métal doré, dont l'énergie vient d'une pierre Nae. Au centre se trouve un creux dans le sol, dont rayonnent des sillons eux aussi creusés. Le creux semble fait pour supporter un objet très grand. Attention, la grotte est côté Tixal, donc pas dans le même pays.
-- Le bâtiment contient un ouvrage dans une langue inconnue. Il contient des illustrations et le papier semble fait d'une matière inconnue
+- La grotte côté tixal, si elle est vraiment visitée, cache un ancien bâtiment enfoui. Le bâtiment contient un ouvrage dans une langue inconnue, en grande partie brûlé. Il contient quelques illustrations, représentant une grande pierre taillée. Le papier semble fait d'une matière inconnue. On peut trouver une carte, en partie détruite, avec les symboles disant `Lieu du jaguar de feu, fils de la mère pierre`, dans un tixal légèrement différent de l'actuel. La carte indique un lieu, dans un cratère. La carte n'est pas exploitable, car elle décrit la géographie de l'ancien cycle.
 
 <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/maya_glyphs.png"/>
+
+> L'intérieur est protégé par un jaguar fait d'un métal doré, dont l'énergie vient d'une pierre Nae. Au centre se trouve un creux dans le sol, dont rayonnent des sillons eux aussi creusés. Le creux semble fait pour supporter un objet très grand. Attention, la grotte est côté Tixal, donc pas dans le même pays
 
 Mafia
 - Die Familie, dirigée par Jehtro Engelbach
