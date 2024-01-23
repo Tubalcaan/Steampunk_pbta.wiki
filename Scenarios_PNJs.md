@@ -2,6 +2,6 @@
 
 # Émilien Béryl : Comptable
 
-# Avocat d'affaires
+# Theophile Clockshire : Avocat d'affaires
 
-# Cynthia du Harem
+# Cynthia : patronne du Harem
