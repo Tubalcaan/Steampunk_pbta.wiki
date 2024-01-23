@@ -26,6 +26,8 @@
 flowchart TD
 Ordre[Ordre Infini] --> Existence[Existence de l'Ordre]
   Existence --> Descendants[Faction des descendants]
+  Descendants --> Dissidents
+    Dissidents --> Victime[Homme blessé ou tué par les Infinis]
 
 Ordre --> Cataclysme
   Cataclysme --> Reliques
@@ -35,6 +37,7 @@ Ordre --> Mères
   Mères --> Découverte
   Découverte --> Influence[Evénements étranges]
   Découverte --> MagieNae[Magie Nae]
+  Découverte --> EmplacementTixal[Grotte de Tixal]
 
 Ordre --> Portails
   Portails --> Trafic
