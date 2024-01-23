@@ -1,3 +1,16 @@
+# Livre du Maître (MC Only)
+* [Le Monde](Le_Monde_MC)
+* [Pierres Nae](Pierres_Nae_MC)
+* [Les élémentaires](Elementaires_MC)
+* [Les différents groupes](groupes_MC)
+* [Moves spéciaux du MC](MC_Special_Moves)
+* [Préparer une aventure](Preparation_MC)
+* [PNJ instantanés](PNJ_instant)
+* [Idées](idees_MC)
+* [Scenarios](scenarios_root)
+
+***
+
 # Livre des joueurs
 ## Le jeu
 * [Histoire](Game)
@@ -24,16 +37,3 @@
 * [Les Pierres Nae](Pierres_Nae)
 * [Matériel Nae mineur](Materiel_Nae_Mineur)
 * [Matériel Nae majeur](Materiel_Nae_Majeur)
-
-***
-
-# Livre du Maître (MC Only)
-* [Le Monde](Le_Monde_MC)
-* [Pierres Nae](Pierres_Nae_MC)
-* [Les élémentaires](Elementaires_MC)
-* [Les différents groupes](groupes_MC)
-* [Moves spéciaux du MC](MC_Special_Moves)
-* [Préparer une aventure](Preparation_MC)
-* [PNJ instantanés](PNJ_instant)
-* [Idées](idees_MC)
-* [Scenarios](scenarios_root)
