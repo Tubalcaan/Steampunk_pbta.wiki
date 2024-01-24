@@ -17,8 +17,6 @@ Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal
 
 <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/maya_glyphs.png"/>
 
-> L'intérieur est protégé par un jaguar fait d'un métal doré, dont l'énergie vient d'une pierre Nae. Au centre se trouve un creux dans le sol, dont rayonnent des sillons eux aussi creusés. Le creux semble fait pour supporter un objet très grand. Attention, la grotte est côté Tixal, donc pas dans le même pays
-
 Mafia
 - Die Familie, dirigée par Jehtro Engelbach
 - The Sugarman gang, dirigé par Obediah Gunn
