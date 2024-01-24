@@ -13,6 +13,7 @@
 - Trafic de la "Fleur du ciel", une fleur rare et magique, qui ne pousse que dans des endroits particuliers
 - Un bal organisé dans un gigantesque dirigeable
 - Des expériences sur du gailletin provoque des accidents spatio-temporels, sans que les expérimentateurs ne s'en aperçoivent
+
 ***
 
 <table>
@@ -98,28 +99,20 @@ Les membres de l'Ordre ont cherché pendant des siècles à totalement maîtrise
 
 Après le cataclysme, certains portails se sont refermés, mais d'autres sont restés soit ouverts, soit en attente d'ouverture.
 
+> [!NOTE]
+> L'Ordre reviendra-t-il sur Avre après plus de 1000 ans ? Le peut-il ? Que sont devenus les Voyageurs après tout ce temps ?
+
 ## Les Mères
 Les Mères sont inégalement réparties dans Avre. En effet, l'Ordre infini les a laissé en partant, afin d'assurer l'ouverture des portails (elles étaient de toute façon trop éloignées les unes des autres).
 Avre ayant été modifié, elles se sont retrouvées à différents lieux, géographiquement proches, mais chaque endroit n'a plus rien à voir.
-### La Mère Pyrique
-<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gravure_feu.png"/>
 
-Protégée par un jaguar de feu, elle se trouve sur les terres tixal, dans un cratère. Celui-ci a été enfoui sous la mer intérieure et se trouve, endormi, dans une énorme cavité.
-
-### La Mère Hydrique
-<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gravure_eau.png"/>
-
-### La Mère Tellurique
-<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gravure_terre.png"/>
-
-### La Mère Aérienne
-<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gravure_air.png"/>
-
-### La Mère Infinie
-<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gravure_destin.png"/>
-
-> [!NOTE]
-> L'Ordre reviendra-t-il sur Avre après plus de 1000 ans ? Le peut-il ? Que sont devenus les Voyageurs après tout ce temps ?
+| Mère | Gravure | Description |
+| :--- | :--- | :--- |
+| Pyrique | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gravure_feu.png" width="50"/> | Protégée par un jaguar de feu, elle se trouve sur les terres tixal, dans un cratère. Celui-ci a été enfoui sous la mer intérieure et se trouve, endormi, dans une énorme cavité. |
+| Hydrique | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gravure_eau.png" width="50"/> |  |
+| Tellurique | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gravure_terre.png" width="50"/> |  |
+| Aérienne | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gravure_air.png" width="50"/> |  |
+| Infinie | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gravure_destin.png" width="50"/> |  |
 
 # Le Réveil
 On raconte que les premiers hommes se sont éveillés, comme s'ils sortaient d'un grand sommeil, mais qu'ils avaient tout oublié. Cette légende expliquerait les bâtiments anciens ou les objets inconnus que certains trouvent sur Avre.
