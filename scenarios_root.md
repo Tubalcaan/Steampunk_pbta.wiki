@@ -98,6 +98,17 @@ Les membres de l'Ordre ont cherché pendant des siècles à totalement maîtrise
 
 Après le cataclysme, certains portails se sont refermés, mais d'autres sont restés soit ouverts, soit en attente d'ouverture.
 
+## Les Mères
+Les Mères sont inégalement réparties dans Avre. En effet, l'Ordre infini les a laissé en partant, afin d'assurer l'ouverture des portails (elles étaient de toute façon trop éloignées les unes des autres).
+Avre ayant été modifié, elles se sont retrouvées à différents lieux, géographiquement proches, mais chaque endroit n'a plus rien à voir.
+### La Mère Pyrique
+Protégée par un jaguar de feu, elle se trouve sur les terres tixal, dans un cratère. Celui-ci a été enfoui sous la mer intérieure et se trouve, endormi, dans une énorme cavité.
+### La Mère Hydrique
+### La Mère Tellurique
+### La Mère Aérienne
+### La Mère Infinie
+
+
 > [!NOTE]
 > L'Ordre reviendra-t-il sur Avre après plus de 1000 ans ? Le peut-il ? Que sont devenus les Voyageurs après tout ce temps ?
 
