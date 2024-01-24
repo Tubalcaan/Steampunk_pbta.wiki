@@ -7,6 +7,8 @@ Le monde entier est nommé en "Avre" par les habitants de Perpiris.
 Le royaume est inspiré de la culture maya.
 
 ## Généralités
+Pour rentrer dans le royaume, mieux vaut avoir un laissez-passer valide. Celui-ci peut s'obtenir sur les grandes routes, aux frontières. Le voyageur doit pouvoir justifier de ce qu'il transporte et de la raison de sa venue. Ne pas pouvoir présenter son laissez-passer peut avoir des conséquences néfastes, car les tixal sont très méfiants.
+
 Le royaume est en réalité organisé en petits états indépendants, chacun dirigé par un chef. Chacun des chefs doit obéissance au Sian Ka’an (l'origine du ciel), le vrai Roi de Tixal.
 > Le Roi possède 2 objets, qui se donnent de génération en génération :  
 > La Ceinture Rouge : elle le protège, grâce à une aura translucide, de toute attaque contre sa personne (ce que personne ne sait, c'est qu'un coup lent peut pénétrer l'armure)  
