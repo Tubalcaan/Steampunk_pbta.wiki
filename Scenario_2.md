@@ -29,8 +29,18 @@ Les PJs ont besoin d'un laissez-passer pour pouvoir voyager dans le royaume.
 
 ## Uaxactun
 ### Géographie
+La ville est située en plaine. Elle est entourée de champs de maïs, haricots et courges. On distingue un peu plus loin de nombreuses petites maisons. Plus au centre se trouvent les maisons des plus riches, une petite pyramide à étages, peinte en rouge vif, ainsi que le petit palais du chef. Il est conseillé par 2 prêtres.
+
 ### Population
+La ville est relativement grande, avec une majorité de paysans. Aucune personne de basse condition ne comprend la langue des PJs. Seuls les prêtres sont capables de s'exprimer à peu près correctement et traduisent au chef. Le chef est gardé par des soldats, qui gardent aussi les alentours de la ville.
+- Chef Hunahpu
+- Prêtres
+  - Chal
+  - Kukan, plus jeune, son fils
+
 ### Intrigues
+A moins qu'ils aient réussi à avoir un laissez-passer, les PJs ne seront pas bien accueillis dans la ville. Ils seront arrêtés rapidement et mis en cellule sans sommation.  
+Les prêtres viendront les voir après plusieurs heures et tenteront de savoir ce qu'ils font là.
 
 # Manipulations Nae
 - Apparition d'élémentaires dans un quartier Bougre suite à des manipulations de pierres Nae (taille de pierre) parrainées par Die Familie. Ils font des tests sur des humains, pour leur implanter des prothèses Nae, avec des docteurs Bougres et un Inventeur. Certains se sont échappés, sont devenus fous et rôdent dans les trévies
