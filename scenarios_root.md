@@ -96,7 +96,7 @@ Pilier --> Globalistes[Globalistes / Extrêmistes]
 - Les adversaires de ces mages, qui veulent éviter un nouveau cataclysme et qui sont pour une plus grande égalité
 - Comprendre que ce sont les pierres de Nae qui sont à l’origine des attaques
 - Les défenseurs de la nature et des élémentaires
-- Les portails déjà présents qui mènent dans tout Avre
+- Les portails déjà présents qui mènent dans tout Avre : ces portails ne sont pas exclusivement liés à l'Ether, mais à tous les éléments. Un portail d'Eau ou d'Air peut exister, en fonction des circonstances
 
 # L'Ordre Infini
 Les membres de l'Ordre ont cherché pendant des siècles à totalement maîtriser les forces élémentaires. Ils y sont finalement parvenus en ouvrant, grâce à 5 pierres (les Mères), des portails vers d'autres plans d'existence, tous reliés au travers d'un méta-plan, qui permet de prendre des chemins (terre, mer, air) pour voyager de plans en plans. Les membres qui ont survécu au cataclysme de l'ouverture des portails voyagent maintenant dans le méta-plan grâce au Vaisseau planaire.
