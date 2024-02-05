@@ -40,7 +40,7 @@ Si l'on brise la paroi, on tombe sur un couloir noirci, qui sent encore le brûl
 
 Au bout se trouve un bâtiment. Le plafond est en bas et il faut donc descendre plusieurs mètres plus bas pour marcher sur le plafond. Tout semble ravagé par les flammes, il y a longtemps.
 
-On peut y trouver plusieurs ouvrages, brûlés. En cherchant, on peut trouver un ouvrage qui contient encore des pages lisibles. Il contient quelques illustrations, représentant une grande pierre taillée et des individus autour. Le papier semble fait d'une matière inconnue. On peut trouver une carte, en partie détruite, avec les symboles disant `Lieu du jaguar de feu, fils de la mère pierre`, dans un tixal légèrement différent de l'actuel. La carte indique un lieu, dans un cratère. La carte n'est pas exploitable, car elle décrit la géographie de l'ancien monde.
+On peut y trouver plusieurs ouvrages, brûlés. En cherchant, on peut trouver un ouvrage qui contient encore des pages lisibles. Il contient quelques illustrations, représentant une grande pierre taillée et des individus autour. Le papier semble fait d'une matière inconnue. On peut trouver une carte, en partie détruite, avec les symboles disant `Lieu du jaguar de feu, fils de la mère pierre`, dans un tixal légèrement différent de l'actuel. La carte indique un lieu, dans un cratère, très loin au nord. On peut reconnaître vaguement la forme du Milkar, mais le reste ne semble pas correspondre. De ce que peuvent trouver les PJs, il n'y a pas de volcan connu dans cette région et la carte ne comporte même pas Les Eaux d'Houinne. Normal, car c'est une carte de l'ancien cycle.
 
 <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/maya_glyphs.png"/>
 
