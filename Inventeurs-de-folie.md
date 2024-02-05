@@ -12,7 +12,7 @@ Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal
 
 # La situation
 - Isabella possède les mines ainsi que le portail dans la mine 3
-- Le comptable, Émilien Béryl, a démissionné. Il est en réalité parti chez Dampffeld et lui a donné quelques informations intéressantes.
+- Le comptable, Émilien Béryl, est à la solde des Dampffeld. Il joue sur les 2 tableaux pour ruiner le commerce des Rossi et laisser le champ libre aux Dampffeld
 - Seth est embauché par les Sugarman et sa famille est protégée par Nathan
 - Nemo est arrêté et Nathan ne s'est pas fait que des amis
 - Le trafic de gailletin est stoppé.
@@ -27,7 +27,7 @@ Mais depuis ce moment, il cherche éperdument à retrouver ses proches. Devenu �
 Il habite au pied de la petite soeur, dans une vieille demeure abîmée. Il y vit seul et fait ses expériences au sous-sol.
 
 > [!NOTE]
-> Il ne connaît pas le lien entre Isabella et la source des gailletins, mais s'il vient à savoir que la mine #3 en contient, il contactera Isabella.
+> Pyrius a lui aussi été victime de sa propre expérience. Il a été dédoublé et sa version plus jeune, qui n'a pas de famille, s'est retrouvée projetée dans le quartier Bougre, avec des souvenirs flous. Il a été récupéré par Die Familie, qui profite de ses services.
 
 > [!TIP]
 > Un des PJs peut être la victime d'une des expériences de Pyrius. Il peut se retrouver avec un objet/animal incongru chez lui, être transporté ailleurs, avoir des impressions de déjà vu, être affublé de malchance, etc.
@@ -64,19 +64,41 @@ Les prêtres viendront les voir après plusieurs heures et tenteront de savoir c
 Chal saura se montrer un fin négociateur. Il souhaite des denrées rares et des produits de Précipice.
 
 # Manipulations Nae
-- Apparition d'élémentaires dans un quartier Bougre suite à des manipulations de pierres Nae (taille de pierre) parrainées par Die Familie. Ils font des tests sur des humains, pour leur implanter des prothèses Nae, avec des docteurs Bougres et un Inventeur. Certains se sont échappés, sont devenus fous et rôdent dans les trévies.
-  - Mettre les PJs directement dans la situation d'une apparition ou d'une conséquence directe d'une apparition (fuite d'une personne, incendie, etc.)
-  - Confronter les PJs aux cobayes
-  - Quelles sont les expériences : prothèses, ingestion de poudre de pierre Nae, injection dans le sang
-  - Effet des pierres : devenir dense, voler, perdre sa consistance
+Die Familie a installé un atelier clandestin, qui regroupe 2 médecins Bougres (Cray et Pio), mais aussi un Inventeur, Pyrius Brats. Il est la 
+version jeune de Brats, embauché par Die Familie.
+
+Le laboratoire a pour but d'étudier le mélange des pierres Nae avec des humains. Les pierres Nae n'ont pas d'effet direct, mais les chercheurs tentent des choses et créent des monstres à partir de leurs cobayes.  
+Le laboratoire contient plusieurs cages, dont les prisonniers sont mutilés, déformés et à moitié fou.
+
+## Acte 1
+Alors que Seth vaque à ses occupations pendant la nuit (ramasser un peu d'argent à un commerçant pour le compte du gang), il entend crier à l'aide. Il voit alors un homme débouler dans la ruelle, poursuivi par une sorte de petite tornade, qui fait voler les objets sur son passage. On pourrait croire qu'elle a des yeux et qu'elle rampe sur des pattes. Si l'on reste dans les parages, on risque d'être percuté par des objets volants. L'homme se fait alors prendre par la tornade, est emporté en l'air et retombe quelques mètres plus bas, le cou brisé. La tempête se tourne alors vers Seth.  
+L'élémentaire cherchait le laboratoire de Brats, mais finit par disparaître.
+
+## Acte 2
+Pendant une nuit de garde, on alerte Nathan que des gens sont attaqués dans la rue. Alors qu'il arrive sur les lieu, plusieurs personnes sont déjà blessées. Elles lui indiquent une direction, vers où l'individu se serait dirigé. Ils le décrivent comme animal, la bave aux lèvres.
+
+Effectivement, Nathan parvient à retrouver sa trace. C'est une femme, dont les haillons pendouillent, plein de sang. Elle regarde Nathan avec un air fou, les yeux injectés de sang, comme un chien enragé. Si elle est provoquée, elle se jette sur son assaillant. Elle est rapide, le contact de sa peau est froid et ses doigts sont tranchants. Mais de temps en temps, elle est prise de soubresauts, hurle de douleur et semble avoir une forme indistincte. Une fois éliminée, elle se liquéfie littéralement devant Nathan.
+
+Le cobaye a été libéré par Brats afin de tester les effets en conditions réelles.
+
+## Acte 3
+Un autre élémentaire rôde dans les bas-fonds, à la recherche du laboratoire. C'est un golem qui sillonne le quartier, sentant les pierres Nae non loin.
+
+> [!TIP]
+> Les PJs peuvent plus ou moins retrouver l'emplacement du laboratoire, en fonction des lieux des incidents. Ils y découvriront les cobayes, dont un avec un bras mécanique. Ils pourront aussi y trouver les médecins qui s'enfuieront et Brats, tentant de défendre "son oeuvre".
 
 # Concurrence
 ## Attaque du convoi
-Isabella est visitée par le responsable des réceptions à Précipice, Marco. Un convoi a été attaqué sur le chemin. Le charbon a été en partie volé ou dispersé. Et pire, les convoyeurs ont été blessés. Marco n'a pas l'air plus stressé que cela, car ce genre d'incident se produit, sinon régulièrement, mais en tout cas de temps en temps.
+Isabella est visitée par le responsable des réceptions à Précipice, Marco. Un convoi a été attaqué sur le chemin. Le charbon a été en partie volé ou dispersé. Et les convoyeurs ont été blessés. C'est le second incident en 2 semaines. Il ne s'est pas inquiété jusqu'ici et n'a pas jugé bon de prévenir Isabella (il semble un peu la prendre de haut et lui rétorque qu'elle s'intéresse peu aux affaires courantes), mais comme cette fois, il y a eu des blessés, il demande des bras pour surveiller les futurs convois.
 
 ## Éboulement
-Un éboulement se produit quelques jours plus tard. Isabella en est informé, mais déjà, des mineurs ont arrêté le travail.
+Un éboulement se produit quelques jours plus tard. Isabella en est informé, mais déjà, des mineurs ont arrêté le travail et les manutentionnaires commencent à freiner les cadences.
+Il y a eu plusieurs morts et la mine est arrêté pour plusieurs jours au moins.
 
-Ils font la grève aux entrepôts de l'entreprise. Ils sont menés par Simon, un contremaître qui veut avoir des compensations et des garanties sur la sécurité des travailleurs. En discutant avec lui, on comprend qu'il s'en prend à la mauvaise gestion d'Isabella.
+Si Isabella se rend aux entrepôts, une grève est en route (bizarrement, lancée très vite). Elle est menée par le même Marco, qui veut avoir des compensations et des garanties sur la sécurité des travailleurs à la mine aussi bien que dans les convois ou aux entrepôts. En discutant avec lui, on comprend qu'il s'en prend à la mauvaise gestion d'Isabella et à son manque de professionnalisme. Il est en réalité payé grassement par Béryl pour pourrir la situation. Celui-ci lui a promis de l'argent et un poste chez les Dampffeld s'il mettait la pagaille.
 
-Des Bougres ont rejoint les rangs des grévistes, inconnus au bataillon.
+Les grévistes sont étonnamment nombreux et si Isabella se renseignent, certains ne sont même pas employé par la compagnie minière.
+
+Les choses finissent par s'envenimer, puisque Marco devient de plus en plus vindicatif.
+- la maison des Rosssi peut être la cible de dégradations
+- les entrepôts sont occupés et vidés par des Bougres
