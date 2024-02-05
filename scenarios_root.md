@@ -1,7 +1,7 @@
 # Scénarios
 [Combats clandestins](Combats_clandestins)
 
-[Scénario 2](Scenario_2)
+[Inventeurs de folie](Inventeurs-de-folie)
 
 [PNJs connus](Scenarios_PNJs)
 
