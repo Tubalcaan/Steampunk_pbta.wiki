@@ -95,6 +95,7 @@ Isabella est visitée par le responsable des réceptions à Précipice, Marco. U
 Un éboulement se produit quelques jours plus tard. Isabella en est informé, mais déjà, des mineurs ont arrêté le travail et les manutentionnaires commencent à freiner les cadences.
 Il y a eu plusieurs morts et la mine est arrêté pour plusieurs jours au moins.
 
+## Grèves
 Si Isabella se rend aux entrepôts, une grève est en route (bizarrement, lancée très vite). Elle est menée par le même Marco, qui veut avoir des compensations et des garanties sur la sécurité des travailleurs à la mine aussi bien que dans les convois ou aux entrepôts. En discutant avec lui, on comprend qu'il s'en prend à la mauvaise gestion d'Isabella et à son manque de professionnalisme. Il est en réalité payé grassement par Béryl pour pourrir la situation. Celui-ci lui a promis de l'argent et un poste chez les Dampffeld s'il mettait la pagaille.
 
 Les grévistes sont étonnamment nombreux et si Isabella se renseignent, certains ne sont même pas employé par la compagnie minière.
