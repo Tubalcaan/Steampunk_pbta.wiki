@@ -5,10 +5,10 @@ Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal
 
 # Sommaire
 - [Trafic de gailletin](#trafic-de-gailletin)
-- [Le portail](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Scenario_2#le-portail)
-- [Uaxactun](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Scenario_2#uaxactun)
-- [Manipulations Nae](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Scenario_2#manipulations-nae)
-- [Concurrence](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Scenario_2#concurrence)
+- [Le portail](#le-portail)
+- [Uaxactun](#uaxactun)
+- [Manipulations Nae](#manipulations-nae)
+- [Concurrence](#concurrence)
 
 # La situation
 - Isabella possède les mines ainsi que le portail dans la mine 3
