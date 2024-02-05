@@ -20,6 +20,8 @@ Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal
 # Trafic de gailletin
 Le Sugarman gang, dirigé par Obediah Gunn, fournit un Inventeur nommé Pyrius Brats. Celui-ci a perdu sa famille dans un accident de gailletin il y a plusieurs années. Évidemment, l'incident est resté caché, car il risquait gros.
 
+> Pyrius est un homme sale et négligé, obsédé par son travail. Il ne mesure plus l'ampleur des dommages qu'il a produits ou qu'il pourrait produire. Si on l'empêche de travailler, il pourrait devenir violent, mais n'est en soi pas dangereux. Il a par contre quelques appareils Nae très utiles.
+
 Mais depuis ce moment, il cherche éperdument à retrouver ses proches. Devenu à moitié fou par le chagrin, il tente différentes expériences pour voyager dans le temps et l'espace, pour rejoindre ceux qu'il a perdus.
 
 Il habite au pied de la petite soeur, dans une vieille demeure abîmée. Il y vit seul et fait ses expériences au sous-sol.
