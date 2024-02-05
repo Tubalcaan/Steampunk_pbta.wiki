@@ -1,7 +1,5 @@
 # Steam World
 
-### ⚠️ [Penser à](Idees) (MC only)
-
 # Livre des joueurs
 ## Le jeu
 * [Histoire](Game)
