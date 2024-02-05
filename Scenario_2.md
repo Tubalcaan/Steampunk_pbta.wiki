@@ -4,7 +4,11 @@ Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal
 - The Sugarman gang, dirigé par Obediah Gunn
 
 # Sommaire
-[(#trafic-de-gailletin)[Trafic de gailletin]](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Scenario_2#trafic-de-gailletin)
+[Trafic de gailletin](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Scenario_2#trafic-de-gailletin)
+[Le portail](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Scenario_2#le-portail)
+[Uaxactun](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Scenario_2#uaxactun)
+[Manipulations Nae](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Scenario_2#manipulations-nae)
+[Concurrence](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Scenario_2#concurrence)
 
 # La situation
 - Isabella possède les mines ainsi que le portail dans la mine 3
