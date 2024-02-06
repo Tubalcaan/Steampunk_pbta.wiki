@@ -56,7 +56,7 @@ La ville la plus proche à la sortie de la grotte s'appelle Uaxactun. Les tixal 
 Les PJs ont besoin d'un laissez-passer pour pouvoir voyager dans le royaume.
 
 ## Géographie
-La ville est située en plaine. Elle est entourée de champs de maïs, haricots et courges. On distingue un peu plus loin de nombreuses petites maisons. Plus au centre se trouvent les maisons des plus riches, une petite pyramide à étages, peinte en rouge vif, ainsi que le petit palais du chef. Il est conseillé par 2 prêtres.
+La ville est située en plaine. Elle est entourée de champs de maïs, haricots et courges, ainsi que de fermes d'élevage. On distingue un peu plus loin de nombreuses petites maisons. Plus au centre se trouvent les maisons des plus riches, une petite pyramide à étages, peinte en rouge vif, ainsi que le petit palais du chef. Il est conseillé par 2 prêtres.
 
 ## Population
 La ville est relativement grande, avec une majorité de paysans. Aucune personne de basse condition ne comprend la langue des PJs. Seuls les prêtres sont capables de s'exprimer à peu près correctement et traduisent au chef. Le chef est gardé par des soldats, qui gardent aussi les alentours de la ville.
@@ -68,6 +68,24 @@ A moins qu'ils aient réussi à avoir un laissez-passer, les PJs ne seront pas b
 Les prêtres viendront les voir après plusieurs heures et tenteront de savoir ce qu'ils font là. Techniquement, Hunahpu et Chal ne veulent pas avoir des problèmes avec des gens de Perpiris. Ils profitent du commerce et n'iront pas jusqu'à les blesser. Mais ils leur mettront la pression afin d'obtenir tout ce qu'ils peuvent.
 
 Chal saura se montrer un fin négociateur. Il souhaite des denrées rares et des produits de Précipice.
+
+> **Hunahpu**  
+> _Accueillant, intéressé_  
+> Épée jaguar(1D6+1, moy(2, 3D6)), 9 PV, 0 Armure
+> - Donner des ordres
+
+> **Chal**  
+> _Malin, subtil_  
+> Dague(1D6), 9 PV, 0 Armure
+> - Trouver les points faibles
+> - Faveur mineure de Tuumax, l'esprit des cauchemars
+
+> **Kukan**  
+> _Curieux, ouvert_  
+> Dague(1D6), 10 PV, 0 Armure
+> - Échapper à la vigilance de son père
+> - Faveur mineure de Cuchumaquic, l'esprit des animaux à corne
+
 
 # Manipulations Nae
 Die Familie a installé un atelier clandestin, qui regroupe 2 médecins Bougres (Cray et Pio), mais aussi un Inventeur, Pyrius Brats. Il est la 
