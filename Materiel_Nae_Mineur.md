@@ -61,7 +61,7 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | :--- | :--- | :--- | --- | --- |
 | Moteur Nae | 🔴 | multiplie l'énergie dégagée par le charbon pour plus de puissance et moins de consommation | 5 | +1 |
 | Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent, motorisé | 5 | +1 |
-| Sac sans fond | ⚫ | quand tu as besoin d’un objet, lance DES. Sur 10+, tu as un objet utile. Sur 7-9, tu as quelque chose (objet ou vivant) d'autre | 3 | +2 |
+| Sac à merveilles | ⚫ | quand tu as besoin d’un objet, lance DES. Sur 10+, tu as un objet utile. Sur 7-9, tu as quelque chose (objet ou vivant) d'autre | 3 | +2 |
 | Longiverbe | ⚪ | 2 boîtiers qui permettent de discuter à 2 personnes jusqu'à 500 mètres de distance en terrain dégagé | 5 | +2 |
 | Gants d'escalade | 🟢 | +2 pour grimper | 5 | +2 |
 | Invisibiliseur | ⚪ | Rend son utilisateur invisible en intérieur, 1 fois par jour | 4 | +1 |
