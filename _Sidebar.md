@@ -10,6 +10,10 @@
 * [PNJ instantanés](PNJ_instant)
 * [Idées](idees_MC)
 * [Scenarios](scenarios_root)
+  * [Combats clandestins](Combats_clandestins)
+  * [Inventeurs de folie](Inventeurs-de-folie)
+  * [PNJs connus](Scenarios_PNJs)
+
 
 ***
 
