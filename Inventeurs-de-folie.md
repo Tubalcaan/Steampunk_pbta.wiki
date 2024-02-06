@@ -26,7 +26,7 @@ Il habite au pied de la petite soeur, dans une vieille demeure abîmée. Il y vi
 
 > [!NOTE]
 > Pyrius est un homme sale et négligé, obsédé par son travail. Il ne mesure plus l'ampleur des dommages qu'il a produits ou qu'il pourrait produire. Si on l'empêche de travailler, il pourrait devenir violent, mais n'est en soi pas dangereux. Il a par contre quelques appareils Nae très utiles.  
-> Pyrius a lui aussi été victime de sa propre expérience. Il a été dédoublé et sa version plus jeune, qui n'a pas de famille, s'est retrouvée projetée dans le quartier Bougre, avec des souvenirs flous. Il a été récupéré par Die Familie, qui profite de ses services.
+> Pyrius a lui aussi été victime de sa propre expérience. Il a été dédoublé et sa version plus jeune, qui n'a pas de famille, s'est retrouvée projetée dans le quartier Bougre, avec des souvenirs flous. Il a été récupéré par Die Familie, qui profite de [ses services](#manipulations-nae).
 
 > [!TIP]
 > Un des PJs peut être la victime d'une des expériences de Pyrius. Il peut se retrouver avec un objet/animal incongru chez lui, être transporté ailleurs, avoir des impressions de déjà vu, être affublé de malchance, etc.
