@@ -15,7 +15,6 @@
 ## Le jeu
 * [Histoire](Game)
 * [Système](System)
-* [Ailleurs](Ailleurs)
 
 ## Personnages
 * [Création de personnages](Character_Creation)
