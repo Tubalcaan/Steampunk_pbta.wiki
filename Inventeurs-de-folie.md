@@ -32,6 +32,12 @@ Il habite au pied de la petite soeur, dans une vieille demeure abîmée. Il y vi
 > [!TIP]
 > Un des PJs peut être la victime d'une des expériences de Pyrius. Il peut se retrouver avec un objet/animal incongru chez lui, être transporté ailleurs, avoir des impressions de déjà vu, être affublé de malchance, etc.
 
+> Pyrius Brats (vieux)  
+> _Fou de chagrin_  
+> Poings(1D6-2), 7 PV, 0 Armure
+> - Avoir un objet Nae utile
+> - Continuer coûte que coûte
+
 # Le portail
 Du côté tixal, la grotte mène sur une grande plaine.
 Elle cache cependant des secrets. Si on inspecte, on trouve des traces noires qui "sortent" d'un mur, proche du sol. Les traces semblent passer à travers une paroi.
@@ -89,6 +95,12 @@ Un autre élémentaire rôde dans les bas-fonds, à la recherche du laboratoire.
 > Poing de roche(1D6+5), 12 PV, 3 Armure
 > - Chercher les pierres Nae
 > - Écarter les obstacles
+
+> Pyrius Brats (jeune)  
+> _Savant fou_  
+> Poings(1D6), 9 PV, 0 Armure
+> - Balancer un truc dangereux
+> - S'enfuir
 
 > [!TIP]
 > Les PJs peuvent plus ou moins retrouver l'emplacement du laboratoire, en fonction des lieux des incidents. Ils y découvriront les cobayes, dont un avec un bras mécanique. Ils pourront aussi y trouver les médecins qui s'enfuieront et Brats, tentant de défendre "son oeuvre".
