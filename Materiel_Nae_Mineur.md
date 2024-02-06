@@ -10,7 +10,7 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 
 ## Armes
 ### Mêlée
-| Objet | Pierre Nae | Effet | Fiabilité | Prix |
+| Objet | Nae | Effet | Fiabilité | Prix |
 | :--- | :--- | :--- | --- | --- |
 | Rapière auto équilibrée | 🔵 | +1 pour _Sortir la lame_ | 4 | +1 |
 | Epée densifiée | 🟢 | +1d4 dommages | 4 | +0 |
@@ -20,7 +20,7 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 | Hache miroir | ⚫ | lance tes dommages 2 fois et prends le meilleur | 2 | +1 |
 
 ### Distance
-| Objet | Pierre Nae | Effet | Fiabilité | Prix |
+| Objet | Nae | Effet | Fiabilité | Prix |
 | :--- | :--- | :--- | --- | --- |
 | Dague de lancer boomerang | 🔵 | la dague revient par le même chemin qu'elle a été envoyée | 3 | +0 |
 | Arc hurleur | ⚪ | dérange tous ceux qui sont à quelques mètres du passage de la flèche | 4 | +1 |
@@ -31,7 +31,7 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 ## Armes à feu
 Rappel : les armes à feu Nae ont toutes le marqueur Rare
 
-| Objet | Pierre Nae | Effet | Fiabilité | Prix |
+| Objet | Nae | Effet | Fiabilité | Prix |
 | :--- | :--- | :--- | --- | --- |
 | Pistolet rétrécisseur | 🟢 | la cible matérielle garde son poids mais est 2 fois plus petite | 3 | +1 |
 | Pistolet ondeur | ⚪ | la cible matériel émet des ondes très bruyantes, d'une puissance relative à sa taille et à sa masse | 4 | +1 |
@@ -39,7 +39,7 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Fusil véloce | ⚫ | envoie une balle à très grande vitesse, dommages +1d6 | 3 | +2 |
 
 ## Armures
-| Objet | Pierre Nae | Effet | Fiabilité | Prix |
+| Objet | Nae | Effet | Fiabilité | Prix |
 | :--- | :--- | :--- | --- | --- |
 | Bouclier magnétique | 🟢 | +1 armure contre les armes métalliques | 3 | +1 |
 | Bouclier sinusoïdal | 🟢 | 1-3 sur 1d6 que l'adversaire perde son arme | 3 | +1 |
@@ -49,7 +49,7 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Mailles mouvantes | ⚫ | s'adapte à n'importe quelle morphologie | 3 | +0 |
 
 ## Véhicule
-| Objet | Pierre Nae | Effet | Fiabilité | Prix |
+| Objet | Nae | Effet | Fiabilité | Prix |
 | :--- | :--- | :--- | --- | --- |
 | Léviathan | 🔵 | dirigeable de frêt rapide comme un dirigeable classique, motorisé | 4 | +5 |
 | Zéphyr | 🔵 | dirigeable classique plus rapide et moins consommateur de charbon, motorisé | 5 | +5 |
@@ -57,7 +57,7 @@ Rappel : les armes à feu Nae ont toutes le marqueur Rare
 | Précipice Express | 🔴 | équipé d'un moteur Nae, motorisé | 5 | +6 |
 
 ## Objets et outils communs
-| Objet | Pierre Nae | Effet | Fiabilité | Prix |
+| Objet | Nae | Effet | Fiabilité | Prix |
 | :--- | :--- | :--- | --- | --- |
 | Moteur Nae | 🔴 | multiplie l'énergie dégagée par le charbon pour plus de puissance et moins de consommation | 5 | +1 |
 | Glaciateur | 🔴 | avec une certaine quantité d'eau, elle est transformée en blocs de glace, lent, motorisé | 5 | +1 |
