@@ -32,7 +32,7 @@ Il habite au pied de la petite soeur, dans une vieille demeure abîmée. Il y vi
 > [!TIP]
 > Un des PJs peut être la victime d'une des expériences de Pyrius. Il peut se retrouver avec un objet/animal incongru chez lui, être transporté ailleurs, avoir des impressions de déjà vu, être affublé de malchance, etc.
 
-> Pyrius Brats (vieux)  
+> **Pyrius Brats (vieux)**  
 > _Fou de chagrin_  
 > Poings(1D6-2), 7 PV, 0 Armure
 > - Avoir un objet Nae utile
@@ -90,13 +90,13 @@ Le cobaye a été libéré par Brats afin de tester les effets en conditions ré
 ## Acte 3
 Un autre élémentaire rôde dans les bas-fonds, à la recherche du laboratoire. C'est un Golem de terre qui sillonne le quartier, sentant les pierres Nae non loin.
 
-> Golem de terre  
+> **Golem de terre**  
 > _Costaud, Grand_  
 > Poing de roche(1D6+5), 12 PV, 3 Armure
 > - Chercher les pierres Nae
 > - Écarter les obstacles
 
-> Pyrius Brats (jeune)  
+> **Pyrius Brats (jeune)**  
 > _Savant fou_  
 > Poings(1D6), 9 PV, 0 Armure
 > - Balancer un truc dangereux
@@ -122,13 +122,13 @@ Les choses finissent par s'envenimer, puisque Marco devient de plus en plus vind
 - la maison des Rossi peut être la cible de dégradations
 - les entrepôts sont occupés et vidés par des Bougres
 
-> Marco  
+> **Marco**  
 > _Grande gueule_  
 > Dague(1D6-1), 9 PV, 0 Armure
 > - Discréditer Isabella
 > - Mener les grévistes
 
-> Casseur type  
+> **Casseur type**  
 > _Violent_  
 > Petite massue(1D6), 10 PV, 1 Armure
 > - Se faire une arme avec n'importe quoi
