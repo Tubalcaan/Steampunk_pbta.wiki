@@ -1,7 +1,7 @@
-> Lieu : Précipice / Mines  
-Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal  
-- Die Familie, dirigée par Jehtro Engelbach  
-- The Sugarman gang, dirigé par Obediah Gunn
+> **Lieu** : Précipice / Mines  
+**Avancée globale** : Mafia, élémentaires, Ordre Infini, Tixal  
+Die Familie, dirigée par Jehtro Engelbach  
+The Sugarman gang, dirigé par Obediah Gunn
 
 # Sommaire
 - [Trafic de gailletin](#trafic-de-gailletin)
@@ -20,12 +20,13 @@ Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal
 # Trafic de gailletin
 Le Sugarman gang, dirigé par Obediah Gunn, fournit un Inventeur nommé Pyrius Brats. Celui-ci a perdu sa famille dans un accident de gailletin il y a plusieurs années. Évidemment, l'incident est resté caché, car il risquait gros.
 
-> Pyrius est un homme sale et négligé, obsédé par son travail. Il ne mesure plus l'ampleur des dommages qu'il a produits ou qu'il pourrait produire. Si on l'empêche de travailler, il pourrait devenir violent, mais n'est en soi pas dangereux. Il a par contre quelques appareils Nae très utiles.  
-> Pyrius a lui aussi été victime de sa propre expérience. Il a été dédoublé et sa version plus jeune, qui n'a pas de famille, s'est retrouvée projetée dans le quartier Bougre, avec des souvenirs flous. Il a été récupéré par Die Familie, qui profite de ses services.
-
 Mais depuis ce moment, il cherche éperdument à retrouver ses proches. Devenu à moitié fou par le chagrin, il tente différentes expériences pour voyager dans le temps et l'espace, pour rejoindre ceux qu'il a perdus.
 
 Il habite au pied de la petite soeur, dans une vieille demeure abîmée. Il y vit seul et fait ses expériences au sous-sol.
+
+> [!NOTE]
+> Pyrius est un homme sale et négligé, obsédé par son travail. Il ne mesure plus l'ampleur des dommages qu'il a produits ou qu'il pourrait produire. Si on l'empêche de travailler, il pourrait devenir violent, mais n'est en soi pas dangereux. Il a par contre quelques appareils Nae très utiles.  
+> Pyrius a lui aussi été victime de sa propre expérience. Il a été dédoublé et sa version plus jeune, qui n'a pas de famille, s'est retrouvée projetée dans le quartier Bougre, avec des souvenirs flous. Il a été récupéré par Die Familie, qui profite de ses services.
 
 > [!TIP]
 > Un des PJs peut être la victime d'une des expériences de Pyrius. Il peut se retrouver avec un objet/animal incongru chez lui, être transporté ailleurs, avoir des impressions de déjà vu, être affublé de malchance, etc.
