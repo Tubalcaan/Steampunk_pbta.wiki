@@ -1,4 +1,4 @@
-Exemples de noms de famille
+# Noms de famille Noble
 | FR | EN | DE | IT |
 | :--- | :--- | :---  | :---  |
 | Valoisard | Aetherby | Dampfstein | Soffiatore |
@@ -7,9 +7,8 @@ Exemples de noms de famille
 | Voltigeux | Ironclad | Kesselhaus | Caldarota |
 | Escarpieux | Brassley | Rosthammer | Cogliero |
 
-Exemples de prénoms de famille
-
-| Prénoms Nobles | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+# Prénoms Nobles
+| | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :---  | :---  | :--- | :--- | :---  | :---  | :---  | :---  | :---  |
 | FR ♂ | Augustin | Théophile | Anatole | Gaston | Jules | Gaspard | Cyprien | Léopold | Adrien | Félix |
 | EN ♂ | Edgar | Alfred | Cedric | Oswald | Leofric | Godfrey | Athelstan | Eadric | Beowulf | Wulfric |
@@ -20,7 +19,8 @@ Exemples de prénoms de famille
 | DE ♀ | Adelheid | Brunhilde | Gertrud | Hildegard | Gisela | Mathilde | Walburga | Kunigunde | Agatha | Mechthild |
 | IT ♀ | Isabella | Bianca | Caterina | Antonia | Giovanna | Lucrezia | Beatrice | Margherita | Vittoria | Eleonora |
 
-| Prénoms Bougres | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+# Prénoms Bougres
+| | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :---  | :---  | :--- | :--- | :---  | :---  | :---  | :---  | :---  |
 | FR ♂ | Gaspard | Mathurin | Jacquet | Pernelle | Guillaume | Hugues | Michelot | Colin | Renard | Robin |
 | EN ♂ | Alfie | Archie | Bertie | Freddie | Jimmy | Tommy | Charlie | Teddy | Reggie | Willie |
@@ -31,7 +31,7 @@ Exemples de prénoms de famille
 | DE ♀ | Liesel | Gretchen | Ilse | Trudel | Hannelore | Ursula | Anneliese | Waltraud | Gisela | Ingrid |
 | IT ♀ | Pina | Assunta | Concetta | Gilda | Graziella | Nerina | Palmira | Carmela | Nunzia | Vittorina |
 
-
+# PNJs instantanés
 | Numéro | Buts | Moyens | Traits |
 | :--- | :--- | :---  | :---  |
 | 1 | Se venger | Connexions criminelles | Phobique |
