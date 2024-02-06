@@ -20,14 +20,12 @@ Avancée globale : Mafia, élémentaires, Ordre Infini, Tixal
 # Trafic de gailletin
 Le Sugarman gang, dirigé par Obediah Gunn, fournit un Inventeur nommé Pyrius Brats. Celui-ci a perdu sa famille dans un accident de gailletin il y a plusieurs années. Évidemment, l'incident est resté caché, car il risquait gros.
 
-> Pyrius est un homme sale et négligé, obsédé par son travail. Il ne mesure plus l'ampleur des dommages qu'il a produits ou qu'il pourrait produire. Si on l'empêche de travailler, il pourrait devenir violent, mais n'est en soi pas dangereux. Il a par contre quelques appareils Nae très utiles.
+> Pyrius est un homme sale et négligé, obsédé par son travail. Il ne mesure plus l'ampleur des dommages qu'il a produits ou qu'il pourrait produire. Si on l'empêche de travailler, il pourrait devenir violent, mais n'est en soi pas dangereux. Il a par contre quelques appareils Nae très utiles.  
+> Pyrius a lui aussi été victime de sa propre expérience. Il a été dédoublé et sa version plus jeune, qui n'a pas de famille, s'est retrouvée projetée dans le quartier Bougre, avec des souvenirs flous. Il a été récupéré par Die Familie, qui profite de ses services.
 
 Mais depuis ce moment, il cherche éperdument à retrouver ses proches. Devenu à moitié fou par le chagrin, il tente différentes expériences pour voyager dans le temps et l'espace, pour rejoindre ceux qu'il a perdus.
 
 Il habite au pied de la petite soeur, dans une vieille demeure abîmée. Il y vit seul et fait ses expériences au sous-sol.
-
-> [!NOTE]
-> Pyrius a lui aussi été victime de sa propre expérience. Il a été dédoublé et sa version plus jeune, qui n'a pas de famille, s'est retrouvée projetée dans le quartier Bougre, avec des souvenirs flous. Il a été récupéré par Die Familie, qui profite de ses services.
 
 > [!TIP]
 > Un des PJs peut être la victime d'une des expériences de Pyrius. Il peut se retrouver avec un objet/animal incongru chez lui, être transporté ailleurs, avoir des impressions de déjà vu, être affublé de malchance, etc.
@@ -94,6 +92,8 @@ version jeune de Brats, embauché par Die Familie.
 Le laboratoire a pour but d'étudier le mélange des pierres Nae avec des humains. Les pierres Nae n'ont pas d'effet direct, mais les chercheurs tentent des choses et créent des monstres à partir de leurs cobayes.  
 Le laboratoire contient plusieurs cages, dont les prisonniers sont mutilés, déformés et à moitié fou.
 
+Les PJs peuvent plus ou moins retrouver l'emplacement du laboratoire, en fonction des lieux des incidents. Ils y découvriront les cobayes, dont un avec un bras mécanique. Ils pourront aussi y trouver les médecins qui s'enfuieront et Brats, tentant de défendre "son oeuvre".
+
 ## Acte 1
 Alors que Seth vaque à ses occupations pendant la nuit (ramasser un peu d'argent à un commerçant pour le compte du gang), il entend crier à l'aide. Il voit alors un homme débouler dans la ruelle, poursuivi par une sorte de petite tornade, qui fait voler les objets sur son passage. On pourrait croire qu'elle a des yeux et qu'elle rampe sur des pattes. Si l'on reste dans les parages, on risque d'être percuté par des objets volants. L'homme se fait alors prendre par la tornade, est emporté en l'air et retombe quelques mètres plus bas, le cou brisé. La tempête se tourne alors vers Seth.  
 L'élémentaire cherchait le laboratoire de Brats, mais finit par disparaître.
@@ -119,9 +119,6 @@ Un autre élémentaire rôde dans les bas-fonds, à la recherche du laboratoire.
 > Poings(1D6), 9 PV, 0 Armure
 > - Balancer un truc dangereux
 > - S'enfuir
-
-> [!TIP]
-> Les PJs peuvent plus ou moins retrouver l'emplacement du laboratoire, en fonction des lieux des incidents. Ils y découvriront les cobayes, dont un avec un bras mécanique. Ils pourront aussi y trouver les médecins qui s'enfuieront et Brats, tentant de défendre "son oeuvre".
 
 # Concurrence
 ## Attaque du convoi
