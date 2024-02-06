@@ -15,7 +15,6 @@
 ## Le jeu
 * [Histoire](Game)
 * [Système](System)
-* [La société](Societe)
 * [Ailleurs](Ailleurs)
 
 ## Personnages
