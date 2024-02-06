@@ -9,7 +9,7 @@ Exemples de noms de famille
 
 Exemples de prénoms de famille
 
-| Prénoms Nobles | | | | | | | | | | |
+| Prénoms Nobles | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :---  | :---  | :--- | :--- | :---  | :---  | :---  | :---  | :---  |
 | FR masculin | Augustin | Théophile | Anatole | Gaston | Jules | Gaspard | Cyprien | Léopold | Adrien | Félix |
 | FR féminin | Éléonore | Adèle | Rosalie | Hortense | Clémence | Apolline | Émilie | Constance | Sidonie | Marguerite |
@@ -20,7 +20,7 @@ Exemples de prénoms de famille
 | IT masculin | Alessandro | Francesco | Lorenzo | Giovanni | Piero | Giuseppe | Vincenzo | Matteo | Leonardo | Filippo |
 | IT féminin | Isabella | Bianca | Caterina | Antonia | Giovanna | Lucrezia | Beatrice | Margherita | Vittoria | Eleonora |
 
-| Prénoms Bougres | | | | | | | | | | |
+| Prénoms Bougres | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :---  | :---  | :--- | :--- | :---  | :---  | :---  | :---  | :---  |
 | FR masculin | Gaspard | Mathurin | Jacquet | Pernelle | Guillaume | Hugues | Michelot | Colin | Renard | Robin |
 | FR féminin | Margot | Colette | Perrine | Jeannette | Colombe | Nanette | Lisette | Martinette | Gervaise | Isabeau |
