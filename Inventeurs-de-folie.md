@@ -82,7 +82,13 @@ Effectivement, Nathan parvient à retrouver sa trace. C'est une femme, dont les 
 Le cobaye a été libéré par Brats afin de tester les effets en conditions réelles.
 
 ## Acte 3
-Un autre élémentaire rôde dans les bas-fonds, à la recherche du laboratoire. C'est un golem qui sillonne le quartier, sentant les pierres Nae non loin.
+Un autre élémentaire rôde dans les bas-fonds, à la recherche du laboratoire. C'est un Golem de terre qui sillonne le quartier, sentant les pierres Nae non loin.
+
+> Golem de terre  
+> _Costaud, Grand_  
+> Poing de roche(1D6+5), 12 PV, 3 Armure
+> - Chercher les pierres Nae
+> - Écarter les obstacles
 
 > [!TIP]
 > Les PJs peuvent plus ou moins retrouver l'emplacement du laboratoire, en fonction des lieux des incidents. Ils y découvriront les cobayes, dont un avec un bras mécanique. Ils pourront aussi y trouver les médecins qui s'enfuieront et Brats, tentant de défendre "son oeuvre".
@@ -98,8 +104,20 @@ Il y a eu plusieurs morts et la mine est arrêté pour plusieurs jours au moins.
 ## Grèves
 Si Isabella se rend aux entrepôts, une grève est en route (bizarrement, lancée très vite). Elle est menée par le même Marco, qui veut avoir des compensations et des garanties sur la sécurité des travailleurs à la mine aussi bien que dans les convois ou aux entrepôts. En discutant avec lui, on comprend qu'il s'en prend à la mauvaise gestion d'Isabella et à son manque de professionnalisme. Il est en réalité payé grassement par Béryl pour pourrir la situation. Celui-ci lui a promis de l'argent et un poste chez les Dampffeld s'il mettait la pagaille.
 
-Les grévistes sont étonnamment nombreux et si Isabella se renseignent, certains ne sont même pas employé par la compagnie minière.
+Les grévistes sont étonnamment nombreux et si Isabella se renseignent, certains ne sont même pas employés par la compagnie minière. Des casseurs se sont infiltrés. Tant que ce n'est pas nécessaire, ils n'agiront pas, mais si l'occasion se présente, ils feront usage de violence.
 
 Les choses finissent par s'envenimer, puisque Marco devient de plus en plus vindicatif.
-- la maison des Rosssi peut être la cible de dégradations
+- la maison des Rossi peut être la cible de dégradations
 - les entrepôts sont occupés et vidés par des Bougres
+
+> Marco  
+> _Grande gueule_  
+> Dague(1D6-1), 9 PV, 0 Armure
+> - Discréditer Isabella
+> - Mener les grévistes
+
+> Casseur type  
+> _Violent_  
+> Petite massue(1D6), 10 PV, 1 Armure
+> - Se faire une arme avec n'importe quoi
+
