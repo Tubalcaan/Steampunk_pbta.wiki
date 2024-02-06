@@ -4,11 +4,11 @@ Die Familie, dirigée par Jehtro Engelbach
 The Sugarman gang, dirigé par Obediah Gunn
 
 # Sommaire
-- [Trafic de gailletin](#trafic-de-gailletin)
-- [Le portail](#le-portail)
-- [Uaxactun](#uaxactun)
-- [Manipulations Nae](#manipulations-nae)
-- [Concurrence](#concurrence)
+[Trafic de gailletin](#trafic-de-gailletin)  
+[Le portail](#le-portail)  
+[Uaxactun](#uaxactun)  
+[Manipulations Nae](#manipulations-nae)  
+[Concurrence](#concurrence)
 
 # La situation
 - Isabella possède les mines ainsi que le portail dans la mine 3
