@@ -30,11 +30,16 @@ Il habite au pied de la petite soeur, dans une vieille demeure abîmée. Il y vi
 > [!TIP]
 > Un des PJs peut être la victime d'une des expériences de Pyrius. Il peut se retrouver avec un objet/animal incongru chez lui, être transporté ailleurs, avoir des impressions de déjà vu, être affublé de malchance, etc.
 
-> **Pyrius Brats (vieux)**  
+<details>
+<summary>Pyrius Brats (vieux)</summary>
+
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/brats.png" height="400"/>
+
 > _Fou de chagrin_  
 > Poings(1D6-2), 7 PV, 0 Armure
 > - Avoir un objet Nae utile
 > - Continuer coûte que coûte
+</details>
 
 # Le portail
 Du côté tixal, la grotte mène sur une grande plaine.
@@ -67,23 +72,37 @@ Les prêtres viendront les voir après plusieurs heures et tenteront de savoir c
 
 Chal saura se montrer un fin négociateur. Il souhaite des denrées rares et des produits de Précipice.
 
-> **Hunahpu**  
+<details>
+<summary>Hunahpu</summary>
+
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/hunahpu.png" height="400"/>
+
 > _Accueillant, intéressé_  
 > Épée jaguar(1D6+1, moy(2, 3D6)), 9 PV, 0 Armure
 > - Donner des ordres
+</details>
 
-> **Chal**  
+<details>
+<summary>Chal</summary>
+
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/chal.jpg" height="400"/>
+
 > _Malin, subtil_  
 > Dague(1D6), 9 PV, 0 Armure
 > - Trouver les points faibles
 > - Faveur mineure de Tuumax, l'esprit des cauchemars
+</details>
 
-> **Kukan**  
+<details>
+<summary>Kukan</summary>
+
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/kukan.jpg" height="400"/>
+
 > _Curieux, ouvert_  
 > Dague(1D6), 10 PV, 0 Armure
 > - Échapper à la vigilance de son père
 > - Faveur mineure de Cuchumaquic, l'esprit des animaux à corne
-
+</details>
 
 # Manipulations Nae
 Die Familie a installé un atelier clandestin, qui regroupe 2 médecins Bougres (Cray et Pio), mais aussi un Inventeur, Pyrius Brats. Il est la 
@@ -98,15 +117,35 @@ Les PJs peuvent plus ou moins retrouver l'emplacement du laboratoire, en fonctio
 Alors que Seth vaque à ses occupations pendant la nuit (ramasser un peu d'argent à un commerçant pour le compte du gang), il entend crier à l'aide. Il voit alors un homme débouler dans la ruelle, poursuivi par une sorte de petite tornade, qui fait voler les objets sur son passage. On pourrait croire qu'elle a des yeux et qu'elle rampe sur des pattes. Si l'on reste dans les parages, on risque d'être percuté par des objets volants. L'homme se fait alors prendre par la tornade, est emporté en l'air et retombe quelques mètres plus bas, le cou brisé. La tempête se tourne alors vers Seth.  
 L'élémentaire cherchait le laboratoire de Brats, mais finit par disparaître.
 
+<details>
+<summary>Tornade suiveuse</summary>
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/air_elemental.png" height="400"/>
+</details>
+
 ## Acte 2
 Pendant une nuit de garde, on alerte Nathan que des gens sont attaqués dans la rue. Alors qu'il arrive sur les lieu, plusieurs personnes sont déjà blessées. Elles lui indiquent une direction, vers où l'individu se serait dirigé. Ils le décrivent comme animal, la bave aux lèvres.
 
-Effectivement, Nathan parvient à retrouver sa trace. C'est une femme, dont les haillons pendouillent, plein de sang. Elle regarde Nathan avec un air fou, les yeux injectés de sang, comme un chien enragé. Si elle est provoquée, elle se jette sur son assaillant. Elle est rapide, le contact de sa peau est froid et ses doigts sont tranchants. Mais de temps en temps, elle est prise de soubresauts, hurle de douleur et semble avoir une forme indistincte. Une fois éliminée, elle se liquéfie littéralement devant Nathan.
+Effectivement, Nathan parvient à retrouver sa trace. C'est une femme, dont les haillons pendouillent, plein de sang. Elle regarde Nathan avec un air fou, les yeux rouges, comme un chien enragé. Si elle est provoquée, des flammes dansent sur elle, et elle se jette sur son assaillant. Elle est rapide, le contact de sa peau est brûlant et ses doigts sont tranchants. Mais de temps en temps, elle est prise de soubresauts, hurle de douleur et semble avoir une forme indistincte, comme la flamme d'une cheminée. Une fois éliminée, elle se consume littéralement devant Nathan. Son nom est Pearl, elle a disparu il y a quelques jours, dans l'indifférence totale. Et ce n'est pas la seule...
 
 Le cobaye a été libéré par Brats afin de tester les effets en conditions réelles.
 
+<details>
+<summary>Pearl</summary>
+
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/pearl.png" height="400"/>
+
+> _Folle de douleur et de rage_  
+> Peau brûlante(1D6-1 + 1D4 feu), 10 PV, 0 Armure
+> - Foncer sur son ennemi
+> - Décontenancer
+</details>
+
 ## Acte 3
 Un autre élémentaire rôde dans les bas-fonds, à la recherche du laboratoire. C'est un Golem de terre qui sillonne le quartier, sentant les pierres Nae non loin.
+
+<details>
+<summary>Golem de terre</summary>
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/earth_golem.png" height="400"/>
 
 > **Golem de terre**  
 > _Costaud, Grand_  
@@ -114,11 +153,17 @@ Un autre élémentaire rôde dans les bas-fonds, à la recherche du laboratoire.
 > - Chercher les pierres Nae
 > - Écarter les obstacles
 
-> **Pyrius Brats (jeune)**  
+</details>
+
+<details>
+<summary>Pyrius Brats (jeune)</summary>
+
 > _Savant fou_  
 > Poings(1D6), 9 PV, 0 Armure
 > - Balancer un truc dangereux
 > - S'enfuir
+
+</details>
 
 # Concurrence
 ## Attaque du convoi
@@ -137,14 +182,22 @@ Les choses finissent par s'envenimer, puisque Marco devient de plus en plus vind
 - la maison des Rossi peut être la cible de dégradations
 - les entrepôts sont occupés et vidés par des Bougres
 
-> **Marco**  
+<details>
+<summary>Marco</summary>
+
 > _Grande gueule_  
 > Dague(1D6-1), 9 PV, 0 Armure
 > - Discréditer Isabella
 > - Mener les grévistes
 
-> **Casseur type**  
+</details>
+
+<details>
+<summary>Casseur</summary>
+
 > _Violent_  
 > Petite massue(1D6), 10 PV, 1 Armure
 > - Se faire une arme avec n'importe quoi
+
+</details>
 
