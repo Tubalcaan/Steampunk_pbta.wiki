@@ -16,7 +16,6 @@
 * [Histoire](Game)
 * [Système](System)
 * [La société](Societe)
-* [Précipice](Precipice)
 * [Ailleurs](Ailleurs)
 
 ## Personnages
