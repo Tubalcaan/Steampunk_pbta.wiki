@@ -20,8 +20,9 @@ Cependant, dans un contexte tendu avec les pilotes, ceux-ci décident d'arrêter
 La répression est dure, sur demande de la famille Valori, et le conflit monte jusqu'aux familles Aldridge et Neumann.
 
 ## Masques
-Un policier blessé en pleine nuit, sauvagement. Il témoigne d'une créature humanoïde déformée.  
-Des gamins ont trouvé par hasard une cache avec des masques à l'intérieur.
+Des gamins ont trouvé par hasard en forêt un coffre contenant plusieurs masques, qui sont des reliques magiques.  
+Grâce aux différents pouvoirs qui leurs sont conférés, ils défient la loi et les Gardiens, sans jamais se faire prendre.  
+Depuis 2 ou 3 semaines, la rumeur court qu'un nouveau gang est à Précipice et que ses membres ont des pouvoirs magiques.
 
 # Sommaire
 [Contexte 1](#contexte-1)  
