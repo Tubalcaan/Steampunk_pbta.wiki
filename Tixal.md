@@ -83,3 +83,10 @@ Certains prêtres sont capables, via des prières, d'en appeler aux esprits et d
 - Xiquiripat - esprit du sang
 
 Patan, Ahal On, Chamia Bac, Chamia Holom, Ahal Mez, Ahal Tocob, Quic, Quic Xic, Quic Rixcac
+
+## Pol Vuh
+Le Pol Vuh est l'équivalent de l'enfer pour le peuple tixal. Les gens ne vont au mieux que sur les rivages et pêchent aux abords des plages. Personne ne s'aventure vraiment à l'intérieur de ce lac gigantesque.
+
+Au centre, il y a une île, qui permet d'accéder jusqu'aux enfers. Elle est peuplée de créatures étranges (élémentaires ?).
+
+S'y trouve la [Mère Pyrique](scenarios_root#les-mères)
