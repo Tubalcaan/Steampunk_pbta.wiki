@@ -19,7 +19,7 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 
 | Membre | Description |
 | :--- | :--- |
-| Isabell Valori | Dirigeante de la très puissante famille Valori. Grande soeur de Absolom Valori. Les Valori se sont taillés la part du lion grâce à des accords secrets, des trahisons, des assassinats |
+| Isabell Valori | Dirigeante de la très controversée famille Valori. Grande soeur de Absolom Valori. Les Valori se sont taillés la part du lion grâce à des accords secrets, des trahisons, des assassinats |
 | Olenna Pankhurst | Doyenne, fine politicienne, dirigeante de l'ancestrale famille Pankhurst, ancienne aristocratie, qui possède une grande partie des terres de Précipice (mamie Tyrrell) |
 | Eudora Price | Directrice de l'académie technologique, qui n'invente plus rien depuis longtemps, mais qui jouit d'une excellente réputation |
 | Luther Dévereaux | Dirigeant de la petite mais très récemment riche famille Dévereaux. Ses grands-parents ont su capitaliser sur les pierres Nae et sur les objets Nae |
