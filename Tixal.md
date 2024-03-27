@@ -90,3 +90,10 @@ Le Pol Vuh est l'équivalent de l'enfer pour le peuple tixal. Les gens ne vont a
 Au centre, il y a une île, qui permet d'accéder jusqu'aux enfers. Elle est peuplée de créatures étranges (élémentaires ?).
 
 S'y trouve la [Mère Pyrique](scenarios_root#les-mères)
+
+## Intrigues
+- Guerre de pouvoir
+- Mort/Disparition du Sian Ka’an
+- Exploration dans le Pol Vuh
+- Invasions venues d'un autre pays
+- Trafic de Pierres Nae (alors que l'exploitation est interdite)
