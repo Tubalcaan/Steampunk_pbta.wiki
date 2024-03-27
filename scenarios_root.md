@@ -3,6 +3,8 @@
 
 [Inventeurs de folie](Inventeurs-de-folie)
 
+[Scénario 3](Scenario3)
+
 [PNJs connus](Scenarios_PNJs)
 
 ## Idées
