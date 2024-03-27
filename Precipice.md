@@ -16,16 +16,15 @@ Il y a aux alentours de 300 000 personnes à Précipice
 
 # Le conseil de Précipice
 Précipice est dirigée par un conseil composé de délégués des familles les plus influentes, du délégué de l'académie élémentaire, du délégué de l'académie technologique ainsi que du bas-mestre, le représentant Bougre, qui n'a que rarement l'occasion de faire valoir ses droits.
-* Elizabeth Pankhurst
-* Marcellus Aldridge
-* Theophilus Harteau
-* Luther Devereaux
-* Beatrice Valori
-* Ermelinde Neumann
-* Nikolas Dahmer
-* Eudora Price, Directrice de l'académie technologique
-* Absolom Valori, Grand Maître de l'académie élémentaire
-* Jehtro Engelbach, représentant Bougre (et chef de la plus grande organisation mafieuse)
+* Isabell Valori : Dirigeante de la très puissante famille Valori. Grande soeur de Absolom Valori
+* Olenna Pankhurst : Doyenne, fine politicienne, dirigeante de l'ancestrale famille Pankhurst, ancienne aristocratie, qui possède une grande partie des terres de Précipice (mamie Tyrrell)
+* Eudora Price : Directrice de l'académie technologique, qui n'invente plus rien depuis longtemps, mais qui jouit d'une excellente réputation
+* Luther Dévereaux : Dirigeant de la petite mais très récemment riche famille Dévereaux. Ses grands-parents ont su capitaliser sur les pierres Nae et sur les objets Nae
+* Nikolas Dahmer : Dirigeant de la famille Dahmer, spécialisée dans la métallurgie
+* Absolom Valori : Grand Maître de l'académie élémentaire
+* Marcellus Aldridge : Chef des Gardiens (police / justice) et second de la famille Aldridge
+* Jehtro Engelbach : Représentant Bougre (et chef de la plus grande organisation mafieuse, Die Familie)
+* Ermelinde Neumann : Aînée de la famille Harteau, pourvoyeurs de navires, de dirigeables et armateurs
 
 # Points d'intérêt
 ## Haute ville
