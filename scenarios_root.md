@@ -12,7 +12,6 @@
 - Une nouvelle invention pourrait provoquer la colère de rebelles ou d'ouvriers
 - Trafic de la "Fleur du ciel", une fleur rare et magique, qui ne pousse que dans des endroits particuliers
 - Un bal organisé dans un gigantesque dirigeable
-- Des expériences sur du gailletin provoque des accidents spatio-temporels, sans que les expérimentateurs ne s'en aperçoivent
 - Enterrement dans un dirigeable qui doit être largué dans la mer. S'infiltrer pour découvrir un secret 
 - Rechercher qqun qui est parti dans une contrée lointaine
 - Mettre du New age et delà science de l'invisible, de l'inconscient 
