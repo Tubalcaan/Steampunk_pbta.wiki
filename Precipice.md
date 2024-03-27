@@ -27,7 +27,7 @@ Précipice est dirigée par un conseil composé de délégués des familles les 
 | Absolom Valori | Grand Maître de l'académie élémentaire |
 | Marcellus Aldridge | Chef des Gardiens (police / justice) et second de la famille Aldridge |
 | Jehtro Engelbach | Représentant Bougre (et chef de la plus grande organisation mafieuse, Die Familie) |
-| Ermelinde Neumann | Aînée de la famille Harteau, pourvoyeurs de navires, de dirigeables et armateurs |
+| Ermelinde Neumann | Aînée de la famille Neumann, pourvoyeurs de navires, de dirigeables et armateurs |
 
 # Points d'intérêt
 ## Haute ville
