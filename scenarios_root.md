@@ -14,7 +14,7 @@
 - Un bal organisé dans un gigantesque dirigeable
 - Enterrement dans un dirigeable qui doit être largué dans la mer. S'infiltrer pour découvrir un secret 
 - Rechercher qqun qui est parti dans une contrée lointaine
-- Mettre du New age et delà science de l'invisible, de l'inconscient 
+- Mettre du New age et de la science de l'invisible, de l'inconscient 
 - Groupe de gens qui ont des visions du Pilier
 
 ***
