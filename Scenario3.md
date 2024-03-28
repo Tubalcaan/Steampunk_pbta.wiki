@@ -32,35 +32,29 @@ Grâce aux différents pouvoirs qui leurs sont conférés, ils défient la loi e
 Depuis 2 ou 3 semaines, la rumeur court qu'un nouveau gang est à Précipice et que ses membres ont des pouvoirs magiques.
 
 ### Les gamins
-<details>
-<summary>Limace (Jérom)</summary>
+| Gamin | Masque | Description |
+| :--- | :--- | :--- |
+| Limace (Jérom) |  |  |
+| Myrtille (Phila) |  |  |
+| Cuillère (Sam) |  |  |
 
-> _Fou de chagrin_  
-> Poings(1D6-2), 7 PV, 0 Armure
-> - Avoir un objet Nae utile
-> - Continuer coûte que coûte
-</details>
-
-<details>
-<summary>Myrtille (Phila)</summary>
-
-> _Fou de chagrin_  
-> Poings(1D6-2), 7 PV, 0 Armure
-> - Avoir un objet Nae utile
-> - Continuer coûte que coûte
-</details>
-
-<details>
-<summary>Cuillère (Sam)</summary>
-
-> _Fou de chagrin_  
-> Poings(1D6-2), 7 PV, 0 Armure
-> - Avoir un objet Nae utile
-> - Continuer coûte que coûte
-</details>
+masque Suldan fait de fourrure (puissance décuplée dans les jambes)  
+masque de porcelaine noire (transformation définitive en ange déchu - permet de voler quelques mètres / plus de facultés "sociales)  
+masque Batsuko fait de cristal jaune (protège de la magie)  
+masque Panoti (permet de voir dans l'obscurité)  
+masque du Bouclier (empêche de faire des jets critiques)
+masque du Chasseur (traque les autres masques)
 
 ### La collectionneuse
 Drusilla Landau, collectionneuse, mais aussi trafiquante. Elle ne veut pas que la police vienne mettre son nez dans ses affaires. Elle préfère donc tenter de régler le problème par elle-même.
+<details>
+<summary>Drusilla Landau</summary>
+
+> _Fou de chagrin_  
+> Poings(1D6-2), 7 PV, 0 Armure
+> - Avoir un objet Nae utile
+> - Continuer coûte que coûte
+</details>
 
 ### Chasse
 Pendant leur vol, ils ont laissé un masque qui n'avait pas l'air beau. Ils ont préféré ne pas le prendre.  
@@ -76,15 +70,5 @@ Cependant, les choses dérapent lorsqu'un des voleurs masqués vole le jouet mé
 - L'un des voleurs est une connaissance de Seth
 - Nathan est envoyé sur les lieux du drame pour savoir ce qu'il s'est passé
 - Isabella peut être au courant des grandes lignes de l'histoire de Galienus Harteaux  
-
-
-<details>
-<summary>Un PNJ</summary>
-
-> _Fou de chagrin_  
-> Poings(1D6-2), 7 PV, 0 Armure
-> - Avoir un objet Nae utile
-> - Continuer coûte que coûte
-</details>
 
 
