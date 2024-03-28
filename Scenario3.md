@@ -42,7 +42,7 @@ masque Suldan fait de fourrure (puissance décuplée dans les jambes)
 masque de porcelaine noire (transformation définitive en ange déchu - permet de voler quelques mètres / plus de facultés "sociales)  
 masque Batsuko fait de cristal jaune (protège de la magie)  
 masque Panoti (permet de voir dans l'obscurité)  
-masque du Bouclier (empêche de faire des jets critiques)
+masque du Bouclier (empêche de faire des jets critiques)  
 masque du Chasseur (traque les autres masques)
 
 ### La collectionneuse
