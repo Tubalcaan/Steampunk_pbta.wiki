@@ -8,6 +8,7 @@
 
 > [!TIP]
 > Faire une oeuvre de charité pour Isabella ?
+> Waltraud qui revient la voir ?
 
 # Sommaire
 [La situation](#la-situation)  
