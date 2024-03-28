@@ -31,18 +31,22 @@ Des gamins ont dérobé des masques amusants chez une collectionneuse, qui sont 
 Grâce aux différents pouvoirs qui leurs sont conférés, ils défient la loi et les Gardiens, sans jamais se faire prendre.  
 Depuis 2 ou 3 semaines, la rumeur court qu'un nouveau gang est à Précipice et que ses membres ont des pouvoirs magiques.
 
-### Les gamins
-| Gamin | Masque | Description |
+### Masques
+| Masque | Description | Effet |
 | :--- | :--- | :--- |
-| Limace (Jérom) |  |  |
-| Myrtille (Phila) |  |  |
-| Cuillère (Sam) |  |  |
+| 🦉 Hibou | Le masque en bois, rond, est légèrement duveteux et 2 grands trous font place pour les yeux. Le porteur a de grands yeux et est recouvert d'un duvet de plumes. Ses ongles sont légèrement plus crochus | Vision infra-rouge et vol sur quelques mètres |
+| 🐰 Lapin | Le masque oblongue, en cuir, est surmonté de 2 excroissances ressemblant à des oreilles. Le porteurvoit pousser 2 grandes oreilles sur sa tête. Il parle plus vite, réagit plus vite et a la bougeotte. Son corps est légèrement poilu. | Rapidité. Le porteur ne peut pas être surpris à proximité |
+| 🦊 Renard | Le masque pointu métallique arbore des grandes moustaches en métal brillant. Le porteur devient roux et son visage s'allonge, des touffes de poils drus parcourent son corps, des griffes remplacent ses ongles | Le porteur, s'il ne bouge pas, est quasiment indétectable. Ses griffes sont des armes |
+| 🐗 Sanglier | Un groin proéminent saille du masque en terre cuite. Des poils grisâtres parsèment le masque. Le porteur gagne en corpulence. Un groin lui pousse à la place du nez et un pelage dru et gris le recouvre | Le porteur est plus fort et plus résistant. Il inspire la peur à ses adversaires et la confiance à ses suivants |
+| 🏹 Chasseur | Le masque en peau humaine affiche des scarifications et des marques de brûlure. Le porteur semble plus grand. Il change aussi de visage, un mélange entre le visage du masque et le visage du porteur | Le porteur est plus agile et plus fort. Il dégage une aura de confiance et de détermination, qui effraie les animaux et qui le dépasse lui-même, l'empêchant de discerner le bien du mal. Il ressent instinctivement la direction vers laquelle se trouve un masque de son choix. |
 
-masque Suldan fait de fourrure (puissance décuplée dans les jambes)  
-masque de porcelaine noire (transformation définitive en ange déchu - permet de voler quelques mètres / plus de facultés "sociales)  
-masque Batsuko fait de cristal jaune (protège de la magie)  
-masque Panoti (permet de voir dans l'obscurité)  
-masque du Bouclier (empêche de faire des jets critiques)  
+### Les gamins
+| Gamin | Description |
+| :--- | :--- |
+| Limace (Jérom) |  |
+| Myrtille (Phila) |  |
+| Cuillère (Sam) |  |
+
 masque du Chasseur (traque les autres masques)
 
 ### La collectionneuse
