@@ -68,7 +68,7 @@ La collectionneuse décide à contre-coeur de s'en servir pour retrouver ses bie
 ### Vengeance
 Hilderic Dahmer, un cousin de Nikolas Dahmer, a fricoté avec Beatrice Harteaux, sous le nez de Galienus Harteaux, son mari. Hilderic était ami de la famille et faisait passer leur relation pour des visites de courtoisie, la famille Harteaux étant vassale de la famille Dahmer.  
 Beatrice est tombée enceinte. Mais à la naissance, le bébé avait un signe distinctif, le même que portait Hilderic. Fou de rage, Galienus voulut tuer l'enfant, mais Beatrice s'interposa. Dans son aveuglement, il la tua. Il s'enfuit de Précipice et disparut pendant plusieurs années. Mais l'envie de vengeance ne le quitta pas.  
-L'enfant, Jonas, fut recueilli par Hilderic, qui l'éleva comme son fils (ce qu'il était).  
+L'enfant, Jonas, fut recueilli par Hilderic, son "parrain", qui l'éleva comme son fils (ce qu'il était).  
 De retour à Précipice pour se venger, Galienus commande un jouet piégé à un Inventeur sans scrupule. Il compte le faire envoyer à Jonas, pour le tuer. Il a tout perdu, aucune raison que Hilderic ne perde pas tout aussi.  
 Cependant, les choses dérapent lorsqu'un des voleurs masqués vole le jouet mécanique piégé chez le fabricant. Le voleur le donne à sa petite soeur. Quelques heures plus tard, l'habitation prend feu violemment.
 - Nathan est envoyé sur les lieux du drame pour savoir ce qu'il s'est passé
