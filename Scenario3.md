@@ -1,6 +1,11 @@
-> **Lieu** : Précipice / Mines  
-**Avancée globale** : ??  
-**Forces en présence** : ??  
+> **Lieu** : Précipice
+**Avancée globale** : existence de reliques  
+**Forces en présence** : individus  
+
+> [!IMPORTANT]
+> Ajouter des intrigues dans la partie Tixal, si les PJs décident de monter une expédition
+> Plus de villes, plus d'événements
+
 
 # Sommaire
 [La situation](#la-situation)  
@@ -12,8 +17,9 @@
 - Seth travaille toujours pour les Sugarman
 - Nathan a mené une expédition punitive et a tué Nemo avec l'aide de ses hommes
 
-Les PJs n'ont pas encore visité la grotte, ils n'ont pas encore découvert la [bibliothèque](Inventeurs-de-folie#le-portail).  
-Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#uaxactun), mais se sont renseignés sur les principales choses à savoir.
+> [!TIP]
+> Les PJs n'ont pas encore visité la grotte, ils n'ont pas encore découvert la [bibliothèque](Inventeurs-de-folie#le-portail).  
+> Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#uaxactun), mais se sont renseignés sur les principales choses à savoir.
 
 ## En cage
 Seth se réveille en sursaut dans une cage, au milieu d'un bric-à-brac.  
@@ -26,9 +32,32 @@ Grâce aux différents pouvoirs qui leurs sont conférés, ils défient la loi e
 Depuis 2 ou 3 semaines, la rumeur court qu'un nouveau gang est à Précipice et que ses membres ont des pouvoirs magiques.
 
 ### Les gamins
-- Limace (Jérom)
-- Myrtille (Phila)
-- Cuillère (Sam)
+<details>
+<summary>Limace (Jérom)</summary>
+
+> _Fou de chagrin_  
+> Poings(1D6-2), 7 PV, 0 Armure
+> - Avoir un objet Nae utile
+> - Continuer coûte que coûte
+</details>
+
+<details>
+<summary>Myrtille (Phila)</summary>
+
+> _Fou de chagrin_  
+> Poings(1D6-2), 7 PV, 0 Armure
+> - Avoir un objet Nae utile
+> - Continuer coûte que coûte
+</details>
+
+<details>
+<summary>Cuillère (Sam)</summary>
+
+> _Fou de chagrin_  
+> Poings(1D6-2), 7 PV, 0 Armure
+> - Avoir un objet Nae utile
+> - Continuer coûte que coûte
+</details>
 
 ### La collectionneuse
 Drusilla Landau, collectionneuse, mais aussi trafiquante. Elle ne veut pas que la police vienne mettre son nez dans ses affaires. Elle préfère donc tenter de régler le problème par elle-même.
@@ -48,12 +77,6 @@ Cependant, les choses dérapent lorsqu'un des voleurs masqués vole le jouet mé
 - Nathan est envoyé sur les lieux du drame pour savoir ce qu'il s'est passé
 - Isabella peut être au courant des grandes lignes de l'histoire de Galienus Harteaux  
 
-
-> [!NOTE]
-> Une note
-
-> [!TIP]
-> Un tips
 
 <details>
 <summary>Un PNJ</summary>
