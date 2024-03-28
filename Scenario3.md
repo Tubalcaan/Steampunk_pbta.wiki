@@ -11,9 +11,14 @@
 > Waltraud qui revient la voir ?
 
 # Sommaire
-[La situation](#la-situation)  
-[En cage](#en-cage)  
-[Les masques](#les-masques)  
+- [La situation](#la-situation)  
+- [En cage](#en-cage)  
+- [Les masques](#les-masques)  
+  - [Masques](#masques)
+  - [Gamins](#les-gamins)
+  - [Collectionneuse](#la-collectionneuse)
+  - [Chasse](#la-chasse)
+- [Vengeance](#vengeance)  
 
 ## La situation
 - Isabella a stoppé les grèves dans sa compagnie. Son comptable est parti à la concurrence, elle s'appuie maintenant sur son avocat Theophile Clockshire
@@ -61,7 +66,7 @@ Drusilla Landau, collectionneuse, mais aussi trafiquante. Elle ne veut pas que l
 > - Continuer coûte que coûte
 </details>
 
-### Chasse
+### La chasse
 Pendant leur vol, ils ont laissé un masque qui n'avait pas l'air beau. Ils ont préféré ne pas le prendre.  
 Ce masque fait sortir les mauvais aspects de son porteur et sert à retrouver les autres masques et leurs porteurs.  
 La collectionneuse décide à contre-coeur de s'en servir pour retrouver ses biens (elle ne veut pas déclarer le vol pour ne pas attirer l'attention). Si on lui laisse le temps, elle finira par retrouver (et tuer) chacun des porteurs.
