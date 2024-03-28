@@ -6,6 +6,8 @@
 > Ajouter des intrigues dans la partie Tixal, si les PJs décident de monter une expédition
 > Plus de villes, plus d'événements
 
+> [!TIP]
+> Faire une oeuvre de charité pour Isabella ?
 
 # Sommaire
 [La situation](#la-situation)  
@@ -27,25 +29,25 @@ Un vieil homme le regarde, étonné, l'air un peu fou. Il balbutie dans sa barbe
 A Seth de s'en sortir...
 
 ## Les masques
-Des gamins ont dérobé des masques amusants chez une collectionneuse, qui sont en fait des reliques magiques.  
-Grâce aux différents pouvoirs qui leurs sont conférés, ils défient la loi et les Gardiens, sans jamais se faire prendre.  
+Une bande de gamins a dérobé des masques amusants chez une collectionneuse, qui sont en fait des reliques magiques.  
+Grâce aux différents pouvoirs conférés aux porteurs, ils défient la loi et les Gardiens, sans jamais se faire prendre.  
 Depuis 2 ou 3 semaines, la rumeur court qu'un nouveau gang est à Précipice et que ses membres ont des pouvoirs magiques.
 
 ### Masques
 | Masque | Description | Effet |
 | :--- | :--- | :--- |
 | 🦉 Hibou | Le masque en bois, rond, est légèrement duveteux et 2 grands trous font place pour les yeux. Le porteur a de grands yeux et est recouvert d'un duvet de plumes. Ses ongles sont légèrement plus crochus | Vision infra-rouge et vol sur quelques mètres |
-| 🐰 Lapin | Le masque oblongue, en cuir, est surmonté de 2 excroissances ressemblant à des oreilles. Le porteurvoit pousser 2 grandes oreilles sur sa tête. Il parle plus vite, réagit plus vite et a la bougeotte. Son corps est légèrement poilu. | Rapidité. Le porteur ne peut pas être surpris à proximité |
-| 🦊 Renard | Le masque pointu métallique arbore des grandes moustaches en métal brillant. Le porteur devient roux et son visage s'allonge, des touffes de poils drus parcourent son corps, des griffes remplacent ses ongles | Le porteur, s'il ne bouge pas, est quasiment indétectable. Ses griffes sont des armes |
-| 🐗 Sanglier | Un groin proéminent saille du masque en terre cuite. Des poils grisâtres parsèment le masque. Le porteur gagne en corpulence. Un groin lui pousse à la place du nez et un pelage dru et gris le recouvre | Le porteur est plus fort et plus résistant. Il inspire la peur à ses adversaires et la confiance à ses suivants |
-| 🏹 Chasseur | Le masque en peau humaine affiche des scarifications et des marques de brûlure. Le porteur semble plus grand. Il change aussi de visage, un mélange entre le visage du masque et le visage du porteur | Le porteur est plus agile et plus fort. Il dégage une aura de confiance et de détermination, qui effraie les animaux et qui le dépasse lui-même, l'empêchant de discerner le bien du mal. Il ressent instinctivement la direction vers laquelle se trouve un masque de son choix. |
+| 🐰 Lapin | Le masque oblongue, en cuir, est surmonté de 2 excroissances ressemblant à des oreilles. Le porteur voit pousser 2 grandes oreilles sur sa tête. Il parle plus vite, réagit plus vite et a la bougeotte. Son corps est légèrement poilu. | Rapidité. Le porteur ne peut pas être surpris à proximité |
+| 🦊 Renard | Le masque pointu métallique arbore des grandes moustaches chromées. Le porteur devient roux et son visage s'allonge, des touffes de poils drus parcourent son corps, des griffes remplacent ses ongles | Le porteur, s'il ne bouge pas, est quasiment indétectable dans l'obscurité. Ses griffes sont des armes |
+| 🐗 Sanglier | Un groin proéminent saille du masque en terre cuite. Des poils grisâtres parsèment le masque. Le porteur gagne en corpulence. Un pelage dru et gris le recouvre | Le porteur est plus fort et plus résistant. Il inspire la peur à ses adversaires et la confiance à ses suivants |
+| 🏹 Chasseur | Le masque en peau humaine affiche des scarifications et des marques de brûlure. Le porteur semble plus grand. Il change aussi de visage, un mélange entre le visage du masque et son visage d'origine | Le porteur est plus agile et plus fort. Il dégage une aura de confiance et de détermination, qui effraie les animaux et qui le dépasse lui-même, l'empêchant de discerner le bien du mal. Il ressent instinctivement la direction vers laquelle se trouve un masque de son choix. |
 
 ### Les gamins
-| Gamin | Description |
-| :--- | :--- |
-| Limace (Jérom) |  |
-| Myrtille (Phila) |  |
-| Cuillère (Sam) |  |
+| Gamin | Description | Masque de prédilection |
+| :--- | :--- | :--- |
+| Limace (Jérom) | Limace est un adolescent d'environ 15 ans. C'est un peu le chef du petit gang. C'est lui qui propose les "coups". Il a une petite soeur, Sigi, qu'il adore et pour qui il ferait tout, mais qui ne fait pas partie du gang | Sanglier |
+| Myrtille (Phila) | Du haut de ses 12 ans, Myrtille a du franc-parler et sait se faire respecter des garçons. Elle est la conscience de l'équipe et canalise Limace. Elle et Seth se connaissent, car elle traîne toujours dans son quartier | Hibou / Renard |
+| Cuillère (Sam) | Cuillère a 9 ans et suit le groupe. Il est prêt à tout pour plaire à Limace, qui en fait ce qu'il veut. Mais devant le danger, il n'en mène pas toujours large | Lapin |
 
 masque du Chasseur (traque les autres masques)
 
@@ -71,7 +73,6 @@ Beatrice est tombée enceinte. Mais à la naissance, le bébé avait un signe di
 L'enfant, Jonas, fut recueilli par Hilderic, qui l'éleva comme son fils (ce qu'il était).  
 De retour à Précipice pour se venger, Galienus commande un jouet piégé à un Inventeur sans scrupule. Il compte le faire envoyer à Jonas, pour le tuer. Il a tout perdu, aucune raison que Hilderic ne perde pas tout aussi.  
 Cependant, les choses dérapent lorsqu'un des voleurs masqués vole le jouet mécanique piégé chez le fabricant. Le voleur le donne à sa petite soeur. Quelques heures plus tard, l'habitation prend feu violemment.
-- L'un des voleurs est une connaissance de Seth
 - Nathan est envoyé sur les lieux du drame pour savoir ce qu'il s'est passé
 - Isabella peut être au courant des grandes lignes de l'histoire de Galienus Harteaux  
 
