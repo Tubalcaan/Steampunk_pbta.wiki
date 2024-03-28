@@ -49,8 +49,6 @@ Depuis 2 ou 3 semaines, la rumeur court qu'un nouveau gang est à Précipice et 
 | Myrtille (Phila) | Du haut de ses 12 ans, Myrtille a du franc-parler et sait se faire respecter des garçons. Elle est la conscience de l'équipe et canalise Limace. Elle et Seth se connaissent, car elle traîne toujours dans son quartier | Hibou / Renard |
 | Cuillère (Sam) | Cuillère a 9 ans et suit le groupe. Il est prêt à tout pour plaire à Limace, qui en fait ce qu'il veut. Mais devant le danger, il n'en mène pas toujours large | Lapin |
 
-masque du Chasseur (traque les autres masques)
-
 ### La collectionneuse
 Drusilla Landau, collectionneuse, mais aussi trafiquante. Elle ne veut pas que la police vienne mettre son nez dans ses affaires. Elle préfère donc tenter de régler le problème par elle-même.
 <details>
