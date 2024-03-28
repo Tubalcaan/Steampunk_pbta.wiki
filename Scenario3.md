@@ -21,14 +21,22 @@ Un vieil homme le regarde, étonné, l'air un peu fou. Il balbutie dans sa barbe
 A Seth de s'en sortir...
 
 ## Les masques
-Des gamins ont dérobé des masques amusants chez un collectionneur, qui sont en fait des reliques magiques.  
+Des gamins ont dérobé des masques amusants chez une collectionneuse, qui sont en fait des reliques magiques.  
 Grâce aux différents pouvoirs qui leurs sont conférés, ils défient la loi et les Gardiens, sans jamais se faire prendre.  
 Depuis 2 ou 3 semaines, la rumeur court qu'un nouveau gang est à Précipice et que ses membres ont des pouvoirs magiques.
+
+### Les gamins
+- Limace (Jérom)
+- Myrtille (Phila)
+- Cuillère (Sam)
+
+### La collectionneuse
+Drusilla Landau, collectionneuse, mais aussi trafiquante. Elle ne veut pas que la police vienne mettre son nez dans ses affaires. Elle préfère donc tenter de régler le problème par elle-même.
 
 ### Chasse
 Pendant leur vol, ils ont laissé un masque qui n'avait pas l'air beau. Ils ont préféré ne pas le prendre.  
 Ce masque fait sortir les mauvais aspects de son porteur et sert à retrouver les autres masques et leurs porteurs.  
-Le collectionneur décide à contre-coeur de s'en servir pour retrouver ses biens (il ne veut pas déclarer le vol pour ne pas attirer l'attention). Si on lui laisse le temps, il finira par retrouver (et tuer) chacun des porteurs.
+La collectionneuse décide à contre-coeur de s'en servir pour retrouver ses biens (elle ne veut pas déclarer le vol pour ne pas attirer l'attention). Si on lui laisse le temps, elle finira par retrouver (et tuer) chacun des porteurs.
 
 ### Vengeance
 Hilderic Dahmer, un cousin de Nikolas Dahmer, a fricoté avec Beatrice Harteaux, sous le nez de Galienus Harteaux, son mari. Hilderic était ami de la famille et faisait passer leur relation pour des visites de courtoisie, la famille Harteaux étant vassale de la famille Dahmer.  
