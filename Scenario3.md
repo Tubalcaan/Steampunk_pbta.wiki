@@ -40,6 +40,10 @@ Grâce aux différents pouvoirs conférés aux porteurs, ils défient la loi et 
 Depuis 2 ou 3 semaines, la rumeur court qu'un nouveau gang est à Précipice et que ses membres ont des pouvoirs magiques.
 
 ### Masques
+> [!NOTE]
+> Faire l'avancée des événements
+> Faire la liste des actions du gang
+
 | Masque | Description | Effet |
 | :--- | :--- | :--- |
 | 🦉 Hibou | Le masque en bois, rond, est légèrement duveteux et 2 grands trous font place pour les yeux. Le porteur a de grands yeux et est recouvert d'un duvet de plumes. Ses ongles sont légèrement plus crochus | Vision infra-rouge et vol sur quelques mètres |
