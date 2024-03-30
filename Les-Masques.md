@@ -56,7 +56,7 @@ Depuis 2 ou 3 semaines, la rumeur court qu'un nouveau gang est à Précipice et 
 | Gamin | Description | Masque de prédilection |
 | :--- | :--- | :--- |
 | Limace (Jérom) | Limace est un adolescent d'environ 15 ans. C'est un peu le chef du petit gang. C'est lui qui propose les "coups". Il a une petite soeur, Sigi, qu'il adore et pour qui il ferait tout, mais qui ne fait pas partie du gang | Sanglier |
-| Myrtille (Phila) | Du haut de ses 12 ans, Myrtille a du franc-parler et sait se faire respecter des garçons. Elle est la conscience de l'équipe et canalise Limace. Elle et Seth se connaissent, car elle traîne toujours dans son quartier | Hibou / Renard |
+| Myrtille (Phila) | Du haut de ses 12 ans, Myrtille a du franc-parler et sait se faire respecter des garçons. Elle est la conscience de l'équipe et canalise Limace. Elle traîne souvent dans le quartier de Seth | Hibou / Renard |
 | Cuillère (Sam) | Cuillère a 9 ans et suit le groupe. Il est prêt à tout pour plaire à Limace, qui en fait ce qu'il veut. Mais devant le danger, il n'en mène pas toujours large | Lapin |
 
 ### La collectionneuse
