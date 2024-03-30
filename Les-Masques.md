@@ -39,6 +39,9 @@ Une bande de gamins a dérobé des masques amusants chez une collectionneuse, qu
 Grâce aux différents pouvoirs conférés aux porteurs, ils défient la loi et les Gardiens, sans jamais se faire prendre.  
 Depuis 2 ou 3 semaines, la rumeur court qu'un nouveau gang est à Précipice et que ses membres ont des pouvoirs magiques.
 
+> [!NOTE]
+> Les gamins sont totalement indépendants. Ils sont donc assez difficiles à trouver, car sans véritable attache
+
 ### Masques
 > [!NOTE]
 > Faire l'avancée des événements
