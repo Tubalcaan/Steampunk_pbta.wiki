@@ -7,8 +7,13 @@
 > Plus de villes, plus d'événements
 
 > [!TIP]
-> Faire une oeuvre de charité pour Isabella ? Waltraud qui revient la voir ? Il faut quelque chose pour Isabella
+> Faire une oeuvre de charité pour Isabella ?
+> Waltraud qui revient voir Isabella ?
+> Intrigues à l'académie de magie ?
 > Combat organisé pour Seth ?
+
+Un lien entre un magicien et les masques ?  
+Un convoi (2 hommes pour être discrets, embourbés dans une bagarre) est repéré par les gamins et ils récupèrent les masques. Les masques devaient être envoyés par un membre de l'académie (des Infinis) à Jehtro, pour ses recherches.
 
 # Sommaire
 - [La situation](#la-situation)  
