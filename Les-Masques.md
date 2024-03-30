@@ -7,8 +7,8 @@
 > Plus de villes, plus d'événements
 
 > [!TIP]
-> Faire une oeuvre de charité pour Isabella ?
-> Waltraud qui revient la voir ?
+> Faire une oeuvre de charité pour Isabella ? Waltraud qui revient la voir ? Il faut quelque chose pour Isabella
+> Combat organisé pour Seth ?
 
 # Sommaire
 - [La situation](#la-situation)  
