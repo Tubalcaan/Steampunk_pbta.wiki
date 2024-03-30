@@ -12,6 +12,7 @@
 * [Scenarios](scenarios_root)
   * [Combats clandestins](Combats_clandestins)
   * [Inventeurs de folie](Inventeurs-de-folie)
+  * [Les masques](Les-Masques)
   * [PNJs connus](Scenarios_PNJs)
 
 
