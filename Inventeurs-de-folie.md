@@ -55,6 +55,20 @@ On peut y trouver plusieurs ouvrages, brûlés. En cherchant, on peut trouver un
 <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/maya_glyphs.png"/>
 
 # Uaxactun
+
+> [!CAUTION]
+> Tixal
+> - une action d'un PJ entraîne la colère d'un esprit local
+> - un village attaqué par des pillards ou par un village ennemi (trouver une vieille rancune)
+> - les PJs trouvent par hasard un couple en fuite (déterminer qui ils sont)
+> - un lieu caché/ancien qui renferme un secret lié aux esprits
+> - un village maudit par un esprit mécontent
+> - chasse à l'homme sur un fuyard
+> - rituel sacrificiel
+> - des prisonniers de Perspiris
+> - un prêtre qui abuse de son pouvoir
+> - Un fuyard, qui prétend avoir été banni pour un crime qu'il n'a pas commis
+
 La ville la plus proche à la sortie de la grotte s'appelle Uaxactun. Les tixal voient d'un mauvais oeil des étrangers qui viennent d'une grotte. Pour eux, ils empiètent sur le domaine des esprits.
 
 Les PJs ont besoin d'un laissez-passer pour pouvoir voyager dans le royaume.
