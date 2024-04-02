@@ -40,11 +40,13 @@ Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#u
   - Nathan est mis sur l'affaire
   - Galienus va chercher sa bombe chez Eckert, qui ne l'a plus. Galienus le frappe et s'en va, fou de rage
   - Dans la nuit, Drusilla met le masque de la Chasseuse et commence à traquer les autres masques. Elle retrouve Cuillère et lui prend le masque, non sans le blesser mortellement
+  - Dans la nuit, Galienus retente un cambriolage chez lui et manque de se faire prendre. Les Nottle peuvent donner une description sommaire de leur agresseur. Le voleur a pris une arme à feu
 - J+2
+  - A partir de là, Galienus traîne toujours autour de la demeure de Dahmer. Il inspecte leurs faits et gestes, pour se donner la force d'intervenir physiquement lui-même. S'il n'est pas arrêté, il finira par tenter de tuer Jonas
   - Drusilla donne le masque de Cuillère à Absolom
   - Drusilla chasse encore et retrouve Myrtille et Limace. Après un affrontement, Myrtille est blessée, mais les gamins s'en sortent tout juste. Ils ne comprennent pas où est passé Cuillère
 - J+3
- - Drusilla retrouve Myrtille, qui ne lui résiste pas. Elle s'empare de son masque, mais la Chasseuse prend le dessus. Elle revient chez elle et n'enlève le masque qu'au prix d'un grand effort.
+  - Drusilla retrouve Myrtille, qui ne lui résiste pas. Elle s'empare de son masque, mais la Chasseuse prend le dessus. Elle revient chez elle et n'enlève le masque qu'au prix d'un grand effort.
 - J+4
   - Drusilla donne le masque de Myrtille à Absolom. Celui-ci détecte que son comportement a changé. Il décide de la faire éliminer après cette histoire
   - Drusilla met le masque de la Chasseuse une ultime fois, retrouve et tue Limace. La Chasseuse est consciente qu'elle est en danger et part s'attaquer directement à Absolom
@@ -79,7 +81,7 @@ Les masques sont des reliques magiques, datant de l'ère précédente.
 | :--- | :--- | :--- |
 | Limace (Jérom) | Limace est un adolescent d'environ 15 ans. C'est un peu le chef du petit gang. C'est lui qui propose les "coups". Il a une petite soeur, Sigi, qu'il adore et pour qui il ferait tout, mais qui ne fait pas partie du gang | Sanglier |
 | Myrtille (Phila) | Du haut de ses 12 ans, Myrtille a du franc-parler et sait se faire respecter des garçons. Elle est la conscience de l'équipe et canalise Limace. Elle traîne souvent dans le quartier de Seth | Hibou |
-| Cuillère (Sam) | Cuillère a 9 ans et suit le groupe. Il est prêt à tout pour plaire à Limace, qui en fait ce qu'il veut. Mais devant le danger, il n'en mène pas toujours large | Lapin |
+| Cuillère (Sam) | Cuillère a 11 ans et suit le groupe. Il est prêt à tout pour plaire à Limace, qui en fait ce qu'il veut. Mais devant le danger, il n'en mène pas toujours large | Lapin |
 
 ## Drusilla
 Isabella connaît Drusilla de vue. Tout le monde sait que Drusilla est dévouée à Absolom Valori et qu'elle lui sert de bras droit. Un matin, Isabella croise Drusilla, qui porte des blessures. Elle a l'air fatiguée. Elle prétend être tombée.
@@ -95,17 +97,16 @@ Absolom est fou de rage que l'opération ait échoué. Il menace Drusilla et lui
 
 > _Possédée_  
 > Poings(1D6-2), 6 PV, 0 Armure
-> - Boule de feu (1D6)
-> - Protection magique (2)
+> - Sortilège simple : Boule de feu (1D6) / Protection magique (2)
 </details>
 
 <details>
 <summary>Chasseuse</summary>
 
-> _Possédée, Rapide, Animale_  
-> Toutes armes, 12 PV, 1 Armure
-> - Boule de feu (1D6)
-> - Protection magique (2)
+> _Possédée, Rapide, Forte, Animale_  
+> Toutes armes, 16 PV, 1 Armure
+> - Sortilège simple : Boule de feu (1D6) / Protection magique (2)
+> - Instinct de chasse
 </details>
 
 # Vengeance
@@ -117,7 +118,7 @@ Fou de rage, Galienus voulut tuer l'enfant, mais Beatrice s'interposa, lui griff
 
 L'enfant, Jonas, fut recueilli par Hilderic, son "parrain", qui l'éleva comme son fils (ce qu'il était). Hilderic eut la promesse de silence de ses quelques servants.
 
-De retour à Précipice pour se venger, Galienus rentre dans son ancienne maison et pille quelques objets de valuer, qu'il revend. Il commande ensuite un jouet piégé à un Inventeur sans scrupule, Thomas Eckert. Il compte le faire envoyer à Jonas, pour le tuer. Il a tout perdu, aucune raison que Hilderic ne perde pas tout aussi.  
+De retour à Précipice pour se venger, Galienus rentre dans son ancienne maison et pille quelques objets de valuer, qu'il revend. Il commande ensuite un jouet piégé à un Inventeur sans scrupule, Thomas Eckert. Ce jouet est une tortue métallique articulée et animée. Il compte le faire envoyer à Jonas, pour le tuer. Il a tout perdu, aucune raison que Hilderic ne perde pas tout aussi.  
 Cependant, les choses dérapent lorsque les gamins masqués volent le jouet mécanique piégé chez Eckert. Limace le donne à sa petite soeur Sigi. Quelques heures plus tard, l'habitation prend feu violemment.
 
 > [!TIP]
