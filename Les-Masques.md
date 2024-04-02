@@ -25,12 +25,12 @@ Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#u
 - J-7 : 
   - Galienus Harteaux revient à Précipice, prêt à se venger de Hilderic Dahmer
   - Il pille sa propre maison pendant la nuit et va voir un Inventeur pour qu'il lui fabrique une sorte de bombe
-- J-2 :
+- J-5 :
   - Limace vole les masques à Drusilla
   - Les Nottle déclarent un vol dans leur domicile
 - J-1
   - Drusilla annonce son échec à Absolom
-  - Les gamins font leur premier cambriolage pendant la nuit
+  - Les gamins font leur premier cambriolage pendant la nuit, une échoppe de gâteaux
 - J
   - Drusilla engage indirectement Seth pour retrouver le voleur
   - Isabella croise Drusilla, encore marquée de son combat. Elle peut remarquer que les relations entre Absolom Valori et Drusilla sont tendues
