@@ -119,7 +119,7 @@ Fou de rage, Galienus voulut tuer l'enfant, mais Beatrice s'interposa, lui griff
 L'enfant, Jonas, fut recueilli par Hilderic, son "parrain", qui l'éleva comme son fils (ce qu'il était). Hilderic eut la promesse de silence de ses quelques servants.
 
 De retour à Précipice pour se venger, Galienus rentre dans son ancienne maison et pille quelques objets de valeur, qu'il revend. Il commande ensuite un jouet piégé à un Inventeur sans scrupule, Thomas Eckert. Ce jouet est une tortue métallique articulée et animée. Il compte le faire envoyer à Jonas, pour le tuer. Il a tout perdu, aucune raison que Hilderic ne perde pas tout aussi.  
-Cependant, les choses dérapent lorsque les gamins masqués volent le jouet mécanique piégé chez Eckert. Limace le donne à sa petite soeur Sigi. Quelques heures plus tard, l'habitation prend feu violemment.
+Cependant, les choses dérapent lorsque les gamins masqués volent le jouet mécanique piégé chez Eckert. Limace le donne à sa petite soeur Sigi. Quelques heures plus tard, l'habitation prend feu violemment et Sigi périt dans les flammes.
 
 > [!TIP]
 Pour remonter jusqu'à Galienus, il faut que les gamins avouent avoir volé le jouet chez Eckert. Celui-ci, blessé de l'altercation avec son client mécontent, pourra décrire un homme triplement balafré, un peu instable. Il avait un accent d'ici mais pas vraiment. Malgré ses habits de moyenne qualité, il a mis l'argent sur la table sans hésitation. Eckert devait faire envoyer le colis à l'adresse de Dahmer.  
