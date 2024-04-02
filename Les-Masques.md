@@ -8,10 +8,11 @@
 > - un village attaqué par des pillards ou par un village ennemi (trouver une vieille rancune)
 > - les PJs trouvent par hasard un couple en fuite (déterminer qui ils sont)
 > - un lieu caché/ancien qui renferme un secret lié aux esprits
-> - un village maudait par un esprit mécontent
+> - un village maudit par un esprit mécontent
 > - chasse à l'homme sur un fuyard
 > - rituel sacrificiel
 > - des prisonniers de Perspiris
+> - un prêtre qui abuse de son pouvoir
 
 # Sommaire
 - [La situation](#la-situation)  
