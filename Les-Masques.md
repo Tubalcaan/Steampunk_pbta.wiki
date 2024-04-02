@@ -6,9 +6,6 @@
 > Ajouter des intrigues dans la partie Tixal, si les PJs décident de monter une expédition  
 Plus de villes, plus d'événements
 
-> [!TIP]
-> Combat organisé pour Seth ?
-
 - [La situation](#la-situation)  
 - [En cage](#en-cage)  
 - [Les masques](#les-masques)  
@@ -22,17 +19,28 @@ Plus de villes, plus d'événements
 - Nathan a mené une expédition punitive et a tué Nemo avec l'aide de ses hommes
 
 # Chronologie
-- J-5 : Galienus Harteaux revient à Précipice, prêt à se venger de Hilderic Dahmer. Il va voir un Inventeur pour qu'il lui fabrique une sorte de bombe
-- J0 : les gamins volent les masques
-- J+1
+- J-7 : Galienus Harteaux revient à Précipice, prêt à se venger de Hilderic Dahmer. Il va voir un Inventeur pour qu'il lui fabrique une sorte de bombe
+- J-2 : les gamins volent les masques
+- J-1
   - Drusilla annonce son échec à Absolom
   - Les gamins font leur premier cambriolage pendant la nuit
-- J+2
+- J
   - Drusilla engage indirectement Seth pour retrouver le voleur
-  - Isabella croise Drusilla, encore marquée de son combat
-  - Les gamins pillent l'Inventeur et trouvent le jouet. Limace le donne à sa soeur Sigi. Dans la nuit, un incendie prend soudainement et tue Sigi
+  - Isabella croise Drusilla, encore marquée de son combat. Elle peut remarquer que les relations entre Absolom Valori et Drusilla sont tendues
+  - Les gamins pillent Eckert et trouvent le jouet. Limace le donne à sa soeur Sigi. Dans la nuit, un incendie prend soudainement et tue Sigi
   - Waltraud vient voir Isabella pour parler avec elles du comportement étrange de certains compagnons élémentaires, qui sont perturbés
+- J+1
+  - Nathan est mis sur l'affaire
+  - Galienus va chercher sa bombe chez Eckert, qui ne l'a plus. Galienus le frappe et s'en va
+  - Dans la nuit, Drusilla met le masque de la Chasseuse et commence à traquer les autres masques. Elle retrouve Cuillère et lui prend le masque, non sans blesser le gamin mortellement
+- J+2
+  - Drusilla donne le masque de Cuillère à Absolom
+  - Drusilla chasse encore et retrouve Myrtille et Limace. Après un affrontement, Myrtille est blessée, mais les gamins s'en sortent tout juste. Ils ne comprennent pas où est passé Cuillère
 - J+3
+ - Drusilla retrouve Myrtille, qui ne lui résiste pas. Elle s'empare de son masque, mais la Chasseuse prend le dessus. Elle revient chez elle et n'enlève le masque qu'au prix d'un grand effort.
+- J+4
+  - Drusilla donne le masque de Myrtille à Absolom. Celui-ci détecte que son comportement a changé. Il décide de la faire éliminer après cette histoire
+  - Drusilla met le masque de la Chasseuse une ultime fois et tue Limace. La Chasseuse est consciente qu'elle est en danger et part s'attaquer directement à Absolom
 
 > [!NOTE]
 Les PJs n'ont pas encore visité la grotte, ils n'ont pas encore découvert la [bibliothèque](Inventeurs-de-folie#le-portail).  
@@ -44,22 +52,38 @@ Un vieil homme le regarde, étonné, l'air un peu fou. Il balbutie dans sa barbe
 A Seth de s'en sortir...
 
 # 🎭 Les masques
-Drusilla Kettel, une élémentaliste de l'académie, dévouée à Absolom Valori, doit récupérer un colis dans le bas quartier pour le compte de son mentor. Son contact, un certain Flash, travaille pour Die Familie. Il ne sait rien sur le contenu du colis, il a simplement obéi aux ordres.  
+Drusilla Kettel, une élémentaliste de l'Académie, dévouée à Absolom Valori, doit récupérer un colis dans le bas quartier pour le compte de son mentor. Son contact, un certain Flash, travaille pour Die Familie. Il ne sait rien sur le contenu du colis, il a simplement obéi aux ordres.
+
 Drusilla, sûr d'elle, ne prend pas spécialement de précaution et lors de son retour en pleine nuit, elle se fait attaquer par des brigands. Surprise, elle laisse le colis sans surveillance, pour se défendre. Limace, témoin, en profite pour chiper la boîte et en sort les masques. Il laisse le masque du chasseur, car celui-ci ne lui inspire instinctivement pas confiance.
 
-Drusilla met les brigands en fuite grâce à ses pouvoirs, malgré ses blessures, et retrouve la boîte éventrée et pratiquement vide. Elle voit alors le masque du chasseur, qui l'appelle. Elle le prend pour elle. Après tout, quitte à avoir raté sa mission, autant y gagner quelque chose. Elle est dès lors tiraillée entre sa loyauté envers Absolom et l'emprise du masque sur elle, qui lui donne force et confiance. Officiellement, elle ne sait pas ce qu'il y avait dans le colis.
+Malgré ses blessures, Drusilla met les brigands en fuite grâce à ses pouvoirs et retrouve la boîte éventrée et pratiquement vide. Elle voit alors le masque du Chasseur, qui l'appelle. Elle le prend pour elle. Après tout, quitte à avoir raté sa mission, autant y gagner quelque chose. Elle est dès lors tiraillée entre sa loyauté envers Absolom et l'emprise du masque sur elle, qui lui donne force et confiance.
 
-De son côté, Limace raconte ce qu'il s'est passé à son gang. Ils décident de s'amuser avec les masques et découvrent leurs nouveaux pouvoirs. Grâce à ceux-ci, les gamins commencent à cambrioler différentes victimes, sans jamais se faire prendre. Ils sont sans aucune attache, donc difficiles à retrouver par des moyens classiques. Ils vivent dans un trou de souris non loin des quartiers des marins.
+De son côté, Limace raconte ce qu'il s'est passé à son gang. Ils décident de s'amuser avec les masques et découvrent leurs nouveaux pouvoirs. Grâce à ceux-ci, les gamins commencent à cambrioler différentes victimes, sans jamais se faire prendre. Ils sont sans aucune attache, donc difficiles à retrouver par des moyens classiques. Ils vivent dans un trou de souris non loin des quartiers des plaisirs.
 
-> [!CAUTION]
-Quels sont les moyens de découvrir cette histoire ?
+## Masques
+Les masques sont des reliques magiques, datant de l'ère précédente.
+
+| Masque | Description | Effet |
+| :--- | :--- | :--- |
+| 🦉 Hibou | Le masque en bois, rond, est légèrement duveteux et 2 grands trous font place pour les yeux. Le porteur a de grands yeux et est recouvert d'un duvet de plumes. Ses ongles sont légèrement plus crochus | Vision infra-rouge et vol sur quelques mètres |
+| 🐰 Lapin | Le masque oblongue, en cuir, est surmonté de 2 excroissances ressemblant à des oreilles. Le porteur voit pousser 2 grandes oreilles sur sa tête. Il parle plus vite, réagit plus vite et a la bougeotte. Son corps est légèrement poilu. | Rapidité. Le porteur ne peut pas être surpris à proximité |
+| 🦊 Renard | Le masque pointu métallique arbore des grandes moustaches chromées. Le porteur devient roux et son visage s'allonge, des touffes de poils drus parcourent son corps, des griffes remplacent ses ongles | Le porteur, s'il ne bouge pas, est quasiment indétectable dans l'obscurité. Ses griffes sont des armes |
+| 🐗 Sanglier | Un groin proéminent saille du masque en terre cuite. Des poils grisâtres parsèment le masque. Le porteur gagne en corpulence. Un pelage dru et gris le recouvre | Le porteur est plus fort et plus résistant. Il inspire la peur à ses adversaires et la confiance à ses suivants |
+| 🏹 Chasseur | Le masque en peau humaine affiche des scarifications et des marques de brûlure. Le porteur semble plus grand. Il change aussi de visage, un mélange entre le visage du masque et son visage d'origine. Il prend une apparence plus animale | Le porteur est plus agile et plus fort. Il dégage une aura de confiance et de détermination, qui effraie les animaux et qui le dépasse lui-même, l'empêchant de discerner le bien du mal. Il ressent instinctivement la direction vers laquelle se trouve un masque de son choix. |
+
+## Les gamins
+| Gamin | Description | Masque de prédilection |
+| :--- | :--- | :--- |
+| Limace (Jérom) | Limace est un adolescent d'environ 15 ans. C'est un peu le chef du petit gang. C'est lui qui propose les "coups". Il a une petite soeur, Sigi, qu'il adore et pour qui il ferait tout, mais qui ne fait pas partie du gang | Sanglier |
+| Myrtille (Phila) | Du haut de ses 12 ans, Myrtille a du franc-parler et sait se faire respecter des garçons. Elle est la conscience de l'équipe et canalise Limace. Elle traîne souvent dans le quartier de Seth | Hibou |
+| Cuillère (Sam) | Cuillère a 9 ans et suit le groupe. Il est prêt à tout pour plaire à Limace, qui en fait ce qu'il veut. Mais devant le danger, il n'en mène pas toujours large | Lapin |
 
 ## Drusilla
 Isabella connaît Drusilla de vue. Tout le monde sait que Drusilla est dévouée à Absolom Valori et qu'elle lui sert de bras droit. Un matin, Isabella croise Drusilla, qui porte des blessures. Elle a l'air fatiguée. Elle prétend être tombée.
 
 > Drusilla fait toujours profil bas face à Absolom, mais prend de la confiance face aux autres magiciens, dont Isabella.
 
-Absolom est fou de rage que l'opération ait échoué. Il menace Drusilla et lui fait comprendre qu'elle DOIT retrouver le contenu du coffre. Drusilla fait jouer quelques connaissances pour retrouver la trace des voleurs. Mais elle utilise aussi son masque, la nuit.
+Absolom est fou de rage que l'opération ait échoué. Il menace Drusilla et lui fait comprendre qu'elle *doit* retrouver le contenu du coffre. Drusilla fait jouer quelques connaissances pour retrouver la trace des voleurs. Mais elle utilise aussi son masque, la nuit.
 
 > Seth est engagé par son gang pour retrouver la trace d'un voleur. S'il demande pour qui il travaille, on lui dit que c'est une noble, donc il faut assurer. Mais il n'en saura pas plus s'il n'investigue pas par lui-même.
 
@@ -81,24 +105,6 @@ Absolom est fou de rage que l'opération ait échoué. Il menace Drusilla et lui
 > - Protection magique (2)
 </details>
 
-## Masques
-Les masques sont des reliques magiques, datant de l'ère précédente.
-
-| Masque | Description | Effet |
-| :--- | :--- | :--- |
-| 🦉 Hibou | Le masque en bois, rond, est légèrement duveteux et 2 grands trous font place pour les yeux. Le porteur a de grands yeux et est recouvert d'un duvet de plumes. Ses ongles sont légèrement plus crochus | Vision infra-rouge et vol sur quelques mètres |
-| 🐰 Lapin | Le masque oblongue, en cuir, est surmonté de 2 excroissances ressemblant à des oreilles. Le porteur voit pousser 2 grandes oreilles sur sa tête. Il parle plus vite, réagit plus vite et a la bougeotte. Son corps est légèrement poilu. | Rapidité. Le porteur ne peut pas être surpris à proximité |
-| 🦊 Renard | Le masque pointu métallique arbore des grandes moustaches chromées. Le porteur devient roux et son visage s'allonge, des touffes de poils drus parcourent son corps, des griffes remplacent ses ongles | Le porteur, s'il ne bouge pas, est quasiment indétectable dans l'obscurité. Ses griffes sont des armes |
-| 🐗 Sanglier | Un groin proéminent saille du masque en terre cuite. Des poils grisâtres parsèment le masque. Le porteur gagne en corpulence. Un pelage dru et gris le recouvre | Le porteur est plus fort et plus résistant. Il inspire la peur à ses adversaires et la confiance à ses suivants |
-| 🏹 Chasseur | Le masque en peau humaine affiche des scarifications et des marques de brûlure. Le porteur semble plus grand. Il change aussi de visage, un mélange entre le visage du masque et son visage d'origine. Il prend une apparence plus animale | Le porteur est plus agile et plus fort. Il dégage une aura de confiance et de détermination, qui effraie les animaux et qui le dépasse lui-même, l'empêchant de discerner le bien du mal. Il ressent instinctivement la direction vers laquelle se trouve un masque de son choix. |
-
-## Les gamins
-| Gamin | Description | Masque de prédilection |
-| :--- | :--- | :--- |
-| Limace (Jérom) | Limace est un adolescent d'environ 15 ans. C'est un peu le chef du petit gang. C'est lui qui propose les "coups". Il a une petite soeur, Sigi, qu'il adore et pour qui il ferait tout, mais qui ne fait pas partie du gang | Sanglier |
-| Myrtille (Phila) | Du haut de ses 12 ans, Myrtille a du franc-parler et sait se faire respecter des garçons. Elle est la conscience de l'équipe et canalise Limace. Elle traîne souvent dans le quartier de Seth | Hibou |
-| Cuillère (Sam) | Cuillère a 9 ans et suit le groupe. Il est prêt à tout pour plaire à Limace, qui en fait ce qu'il veut. Mais devant le danger, il n'en mène pas toujours large | Lapin |
-
 # 🧨 Vengeance
 Il y a un peu moins de 10 ans, Hilderic Dahmer, un cousin éloigné de Nikolas Dahmer, a fricoté avec Beatrice Harteaux, sous le nez de Galienus Harteaux, son mari. Hilderic était ami de la famille et faisait passer leur relation pour des visites de courtoisie, la famille Harteaux étant vassale de la famille Dahmer.
 
@@ -108,13 +114,21 @@ Fou de rage, Galienus voulut tuer l'enfant, mais Beatrice s'interposa, lui griff
 
 L'enfant, Jonas, fut recueilli par Hilderic, son "parrain", qui l'éleva comme son fils (ce qu'il était). Hilderic eut la promesse de silence de ses quelques servants.
 
-De retour à Précipice pour se venger, Galienus commande un jouet piégé à un Inventeur sans scrupule. Il compte le faire envoyer à Jonas, pour le tuer. Il a tout perdu, aucune raison que Hilderic ne perde pas tout aussi.  
-Cependant, les choses dérapent lorsque les gamins masqués volent le jouet mécanique piégé chez l'Inventeur. Limace le donne à sa petite soeur Sigi. Quelques heures plus tard, l'habitation prend feu violemment.
-- Nathan est envoyé sur les lieux du drame pour savoir ce qu'il s'est passé
-- Isabella peut être au courant des grandes lignes de l'histoire de Galienus Harteaux  
+De retour à Précipice pour se venger, Galienus commande un jouet piégé à un Inventeur sans scrupule, Thomas Eckert. Il compte le faire envoyer à Jonas, pour le tuer. Il a tout perdu, aucune raison que Hilderic ne perde pas tout aussi.  
+Cependant, les choses dérapent lorsque les gamins masqués volent le jouet mécanique piégé chez Eckert. Limace le donne à sa petite soeur Sigi. Quelques heures plus tard, l'habitation prend feu violemment.
 
 > [!TIP]
-Pour remonter jusqu'à Galienus, il faut que les gamins avouent avoir volé le jouet chez l'Inventeur. Celui-ci, blessé de l'altercation avec son client mécontent, pourra décrire un homme triplement balafré, un peu instable. Il avait un accent d'ici mais pas vraiment. Malgré ses habits de moyenne qualité, il a is l'argent sur la table sans hésitation.
+Pour remonter jusqu'à Galienus, il faut que les gamins avouent avoir volé le jouet chez Eckert. Celui-ci, blessé de l'altercation avec son client mécontent, pourra décrire un homme triplement balafré, un peu instable. Il avait un accent d'ici mais pas vraiment. Malgré ses habits de moyenne qualité, il a mis l'argent sur la table sans hésitation. Eckert devait faire envoyer le colis à l'adresse de Dahmer.
+
+<details>
+<summary>Thomas Eckert, Inventeur</summary>
+Eckert est un homme dans la force de l'âge, portant des lunettes et des cheveux lissés vers l'arrière. Toujours en habit de travail, il vend ses objets au plus offrant, sans regarder ce que le client compte en faire
+
+> _Blessé, Cupide_  
+> Poings(1D6-1), 8 PV, 0 Armure
+> - Sauver sa peau
+</details>
+
 
 
 
