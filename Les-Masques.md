@@ -114,11 +114,22 @@ Fou de rage, Galienus voulut tuer l'enfant, mais Beatrice s'interposa, lui griff
 
 L'enfant, Jonas, fut recueilli par Hilderic, son "parrain", qui l'éleva comme son fils (ce qu'il était). Hilderic eut la promesse de silence de ses quelques servants.
 
-De retour à Précipice pour se venger, Galienus commande un jouet piégé à un Inventeur sans scrupule, Thomas Eckert. Il compte le faire envoyer à Jonas, pour le tuer. Il a tout perdu, aucune raison que Hilderic ne perde pas tout aussi.  
+De retour à Précipice pour se venger, Galienus rentre dans son ancienne maison et pille quelques objets de valuer, qu'il revend. Il commande ensuite un jouet piégé à un Inventeur sans scrupule, Thomas Eckert. Il compte le faire envoyer à Jonas, pour le tuer. Il a tout perdu, aucune raison que Hilderic ne perde pas tout aussi.  
 Cependant, les choses dérapent lorsque les gamins masqués volent le jouet mécanique piégé chez Eckert. Limace le donne à sa petite soeur Sigi. Quelques heures plus tard, l'habitation prend feu violemment.
 
 > [!TIP]
-Pour remonter jusqu'à Galienus, il faut que les gamins avouent avoir volé le jouet chez Eckert. Celui-ci, blessé de l'altercation avec son client mécontent, pourra décrire un homme triplement balafré, un peu instable. Il avait un accent d'ici mais pas vraiment. Malgré ses habits de moyenne qualité, il a mis l'argent sur la table sans hésitation. Eckert devait faire envoyer le colis à l'adresse de Dahmer.
+Pour remonter jusqu'à Galienus, il faut que les gamins avouent avoir volé le jouet chez Eckert. Celui-ci, blessé de l'altercation avec son client mécontent, pourra décrire un homme triplement balafré, un peu instable. Il avait un accent d'ici mais pas vraiment. Malgré ses habits de moyenne qualité, il a mis l'argent sur la table sans hésitation. Eckert devait faire envoyer le colis à l'adresse de Dahmer.  
+De plus, les propriétaires de la maison de Galienus, Jorge et Sylvia Nottle, ont déclaré un vol à leur domicile. Le bureau a été fouillé, mais aucune trace d'effraction. En effet, la maison possède une entrée secrète (que personne n'a trouvée jusque-là) du jardin vers le bureau. Seule de la terre peut-être retrouvée sur les lieux du vol
+
+<details>
+<summary>Hilderic Dahmer</summary>
+Dahmer est un homme séduisant et athéltique d'environ 45 ans. Très courtois, il sait déchiffrer les gens et détecter leurs faiblesses. Il habite une magnifique villa toute en métal, à la gloire de sa fortunée famille (dont il n'est qu'un simple rouage)
+
+> _Perspicace, Charmeur_  
+> Poings(1D6+1), 10 PV, 0 Armure
+> - Trouver les failles
+> - Convaincre
+</details>
 
 <details>
 <summary>Thomas Eckert, Inventeur</summary>
