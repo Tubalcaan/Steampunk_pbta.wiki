@@ -1,6 +1,6 @@
 > **Lieu** : Précipice
 **Avancée globale** : existence de reliques  
-**Forces en présence** : individus  
+**Forces en présence** : Infinis  
 
 # Sommaire
 - [La situation](#la-situation)  
