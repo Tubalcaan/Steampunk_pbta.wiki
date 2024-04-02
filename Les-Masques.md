@@ -7,10 +7,12 @@
 Plus de villes, plus d'événements
 
 - [La situation](#la-situation)  
+- [Chronologie](#chronologie)  
 - [En cage](#en-cage)  
 - [Les masques](#les-masques)  
   - [Masques](#masques)
   - [Gamins](#les-gamins)
+  - [Drusilla](#drusilla)
 - [Vengeance](#vengeance)  
 
 # La situation
@@ -18,21 +20,29 @@ Plus de villes, plus d'événements
 - Seth travaille toujours pour les Sugarman
 - Nathan a mené une expédition punitive et a tué Nemo avec l'aide de ses hommes
 
+> [!NOTE]
+Les PJs n'ont pas encore visité la grotte, ils n'ont pas encore découvert la [bibliothèque](Inventeurs-de-folie#le-portail).  
+Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#uaxactun), mais se sont renseignés sur les principales choses à savoir.
+
 # Chronologie
-- J-7 : Galienus Harteaux revient à Précipice, prêt à se venger de Hilderic Dahmer. Il va voir un Inventeur pour qu'il lui fabrique une sorte de bombe
-- J-2 : les gamins volent les masques
+- J-7 : 
+  - Galienus Harteaux revient à Précipice, prêt à se venger de Hilderic Dahmer
+  - Il pille sa propre maison pendant la nuit et va voir un Inventeur pour qu'il lui fabrique une sorte de bombe
+- J-2 :
+  - Limace vole les masques à Drusilla
+  - Les Nottle déclarent un vol dans leur domicile
 - J-1
   - Drusilla annonce son échec à Absolom
   - Les gamins font leur premier cambriolage pendant la nuit
 - J
   - Drusilla engage indirectement Seth pour retrouver le voleur
   - Isabella croise Drusilla, encore marquée de son combat. Elle peut remarquer que les relations entre Absolom Valori et Drusilla sont tendues
+  - Waltraud vient voir Isabella pour parler avec elle du comportement étrange de certains compagnons élémentaires, qui sont perturbés
   - Les gamins pillent Eckert et trouvent le jouet. Limace le donne à sa soeur Sigi. Dans la nuit, un incendie prend soudainement et tue Sigi
-  - Waltraud vient voir Isabella pour parler avec elles du comportement étrange de certains compagnons élémentaires, qui sont perturbés
 - J+1
   - Nathan est mis sur l'affaire
-  - Galienus va chercher sa bombe chez Eckert, qui ne l'a plus. Galienus le frappe et s'en va
-  - Dans la nuit, Drusilla met le masque de la Chasseuse et commence à traquer les autres masques. Elle retrouve Cuillère et lui prend le masque, non sans blesser le gamin mortellement
+  - Galienus va chercher sa bombe chez Eckert, qui ne l'a plus. Galienus le frappe et s'en va, fou de rage
+  - Dans la nuit, Drusilla met le masque de la Chasseuse et commence à traquer les autres masques. Elle retrouve Cuillère et lui prend le masque, non sans le blesser mortellement
 - J+2
   - Drusilla donne le masque de Cuillère à Absolom
   - Drusilla chasse encore et retrouve Myrtille et Limace. Après un affrontement, Myrtille est blessée, mais les gamins s'en sortent tout juste. Ils ne comprennent pas où est passé Cuillère
@@ -40,18 +50,14 @@ Plus de villes, plus d'événements
  - Drusilla retrouve Myrtille, qui ne lui résiste pas. Elle s'empare de son masque, mais la Chasseuse prend le dessus. Elle revient chez elle et n'enlève le masque qu'au prix d'un grand effort.
 - J+4
   - Drusilla donne le masque de Myrtille à Absolom. Celui-ci détecte que son comportement a changé. Il décide de la faire éliminer après cette histoire
-  - Drusilla met le masque de la Chasseuse une ultime fois et tue Limace. La Chasseuse est consciente qu'elle est en danger et part s'attaquer directement à Absolom
+  - Drusilla met le masque de la Chasseuse une ultime fois, retrouve et tue Limace. La Chasseuse est consciente qu'elle est en danger et part s'attaquer directement à Absolom
 
-> [!NOTE]
-Les PJs n'ont pas encore visité la grotte, ils n'ont pas encore découvert la [bibliothèque](Inventeurs-de-folie#le-portail).  
-Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#uaxactun), mais se sont renseignés sur les principales choses à savoir.
-
-# 🔬 En cage
+# En cage
 Seth se réveille en sursaut dans une cage, au milieu d'un bric-à-brac, en pleine nuit.  
-Un vieil homme le regarde, étonné, l'air un peu fou. Il balbutie dans sa barbe et n'a pas l'air de savoir ce qu'il doit faire. C'est [Pyrius Brats](Inventeurs-de-folie#trafic-de-gailletin). Seth est la victime de sa dernière invention, une cage Nae. A sa place, il y a quelques secondes, se trouvait un cochon.  
+Un vieil homme le regarde, étonné, l'air un peu fou. Il balbutie dans sa barbe et n'a pas l'air de savoir ce qu'il doit faire. C'est [Pyrius Brats](Inventeurs-de-folie#trafic-de-gailletin). Seth est la victime de sa dernière invention, une cage Nae. A sa place, il y a quelques secondes, se trouvait un cochon, qui est maintenant dans son lit.  
 A Seth de s'en sortir...
 
-# 🎭 Les masques
+# Les masques
 Drusilla Kettel, une élémentaliste de l'Académie, dévouée à Absolom Valori, doit récupérer un colis dans le bas quartier pour le compte de son mentor. Son contact, un certain Flash, travaille pour Die Familie. Il ne sait rien sur le contenu du colis, il a simplement obéi aux ordres.
 
 Drusilla, sûr d'elle, ne prend pas spécialement de précaution et lors de son retour en pleine nuit, elle se fait attaquer par des brigands. Surprise, elle laisse le colis sans surveillance, pour se défendre. Limace, témoin, en profite pour chiper la boîte et en sort les masques. Il laisse le masque du chasseur, car celui-ci ne lui inspire instinctivement pas confiance.
@@ -105,7 +111,7 @@ Absolom est fou de rage que l'opération ait échoué. Il menace Drusilla et lui
 > - Protection magique (2)
 </details>
 
-# 🧨 Vengeance
+# Vengeance
 Il y a un peu moins de 10 ans, Hilderic Dahmer, un cousin éloigné de Nikolas Dahmer, a fricoté avec Beatrice Harteaux, sous le nez de Galienus Harteaux, son mari. Hilderic était ami de la famille et faisait passer leur relation pour des visites de courtoisie, la famille Harteaux étant vassale de la famille Dahmer.
 
 Beatrice est tombée enceinte. Mais à la naissance, le bébé avait une tâche de naissance sur le coude, identique à celle que portait Hilderic.
@@ -119,11 +125,11 @@ Cependant, les choses dérapent lorsque les gamins masqués volent le jouet méc
 
 > [!TIP]
 Pour remonter jusqu'à Galienus, il faut que les gamins avouent avoir volé le jouet chez Eckert. Celui-ci, blessé de l'altercation avec son client mécontent, pourra décrire un homme triplement balafré, un peu instable. Il avait un accent d'ici mais pas vraiment. Malgré ses habits de moyenne qualité, il a mis l'argent sur la table sans hésitation. Eckert devait faire envoyer le colis à l'adresse de Dahmer.  
-De plus, les propriétaires de la maison de Galienus, Jorge et Sylvia Nottle, ont déclaré un vol à leur domicile. Le bureau a été fouillé, mais aucune trace d'effraction. En effet, la maison possède une entrée secrète (que personne n'a trouvée jusque-là) du jardin vers le bureau. Seule de la terre peut-être retrouvée sur les lieux du vol
+De plus, les propriétaires de la maison de Galienus, Jorge et Sylvia Nottle, ont déclaré un vol à leur domicile. Le bureau a été fouillé, mais aucune trace d'effraction. En effet, la maison possède une entrée secrète (que personne n'a trouvée jusque-là) du jardin vers le bureau. Seule de la terre peut-être retrouvée sur les lieux du vol. les Nottle habitent dans le même quartier que Isabella. Elle sait que la maison a été abandonnée puis rachetée par les Nottle il y a quelques années
 
 <details>
 <summary>Hilderic Dahmer</summary>
-Dahmer est un homme séduisant et athéltique d'environ 45 ans. Très courtois, il sait déchiffrer les gens et détecter leurs faiblesses. Il habite une magnifique villa toute en métal, à la gloire de sa fortunée famille (dont il n'est qu'un simple rouage)
+Dahmer est un homme séduisant et athlétique d'environ 45 ans. Très courtois, il sait déchiffrer les gens et détecter leurs faiblesses. Il habite une magnifique villa toute en métal, à la gloire de sa fortunée famille (dont il n'est qu'un simple rouage)
 
 > _Perspicace, Charmeur_  
 > Epée(1D6+1), 10 PV, 0 Armure
