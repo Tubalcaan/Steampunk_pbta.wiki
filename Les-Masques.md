@@ -99,8 +99,8 @@ Absolom est fou de rage que l'opération ait échoué. Il menace Drusilla et lui
 <details>
 <summary>Chasseuse</summary>
 
-> _Possédée, Rapide_  
-> Poings(1D6), 12 PV, 1 Armure
+> _Possédée, Rapide, Animale_  
+> Toutes armes, 12 PV, 1 Armure
 > - Boule de feu (1D6)
 > - Protection magique (2)
 </details>
@@ -126,7 +126,7 @@ De plus, les propriétaires de la maison de Galienus, Jorge et Sylvia Nottle, on
 Dahmer est un homme séduisant et athéltique d'environ 45 ans. Très courtois, il sait déchiffrer les gens et détecter leurs faiblesses. Il habite une magnifique villa toute en métal, à la gloire de sa fortunée famille (dont il n'est qu'un simple rouage)
 
 > _Perspicace, Charmeur_  
-> Poings(1D6+1), 10 PV, 0 Armure
+> Epée(1D6+1), 10 PV, 0 Armure
 > - Trouver les failles
 > - Convaincre
 </details>
@@ -140,6 +140,14 @@ Eckert est un homme dans la force de l'âge, portant des lunettes et des cheveux
 > - Sauver sa peau
 </details>
 
+<details>
+<summary>Galienus Harteaux</summary>
+Galienus est un homme brisé. Il a soif de vengeance et pense qu'elle lui apportera la paix et lui fera oublier sa culpabilité. Il a eu une vie dure hors de Précipice et a ruminé son plan depuis des mois
+
+> _Acharné, Au bout du rouleau_  
+> Poings(1D6-1), 8 PV, 0 Armure
+> - Se venger
+</details>
 
 
 
