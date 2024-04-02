@@ -13,6 +13,7 @@
 > - rituel sacrificiel
 > - des prisonniers de Perspiris
 > - un prêtre qui abuse de son pouvoir
+> - Un fuyard, qui prétend avoir été banni pour un crime qu'il n'a pas commis
 
 # Sommaire
 - [La situation](#la-situation)  
