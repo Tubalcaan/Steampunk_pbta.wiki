@@ -35,7 +35,7 @@ Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#u
   - Drusilla engage indirectement Seth pour retrouver le voleur
   - Isabella croise Drusilla, encore marquée de son combat. Elle peut remarquer que les relations entre Absolom Valori et Drusilla sont tendues
   - Waltraud vient voir Isabella pour parler avec elle du comportement étrange de certains compagnons élémentaires, qui sont perturbés
-  - Les gamins pillent Eckert et trouvent le jouet. Limace le donne à sa soeur Sigi. Dans la nuit, un incendie prend soudainement et tue Sigi
+  - Les gamins pillent Eckert et trouvent le jouet. Limace le donne à sa soeur Sigi. Dans la nuit, un incendie prend soudainement et tue Sigi. Limace et les autres se cachent dans Précipice et accusent le coup
 - J+1
   - Nathan est mis sur l'affaire
   - Galienus va chercher sa bombe chez Eckert, qui ne l'a plus. Galienus le frappe et s'en va, fou de rage
