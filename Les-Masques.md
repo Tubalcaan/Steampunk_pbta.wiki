@@ -6,6 +6,16 @@
 > Ajouter des intrigues dans la partie Tixal, si les PJs décident de monter une expédition  
 Plus de villes, plus d'événements
 
+Tixal
+- une action d'un PJ entraîne la colère d'un esprit local
+- un village attaqué par des pillards ou par un village ennemi (trouver une vieille rancune)
+- les PJs trouvent par hasard un couple en fuite (déterminer qui ils sont)
+- un lieu caché/ancien qui renferme un secret lié aux esprits
+- un village maudait par un esprit mécontent
+- chasse à l'homme sur un fuyard
+- rituel sacrificiel
+- des prisonniers de Perspiris
+
 - [La situation](#la-situation)  
 - [Chronologie](#chronologie)  
 - [En cage](#en-cage)  
