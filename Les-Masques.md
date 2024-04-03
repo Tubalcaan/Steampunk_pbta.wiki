@@ -37,23 +37,23 @@ Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#u
   - Isabella croise Drusilla, encore marquée de son combat. Elle peut remarquer que les relations entre Absolom Valori et Drusilla sont tendues
   - Les gamins pillent de nouveau une échoppe de gâteaux
 - J+1
-  - Drusilla essaie le masque du Chasseur et apprend à utiliser ses pouvoirs. Elle comprend qu'elle peut utiliser le masque pour trouver les autres
+  - Drusilla essaie le masque de la Mama et apprend à utiliser ses pouvoirs. Elle comprend qu'elle peut utiliser le masque pour trouver les autres
   - Les gamins pillent Eckert et trouvent le jouet. Limace le donne à sa soeur Sigi. Dans la nuit, un incendie prend soudainement et tue Sigi. Limace et les autres se cachent dans Précipice et accusent le coup
 - J+2
   - Nathan est mis sur l'affaire de l'incendie
   - Waltraud vient voir Isabella pour parler avec elle du comportement étrange de certains compagnons élémentaires, qui sont perturbés
   - Galienus va chercher sa bombe chez Eckert, qui ne l'a plus. Galienus le frappe et s'en va, fou de rage
-  - Dans la nuit, Drusilla met le masque de la Chasseuse et commence à traquer les autres masques. Elle retrouve Cuillère et lui prend le masque, non sans le blesser mortellement
+  - Dans la nuit, Drusilla met le masque de la Mama et commence à traquer les autres masques. Elle retrouve Cuillère et lui prend le masque, non sans le blesser mortellement
   - Dans la nuit, Galienus retente un cambriolage chez lui et manque de se faire prendre. Les Nottle peuvent donner une description sommaire de leur agresseur, un homme avec 3 balafres sur le visage. Il a pris une arme à feu
 - J+3
   - A partir de là, Galienus traîne toujours autour de la demeure de Dahmer. Il inspecte leurs faits et gestes, pour se donner la force d'intervenir physiquement lui-même. S'il n'est pas arrêté, il finira par tenter de tuer Jonas
   - Drusilla donne le masque de Cuillère à Absolom
   - Drusilla chasse encore et retrouve Myrtille et Limace. Après un affrontement, Myrtille est blessée, mais les gamins s'en sortent tout juste. Ils ne comprennent pas où est passé Cuillère
 - J+4
-  - Drusilla retrouve Myrtille, qui ne lui résiste pas. Elle s'empare de son masque, mais la Chasseuse prend le dessus. Elle revient chez elle et n'enlève le masque qu'au prix d'un grand effort.
+  - Drusilla retrouve Myrtille, qui ne lui résiste pas. Elle s'empare de son masque, mais la Mama prend le dessus. Elle revient chez elle et n'enlève le masque qu'au prix d'un grand effort.
 - J+5
   - Drusilla donne le masque de Myrtille à Absolom. Celui-ci détecte que son comportement a changé. Il décide de la faire éliminer après cette histoire
-  - Drusilla met le masque de la Chasseuse une ultime fois, retrouve et tue Limace. La Chasseuse est consciente qu'elle est en danger et part s'attaquer directement à Absolom
+  - Drusilla met le masque de la Mama une ultime fois, retrouve et tue Limace. La Mama est consciente qu'elle est en danger et part s'attaquer directement à Absolom
 
 # En cage
 Seth se réveille en sursaut dans une cage, au milieu d'un bric-à-brac, en pleine nuit.  
@@ -63,9 +63,9 @@ A Seth de s'en sortir...
 # Les masques
 Drusilla Kettel, une élémentaliste de l'Académie, dévouée à Absolom Valori, doit récupérer un colis dans le bas quartier pour le compte de son mentor. Son contact, un certain Flash, travaille pour Die Familie. Il ne sait rien sur le contenu du colis, il a simplement obéi aux ordres.
 
-Drusilla, sûr d'elle, ne prend pas spécialement de précaution et lors de son retour en pleine nuit, elle se fait attaquer par des brigands. Surprise, elle laisse le colis sans surveillance, pour se défendre. Limace, témoin, en profite pour chiper la boîte et en sort les masques. Il laisse le masque du chasseur, car celui-ci ne lui inspire instinctivement pas confiance.
+Drusilla, sûr d'elle, ne prend pas spécialement de précaution et lors de son retour en pleine nuit, elle se fait attaquer par des brigands. Surprise, elle laisse le colis sans surveillance, pour se défendre. Limace, témoin, en profite pour chiper la boîte et en sort les masques. Il laisse le masque da la Mama, car celui-ci ne lui inspire instinctivement pas confiance.
 
-Malgré ses blessures, Drusilla met les brigands en fuite grâce à ses pouvoirs et retrouve la boîte éventrée et pratiquement vide. Elle voit alors le masque du Chasseur, qui l'appelle. Elle le prend pour elle. Après tout, quitte à avoir raté sa mission, autant y gagner quelque chose. Elle est dès lors tiraillée entre sa loyauté envers Absolom et l'emprise du masque sur elle, qui lui donne force et confiance.
+Malgré ses blessures, Drusilla met les brigands en fuite grâce à ses pouvoirs et retrouve la boîte éventrée et pratiquement vide. Elle voit alors le masque da la Mama, qui l'appelle. Elle le prend pour elle. Après tout, quitte à avoir raté sa mission, autant y gagner quelque chose. Elle est dès lors tiraillée entre sa loyauté envers Absolom et l'emprise du masque sur elle, qui lui donne force et confiance.
 
 De son côté, Limace raconte ce qu'il s'est passé à son gang. Ils décident de s'amuser avec les masques et découvrent leurs nouveaux pouvoirs. Grâce à ceux-ci, les gamins commencent à cambrioler différentes victimes, sans jamais se faire prendre. Ils sont sans aucune attache, donc difficiles à retrouver par des moyens classiques. Ils vivent dans un trou de souris non loin des quartiers des plaisirs.
 
@@ -105,9 +105,10 @@ Absolom est fou de rage que l'opération ait échoué. Il menace Drusilla et lui
 </details>
 
 <details>
-<summary>Chasseuse</summary>
+<summary>Mama</summary>
+La Mama veut retrouver ses masques. Elle est prête à tout pour ça
 
-> _Possédée, Rapide, Forte, Animale_  
+> _Possédée, Rapide, Forte_  
 > Toutes armes, 16 PV, 1 Armure
 > - Sortilège simple : Boule de feu (1D6) / Protection magique (2)
 > - Instinct de chasse
