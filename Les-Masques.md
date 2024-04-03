@@ -74,10 +74,10 @@ Les masques sont des reliques magiques, datant de l'ère précédente.
 
 | Masque | Image | Description | Effet |
 | :--- | :--- | :--- | :--- |
-| Degarde |  |   | Vol sur une dizaines de mètres |
-| Tereti |  |  | Agit plus vite |
-| Pierrey |  |  | Invisible pendant quelques secondes |
-| Prolion |  |  | Physique renforcé |
+| Degarde | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/masque_degarde.png" width="150"/> | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/porteur_degarde.png" width="150"/> | Vol sur une dizaines de mètres |
+| Tereti | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/masque_tereti.png" width="150"/> | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/porteur_tereti.png" width="150"/> | Agit plus vite |
+| Pierrey | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/masque_pierrey.png" width="150"/> | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/porteur_pierrey.png" width="150"/> | Invisible pendant quelques secondes |
+| Prolion | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/masque_prolion.png" width="150"/> | <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/porteur_prolion.png" width="150"/> | Physique renforcé |
 | Mama | Le masque en vieille peau humaine racornie affiche des scarifications et des marques de brûlure | Le porteur semble plus vieux mais encore fort. Il change aussi de visage, un mélange entre le visage du masque et son visage d'origine. Il prend une stature plus dangereuse | Le porteur est plus agile et plus fort. Il dégage une aura de confiance et de détermination, qui effraie les animaux et qui le dépasse lui-même, l'empêchant de discerner le bien du mal. Il ressent instinctivement la direction vers laquelle se trouve un masque de son choix. |
 
 ## Les gamins
