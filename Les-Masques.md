@@ -1,4 +1,4 @@
-> **Lieu** : Précipice
+> **Lieu** : Précipice  
 **Avancée globale** : existence de reliques  
 **Forces en présence** : Infinis  
 
