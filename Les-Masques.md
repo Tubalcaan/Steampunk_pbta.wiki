@@ -72,20 +72,20 @@ De son côté, Limace raconte ce qu'il s'est passé à son gang. Ils décident d
 ## Masques
 Les masques sont des reliques magiques, datant de l'ère précédente.
 
-| Masque | Description | Effet |
-| :--- | :--- | :--- |
-| 🦉 Hibou | Le masque en bois, rond, est légèrement duveteux et 2 grands trous font place pour les yeux. Le porteur a de grands yeux et est recouvert d'un duvet de plumes. Ses ongles sont légèrement plus crochus | Vision infra-rouge et vol sur quelques mètres |
-| 🐰 Lapin | Le masque oblongue, en cuir, est surmonté de 2 excroissances ressemblant à des oreilles. Le porteur voit pousser 2 grandes oreilles sur sa tête. Il parle plus vite, réagit plus vite et a la bougeotte. Son corps est légèrement poilu. | Le porteur court plus vite et réagit globalement plus rapidement |
-| 🦊 Renard | Le masque pointu métallique arbore des grandes moustaches chromées. Le porteur devient roux et son visage s'allonge, des touffes de poils doux parcourent son corps, des griffes remplacent ses ongles | Le porteur, s'il ne bouge pas, est quasiment indétectable dans l'obscurité. Ses griffes sont des armes |
-| 🐗 Sanglier | Un groin proéminent saille du masque en terre cuite. Des poils grisâtres parsèment le masque. Le porteur gagne en corpulence. Un pelage dru et gris le recouvre. Son regard est impressionnant | Le porteur est plus fort et plus résistant. Il inspire la peur à ses adversaires et la confiance à ses suivants |
-| 🏹 Chasseur | Le masque en peau humaine affiche des scarifications et des marques de brûlure. Le porteur semble plus grand. Il change aussi de visage, un mélange entre le visage du masque et son visage d'origine. Il prend une stature plus animale | Le porteur est plus agile et plus fort. Il dégage une aura de confiance et de détermination, qui effraie les animaux et qui le dépasse lui-même, l'empêchant de discerner le bien du mal. Il ressent instinctivement la direction vers laquelle se trouve un masque de son choix. |
+| Masque | Image | Description | Effet |
+| :--- | :--- | :--- | :--- |
+| Degarde |  |   | Vol sur une dizaines de mètres |
+| Tereti |  |  | Agit plus vite |
+| Pierrey |  |  | Invisible pendant quelques secondes |
+| Prolion |  |  | Physique renforcé |
+| Mama | Le masque en vieille peau humaine racornie affiche des scarifications et des marques de brûlure | Le porteur semble plus vieux mais encore fort. Il change aussi de visage, un mélange entre le visage du masque et son visage d'origine. Il prend une stature plus dangereuse | Le porteur est plus agile et plus fort. Il dégage une aura de confiance et de détermination, qui effraie les animaux et qui le dépasse lui-même, l'empêchant de discerner le bien du mal. Il ressent instinctivement la direction vers laquelle se trouve un masque de son choix. |
 
 ## Les gamins
 | Gamin | Description | Masque de prédilection |
 | :--- | :--- | :--- |
-| Limace (Jérom) | Limace est un adolescent d'environ 15 ans. C'est un peu le chef du petit gang. C'est lui qui propose les "coups". Il a une petite soeur, Sigi, qu'il adore et pour qui il ferait tout, mais qui ne fait pas partie du gang | Sanglier |
-| Myrtille (Phila) | Du haut de ses 12 ans, Myrtille a du franc-parler et sait se faire respecter des garçons. Elle est la conscience de l'équipe et canalise Limace. Elle traîne souvent dans le quartier de Seth | Hibou |
-| Cuillère (Sam) | Cuillère a 11 ans et suit le groupe. Il est prêt à tout pour plaire à Limace, qui en fait ce qu'il veut. Mais devant le danger, il n'en mène pas toujours large | Lapin |
+| Limace (Jérom) | Limace est un adolescent d'environ 15 ans. C'est un peu le chef du petit gang. C'est lui qui propose les "coups". Il a une petite soeur, Sigi, qu'il adore et pour qui il ferait tout, mais qui ne fait pas partie du gang | Prolion |
+| Myrtille (Phila) | Du haut de ses 12 ans, Myrtille a du franc-parler et sait se faire respecter des garçons. Elle est la conscience de l'équipe et canalise Limace. Elle traîne souvent dans le quartier de Seth | Degarde |
+| Cuillère (Sam) | Cuillère a 11 ans et suit le groupe. Il est prêt à tout pour plaire à Limace, qui en fait ce qu'il veut. Mais devant le danger, il n'en mène pas toujours large | Tereti |
 
 ## Drusilla
 Isabella connaît Drusilla de vue. Tout le monde sait que Drusilla est dévouée à Absolom Valori et qu'elle lui sert de bras droit. Un matin, Isabella croise Drusilla, qui porte des blessures. Elle a l'air fatiguée. Elle prétend être tombée.
@@ -128,7 +128,7 @@ Il commande ensuite un jouet piégé à un Inventeur sans scrupule, Thomas Ecker
 Cependant, les choses dérapent lorsque les gamins masqués volent le jouet mécanique piégé chez Eckert. Limace le donne à sa petite soeur Sigi. Quelques heures plus tard, l'habitation prend feu violemment et Sigi périt dans les flammes.
 
 > [!TIP]
-Des débris du jouet sont trouvables dans le refuge des gamins, à côté du corps calciné de Sigi. Dans la pièce, on peut aussi trouver une sorte de masque métallique, déformé par la chaleur, qui ressemble à une tête de renard.
+Des débris du jouet sont trouvables dans le refuge des gamins, à côté du corps calciné de Sigi. Dans la pièce, on peut aussi trouver une sorte de masque en bois très dur, à moitié cassé, le masque de Pierrey.
 
 > [!TIP]
 Pour remonter jusqu'à Galienus, il faut que les gamins avouent avoir volé le jouet chez Eckert. Celui-ci, blessé de l'altercation avec son client mécontent, pourra décrire un homme triplement balafré, un peu instable. Il avait un accent d'ici mais pas vraiment. Malgré ses habits de moyenne qualité, il a mis l'argent sur la table sans hésitation. Eckert devait faire envoyer le colis à l'adresse de Dahmer.  
