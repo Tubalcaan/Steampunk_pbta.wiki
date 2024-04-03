@@ -22,32 +22,36 @@ Les PJs n'ont pas encore visité la grotte, ils n'ont pas encore découvert la [
 Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#uaxactun), mais se sont renseignés sur les principales choses à savoir.
 
 # Chronologie
-- J-7 : 
+- J-6 : 
   - Galienus Harteaux revient à Précipice, prêt à se venger de Hilderic Dahmer
   - Il pille sa propre maison pendant la nuit et va voir un Inventeur pour qu'il lui fabrique une sorte de bombe
 - J-5 :
-  - Limace vole les masques à Drusilla
   - Les Nottle déclarent un vol dans leur domicile
+- J-2
+  - Dans la nuit, Limace vole les masques à Drusilla
 - J-1
   - Drusilla annonce son échec à Absolom
   - Les gamins font leur premier cambriolage pendant la nuit, une échoppe de gâteaux
 - J
   - Drusilla engage indirectement Seth pour retrouver le voleur
   - Isabella croise Drusilla, encore marquée de son combat. Elle peut remarquer que les relations entre Absolom Valori et Drusilla sont tendues
-  - Waltraud vient voir Isabella pour parler avec elle du comportement étrange de certains compagnons élémentaires, qui sont perturbés
-  - Les gamins pillent Eckert et trouvent le jouet. Limace le donne à sa soeur Sigi. Dans la nuit, un incendie prend soudainement et tue Sigi. Limace et les autres se cachent dans Précipice et accusent le coup
+  - Les gamins pillent de nouveau une échoppe de gâteaux
 - J+1
-  - Nathan est mis sur l'affaire
+  - Drusilla essaie le masque du Chasseur et apprend à utiliser ses pouvoirs. Elle comprend qu'elle peut utiliser le masque pour trouver les autres
+  - Les gamins pillent Eckert et trouvent le jouet. Limace le donne à sa soeur Sigi. Dans la nuit, un incendie prend soudainement et tue Sigi. Limace et les autres se cachent dans Précipice et accusent le coup
+- J+2
+  - Nathan est mis sur l'affaire de l'incendie
+  - Waltraud vient voir Isabella pour parler avec elle du comportement étrange de certains compagnons élémentaires, qui sont perturbés
   - Galienus va chercher sa bombe chez Eckert, qui ne l'a plus. Galienus le frappe et s'en va, fou de rage
   - Dans la nuit, Drusilla met le masque de la Chasseuse et commence à traquer les autres masques. Elle retrouve Cuillère et lui prend le masque, non sans le blesser mortellement
-  - Dans la nuit, Galienus retente un cambriolage chez lui et manque de se faire prendre. Les Nottle peuvent donner une description sommaire de leur agresseur. Le voleur a pris une arme à feu
-- J+2
+  - Dans la nuit, Galienus retente un cambriolage chez lui et manque de se faire prendre. Les Nottle peuvent donner une description sommaire de leur agresseur, un homme avec 3 balafres sur le visage. Il a pris une arme à feu
+- J+3
   - A partir de là, Galienus traîne toujours autour de la demeure de Dahmer. Il inspecte leurs faits et gestes, pour se donner la force d'intervenir physiquement lui-même. S'il n'est pas arrêté, il finira par tenter de tuer Jonas
   - Drusilla donne le masque de Cuillère à Absolom
   - Drusilla chasse encore et retrouve Myrtille et Limace. Après un affrontement, Myrtille est blessée, mais les gamins s'en sortent tout juste. Ils ne comprennent pas où est passé Cuillère
-- J+3
-  - Drusilla retrouve Myrtille, qui ne lui résiste pas. Elle s'empare de son masque, mais la Chasseuse prend le dessus. Elle revient chez elle et n'enlève le masque qu'au prix d'un grand effort.
 - J+4
+  - Drusilla retrouve Myrtille, qui ne lui résiste pas. Elle s'empare de son masque, mais la Chasseuse prend le dessus. Elle revient chez elle et n'enlève le masque qu'au prix d'un grand effort.
+- J+5
   - Drusilla donne le masque de Myrtille à Absolom. Celui-ci détecte que son comportement a changé. Il décide de la faire éliminer après cette histoire
   - Drusilla met le masque de la Chasseuse une ultime fois, retrouve et tue Limace. La Chasseuse est consciente qu'elle est en danger et part s'attaquer directement à Absolom
 
@@ -71,10 +75,10 @@ Les masques sont des reliques magiques, datant de l'ère précédente.
 | Masque | Description | Effet |
 | :--- | :--- | :--- |
 | 🦉 Hibou | Le masque en bois, rond, est légèrement duveteux et 2 grands trous font place pour les yeux. Le porteur a de grands yeux et est recouvert d'un duvet de plumes. Ses ongles sont légèrement plus crochus | Vision infra-rouge et vol sur quelques mètres |
-| 🐰 Lapin | Le masque oblongue, en cuir, est surmonté de 2 excroissances ressemblant à des oreilles. Le porteur voit pousser 2 grandes oreilles sur sa tête. Il parle plus vite, réagit plus vite et a la bougeotte. Son corps est légèrement poilu. | Rapidité. Le porteur ne peut pas être surpris à proximité |
-| 🦊 Renard | Le masque pointu métallique arbore des grandes moustaches chromées. Le porteur devient roux et son visage s'allonge, des touffes de poils drus parcourent son corps, des griffes remplacent ses ongles | Le porteur, s'il ne bouge pas, est quasiment indétectable dans l'obscurité. Ses griffes sont des armes |
-| 🐗 Sanglier | Un groin proéminent saille du masque en terre cuite. Des poils grisâtres parsèment le masque. Le porteur gagne en corpulence. Un pelage dru et gris le recouvre | Le porteur est plus fort et plus résistant. Il inspire la peur à ses adversaires et la confiance à ses suivants |
-| 🏹 Chasseur | Le masque en peau humaine affiche des scarifications et des marques de brûlure. Le porteur semble plus grand. Il change aussi de visage, un mélange entre le visage du masque et son visage d'origine. Il prend une apparence plus animale | Le porteur est plus agile et plus fort. Il dégage une aura de confiance et de détermination, qui effraie les animaux et qui le dépasse lui-même, l'empêchant de discerner le bien du mal. Il ressent instinctivement la direction vers laquelle se trouve un masque de son choix. |
+| 🐰 Lapin | Le masque oblongue, en cuir, est surmonté de 2 excroissances ressemblant à des oreilles. Le porteur voit pousser 2 grandes oreilles sur sa tête. Il parle plus vite, réagit plus vite et a la bougeotte. Son corps est légèrement poilu. | Le porteur court plus vite et réagit globalement plus rapidement |
+| 🦊 Renard | Le masque pointu métallique arbore des grandes moustaches chromées. Le porteur devient roux et son visage s'allonge, des touffes de poils doux parcourent son corps, des griffes remplacent ses ongles | Le porteur, s'il ne bouge pas, est quasiment indétectable dans l'obscurité. Ses griffes sont des armes |
+| 🐗 Sanglier | Un groin proéminent saille du masque en terre cuite. Des poils grisâtres parsèment le masque. Le porteur gagne en corpulence. Un pelage dru et gris le recouvre. Son regard est impressionnant | Le porteur est plus fort et plus résistant. Il inspire la peur à ses adversaires et la confiance à ses suivants |
+| 🏹 Chasseur | Le masque en peau humaine affiche des scarifications et des marques de brûlure. Le porteur semble plus grand. Il change aussi de visage, un mélange entre le visage du masque et son visage d'origine. Il prend une stature plus animale | Le porteur est plus agile et plus fort. Il dégage une aura de confiance et de détermination, qui effraie les animaux et qui le dépasse lui-même, l'empêchant de discerner le bien du mal. Il ressent instinctivement la direction vers laquelle se trouve un masque de son choix. |
 
 ## Les gamins
 | Gamin | Description | Masque de prédilection |
@@ -95,7 +99,7 @@ Absolom est fou de rage que l'opération ait échoué. Il menace Drusilla et lui
 <details>
 <summary>Drusilla Kettell</summary>
 
-> _Possédée_  
+> _Dévouée, Hautaine_  
 > Poings(1D6-2), 6 PV, 0 Armure
 > - Sortilège simple : Boule de feu (1D6) / Protection magique (2)
 </details>
@@ -116,7 +120,7 @@ Beatrice est tombée enceinte. Mais à la naissance, le bébé avait une tâche 
 
 Fou de rage, Galienus voulut tuer l'enfant, mais Beatrice s'interposa, lui griffa le visage jusqu'au sang, mais il la tua, aveuglé de colère. Il s'enfuit de Précipice, laissant l'enfant et disparut pendant près de 10 ans. Mais l'envie de vengeance ne le quitta pas.
 
-L'enfant, Jonas, fut recueilli par Hilderic, son "parrain", qui l'éleva comme son fils (ce qu'il était). Hilderic eut la promesse de silence de ses quelques servants.
+L'enfant, Jonas, fut recueilli par Hilderic, son "parrain", qui l'éleva comme son fils (ce qu'il était). Hilderic étouffa l'affaire, afin de garder le garçon avec lui.
 
 De retour à Précipice pour se venger, Galienus rentre dans son ancienne maison et pille quelques objets de valeur, qu'il revend.
 
@@ -124,10 +128,13 @@ Il commande ensuite un jouet piégé à un Inventeur sans scrupule, Thomas Ecker
 Cependant, les choses dérapent lorsque les gamins masqués volent le jouet mécanique piégé chez Eckert. Limace le donne à sa petite soeur Sigi. Quelques heures plus tard, l'habitation prend feu violemment et Sigi périt dans les flammes.
 
 > [!TIP]
+Des débris du jouet sont trouvables dans le refuge des gamins, à côté du corps calciné de Sigi. Dans la pièce, on peut aussi trouver une sorte de masque métallique, déformé par la chaleur, qui ressemble à une tête de renard.
+
+> [!TIP]
 Pour remonter jusqu'à Galienus, il faut que les gamins avouent avoir volé le jouet chez Eckert. Celui-ci, blessé de l'altercation avec son client mécontent, pourra décrire un homme triplement balafré, un peu instable. Il avait un accent d'ici mais pas vraiment. Malgré ses habits de moyenne qualité, il a mis l'argent sur la table sans hésitation. Eckert devait faire envoyer le colis à l'adresse de Dahmer.  
 
 > [!TIP]
-De plus, les propriétaires de la maison de Galienus, Jorge et Sylvia Nottle, ont déclaré un vol à leur domicile. Le bureau a été fouillé, mais aucune trace d'effraction. En effet, la maison possède une entrée secrète (que personne n'a trouvée jusque-là) du jardin vers le bureau, qu'on peut emprunter en bougeant une statue (qui ouvre un petit tunnel vers la maison). Seule de la terre peut-être retrouvée sur les lieux du vol. les Nottle habitent dans le même quartier que Isabella. Elle sait que la maison a été abandonnée puis rachetée par les Nottle il y a quelques années
+De plus, les propriétaires de la maison de Galienus, Jorge et Sylvia Nottle, ont déclaré un vol à leur domicile. Le bureau a été fouillé, mais aucune trace d'effraction. En effet, la maison possède une entrée secrète (que personne n'a trouvée jusque-là) du jardin vers le bureau, qu'on peut emprunter en bougeant une statue (qui ouvre un petit tunnel vers la maison). Seule de la terre peut-être retrouvée sur les lieux du vol. les Nottle habitent dans le même quartier que Isabella. Elle sait que la maison a été abandonnée puis rachetée par les Nottle il y a quelques années.
 
 <details>
 <summary>Hilderic Dahmer</summary>
