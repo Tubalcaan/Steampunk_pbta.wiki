@@ -70,7 +70,7 @@ Malgré ses blessures, Drusilla met les brigands en fuite grâce à ses pouvoirs
 De son côté, Limace raconte ce qu'il s'est passé à son gang. Ils décident de s'amuser avec les masques et découvrent leurs nouveaux pouvoirs. Grâce à ceux-ci, les gamins commencent à cambrioler différentes victimes, sans jamais se faire prendre. Ils sont sans aucune attache, donc difficiles à retrouver par des moyens classiques. Ils vivent dans un trou de souris non loin des quartiers des plaisirs.
 
 ## Masques
-Les masques sont des reliques magiques, datant de l'ère précédente.
+Les masques sont des reliques magiques, datant d'une ère précédente.
 
 | Masque | Image | Description | Effet |
 | :--- | :--- | :--- | :--- |
