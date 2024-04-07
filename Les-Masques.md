@@ -29,6 +29,7 @@ Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#u
   - Les Nottle déclarent un vol dans leur domicile
   - Galienus revend les objets du vols et va voir un Inventeur pour qu'il lui fabrique une sorte de bombe
 - J-2
+  - Dans la nuit, Drusilla transporte les masques et se fait attaquer
   - Dans la nuit, Limace vole les masques à Drusilla
 - J-1
   - Drusilla annonce son échec à Absolom
