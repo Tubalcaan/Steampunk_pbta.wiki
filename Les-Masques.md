@@ -111,8 +111,8 @@ Absolom est fou de rage que l'opération ait échoué. Il menace Drusilla et lui
 La Mama veut retrouver ses masques. Elle est prête à tout pour ça
 
 > _Possédée, Rapide, Forte_  
-> Toutes armes, 16 PV, 1 Armure
-> - Sortilège simple : Boule de feu (1D6) / Protection magique (2)
+> Toutes armes, 20 PV, 1 Armure
+> - Drain de vie
 > - Instinct de chasse
 </details>
 
