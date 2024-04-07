@@ -24,9 +24,10 @@ Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#u
 # Chronologie
 - J-6 : 
   - Galienus Harteaux revient à Précipice, prêt à se venger de Hilderic Dahmer
-  - Il pille sa propre maison pendant la nuit et va voir un Inventeur pour qu'il lui fabrique une sorte de bombe
+  - Il pille sa propre maison pendant la nuit
 - J-5 :
   - Les Nottle déclarent un vol dans leur domicile
+  - Galienus revend les objets du vols et va voir un Inventeur pour qu'il lui fabrique une sorte de bombe
 - J-2
   - Dans la nuit, Limace vole les masques à Drusilla
 - J-1
