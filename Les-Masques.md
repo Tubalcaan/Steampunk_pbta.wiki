@@ -65,9 +65,9 @@ A Seth de s'en sortir...
 # Les masques
 Drusilla Kettel, une élémentaliste de l'Académie, dévouée à Absolom Valori, doit récupérer un colis dans le bas quartier pour le compte de son mentor. Son contact, un certain Flash, travaille pour Die Familie. Il ne sait rien sur le contenu du colis, il a simplement obéi aux ordres.
 
-Drusilla, sûr d'elle, ne prend pas spécialement de précaution et lors de son retour en pleine nuit, elle se fait attaquer par des brigands. Surprise, elle laisse le colis sans surveillance, pour se défendre. Limace, témoin, en profite pour chiper la boîte et en sort les masques. Il laisse le masque da la Mama, car celui-ci ne lui inspire instinctivement pas confiance.
+Drusilla, sûr d'elle, ne prend pas spécialement de précaution et lors de son retour en pleine nuit, elle se fait attaquer par des brigands. Surprise, elle laisse le colis sans surveillance, pour se défendre. Limace, témoin, en profite pour chiper la boîte et en sort les masques. Il laisse le masque de la Mama, car celui-ci ne lui inspire instinctivement pas confiance.
 
-Malgré ses blessures, Drusilla met les brigands en fuite grâce à ses pouvoirs et retrouve la boîte éventrée et pratiquement vide. Elle voit alors le masque da la Mama, qui l'appelle. Elle le prend pour elle. Après tout, quitte à avoir raté sa mission, autant y gagner quelque chose. Elle est dès lors tiraillée entre sa loyauté envers Absolom et l'emprise du masque sur elle, qui lui donne force et confiance.
+Malgré ses blessures, Drusilla met les brigands en fuite grâce à ses pouvoirs et retrouve la boîte éventrée et pratiquement vide. Elle voit alors le masque de la Mama, qui l'appelle. Elle le prend pour elle. Après tout, quitte à avoir raté sa mission, autant y gagner quelque chose. Elle est dès lors tiraillée entre sa loyauté envers Absolom et l'emprise du masque sur elle, qui lui donne force et confiance.
 
 De son côté, Limace raconte ce qu'il s'est passé à son gang. Ils décident de s'amuser avec les masques et découvrent leurs nouveaux pouvoirs. Grâce à ceux-ci, les gamins commencent à cambrioler différentes victimes, sans jamais se faire prendre. Ils sont sans aucune attache, donc difficiles à retrouver par des moyens classiques. Ils vivent dans un trou de souris non loin des quartiers des plaisirs.
 
