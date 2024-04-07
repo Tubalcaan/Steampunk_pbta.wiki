@@ -131,6 +131,9 @@ Il commande ensuite un jouet piégé à un Inventeur sans scrupule, Thomas Ecker
 Cependant, les choses dérapent lorsque les gamins masqués volent le jouet mécanique piégé chez Eckert. Limace le donne à sa petite soeur Sigi. Quelques heures plus tard, l'habitation prend feu violemment et Sigi périt dans les flammes.
 
 > [!TIP]
+Les lieus des vols des gamins sont un peu abîmés, comme si des grandes créatures étaient entrées.
+
+> [!TIP]
 Des débris du jouet sont trouvables dans le refuge des gamins, à côté du corps calciné de Sigi. Dans la pièce, on peut aussi trouver une sorte de masque en bois très dur, à moitié cassé, le masque de Pierrey.
 
 > [!TIP]
