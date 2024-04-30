@@ -19,5 +19,9 @@ C'est lorsque les PJs souhaiteront aller voir Britt que la nuit précédente, Ab
 
 Ce que ne sait pas Absolom, c'est que Britt cachait certaines informations hors de chez elle, chez son amant... Mais c'est une autre histoire... Les PJs, qui auraient eu besoin de Britt, sont donc maintenant sur la piste de ce qui l'a tuée.
 
+Il faudra décrire
+- sa famille
+- qui a incendié la maison et pour quelles motivations
+
 > [!TIP]
 > Combat organisé pour Seth ?
