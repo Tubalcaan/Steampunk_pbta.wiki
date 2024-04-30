@@ -22,7 +22,6 @@
 - Une personne influente, qui en fait n'a pas la légitimité requise
 - Une personne en possession d'un objet rare / relique / objet magique
   - objet permettant de détecter les portails élémentaires
-- Des masques magiques de l'ancien temps, retrouvés par hasard et qui donnent des pouvoirs (utilisations comptées, certains sont ratés et ont des effets indésirables). Un masque maudit force le porteur à traquer les porteurs des autres masques
 - Grande chasse au trésor pour retrouver une pierre Nae gravée, trouvée il y a longtemps par un explorateur. Les PJs découvrent la rumeur par le meurtre d'un chasseur de trésor. Il y a plusieurs énigmes à résoudre et des adversaires à contenir.
 - Opposition entre les pro-technologies et les magiciens
 
