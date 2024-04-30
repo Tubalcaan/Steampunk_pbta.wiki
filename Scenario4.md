@@ -24,7 +24,7 @@ Il faut organiser le plan de protection, afin qu'il ne se fasse pas tuer par Gal
 
 # Les mines
 ## Voyage
-Au second jour, en fin d'après-midi, une tempête et un orage se lèvent. Les PJs sont pris de court et sont obligés de se réfugier dans un petit abri le long de la route
+Au second jour, en fin d'après-midi, une tempête et un orage se lèvent. Les PJs sont pris de court et sont obligés de se réfugier chez la famille d'un éleveur de chèvres, qu'ils ont croisé quelques heures auparavant
   - Crash d'un dirigeable, les PJs doivent sauver et recueillir les survivants. Le dirigeable contient une cargaison de pierres Nae. Visiblement parti du royaume tixal, les survivants préfèrent rester discrets sur leur voyage et leur cargaison. Ils viennent en réalité du Pol Vuh et évitent soigneusement les tixal en passant en hauteur. Cependant, le dirigeable était armé, notamment d'armes à feu et de filets (contre les aigles géants). Leur chef est Hiram Dévereaux, qui taira son identité (Clément Farrell). Ils essaieront pendant la nuit de faire taire tous les témoins...
   - Attaque d'élémentaires, qui suivaient le dirigeable. Ne pas oublier que les pierres contiennent une partie de l'énergie du pilier et de sa conscience
 - Se renseigner et aller voir Britt (au pire, Brats peut aiguiller les PJs vers elle)
