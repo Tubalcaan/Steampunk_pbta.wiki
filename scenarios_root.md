@@ -64,7 +64,7 @@ Ordre --> Portails
 </tr>
 <td colspan="2">
 
-Jehtro Engelbach est en fait un naturaliste qui est venu à connaître l'existence des descendants de l'Ordre. Il est un fervent partisan de rouvrir les portails, persuadé que ce serait dans le même temps un nouveau terrain de jeu, mais aussi un moyen de s'extraire de l'oppression des Nobles.  
+Jehtro Engelbach est en fait un naturaliste qui est venu à connaître l'existence des descendants de l'Ordre. Il est un fervent partisan de rouvrir les portails, persuadé que ce serait dans le même temps un nouveau terrain de jeu, mais aussi un moyen de s'extraire de l'oppression des Nobles. Il n'est donc pas un dissidents des Infinis, puisqu'il veut la même chose qu'Absolom. Mais, à la fin, il voudra récupérer tous les bénéfices.  
 Les Infinis s'intéressent à plusieurs sujets en parallèle
 - Tout ce qui concerne les pierres Nae
 - Tout ce qui concerne les reliques
