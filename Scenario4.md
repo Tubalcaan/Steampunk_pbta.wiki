@@ -6,6 +6,10 @@
 > - Aller aux mine avec Brats
 > - Le but est de découvrir le cadavre d'un dissident des Infinis.
 
+
+> [!TIP]
+> Combat organisé pour Seth ?
+
 Une histoire banale doit mener, au bout de plusieurs heures de jeu, à un cadavre. L'histoire banale n'est pas de retrouver le cadavre, mais bien d'arriver jusqu'à lui pour une toute autre raison.
 
 # Besoin de Britt della Ginevra
@@ -22,6 +26,3 @@ Ce que ne sait pas Absolom, c'est que Britt cachait certaines informations hors 
 Il faudra décrire
 - sa famille
 - qui a incendié la maison et pour quelles motivations
-
-> [!TIP]
-> Combat organisé pour Seth ?
