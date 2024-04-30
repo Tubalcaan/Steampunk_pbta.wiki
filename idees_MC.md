@@ -32,8 +32,6 @@ Les objets magiques sont forcément vieux pour plusieurs raisons
 
 A préciser que certains objets magiques ne sont pas fabriqués. Ils peuvent avoir reçu de la magie lors de l'Oubli.
 
-* Masques qui permettent de se changer en quelque chose. Peut-être enlevé ou non. Certains masques ont des effets indésirables, car ils sont des ratés de fabrication ou on tué leur porteur il y a longtemps. Les masques sont indestructibles et protégés contre la magie.
-
 ## Penser à :
 - objets Nae polymorphes
 - remplir les [forces en présence](groupes_MC)
