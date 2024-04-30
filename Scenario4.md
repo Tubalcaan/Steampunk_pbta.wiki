@@ -4,7 +4,14 @@
 > - Que faire des enfants (Limace et Myrtille) ?
 > - Plan de protection de Hilderic Dahmer
 > - Aller aux mine avec Brats
-> - Le but est de découvrir le cadavre d'un dissident des Infinis.
+
+- Conséquences de la perte des masques par Absolom
+  - recherche de ce qui est arrivé à Drusilla
+- Aller aux mines avec Brats
+  - Péripéties sur le trajet
+  - Intrigues aux mines
+- Trouver la caverne avec le livre
+- Se renseigner et aller voir Britt
 
 
 > [!TIP]
