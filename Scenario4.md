@@ -57,11 +57,17 @@ Le coffre (contenant les pierres Nae) est gardé quasi tout le temps par les 2 f
 
 Si certaines personnes se montrent trop curieuses, l'équipage tentera de leur faire peur ou pourra même en venir à la violence. Ils savent que Nathan est un Gardien, mais ils préfèreront éliminer tout le monde plutôt que de dévoiler leur trafic.
 
+> [!IMPORTANT]
+Faire les fiches des membres d'équipage
+
 ### Attaque d'élémentaires
 Alors que la nuit avance, la tempête semble à peine diminuer en intensité. Mais des formes étranges apparaissent à l'extérieur.
 - Des limaces électriques s'approchent de la maison
 - Des arbres vivants s'arrachent à la terre et se mettent à marcher
 L'objectif des élémentaires est de récupérer les pierres Nae.
+
+> [!IMPORTANT]
+Faire les fiches des élémentaires et prévoir leur tactique d'attaque
 
 Il faut organiser la défense de la maison, alors que dehors, la tempête fait encore rage.
 
@@ -83,7 +89,6 @@ Au final, les PJs seront redirigés vers Britt, une archéologue très compéten
 
 Lorsque les PJs iront chez elle, ils trouveront une maison brûlée et des corps à l'intérieur.
 
-> [!NOTE]
 En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l'incendie était volontaire et était maîtrisé.
 
 # Épilogue
