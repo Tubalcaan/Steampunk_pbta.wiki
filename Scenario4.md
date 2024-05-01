@@ -20,7 +20,7 @@ Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#u
 - Absolom va vouloir comprendre ce qu'il s'est passé : retrouver Drusilla. Va-t-il tenter de récupérer les masques ?
 
 ## Hilderic Dahmer
-Il faut organiser le plan de protection, afin qu'il ne se fasse pas tuer par Galienus Harteaux
+Il faut organiser le plan de protection, afin qu'il ne se fasse pas tuer par [Galienus Harteaux](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Les-Masques#vengeance)
 
 # Les mines
 ## Voyage
