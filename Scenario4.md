@@ -35,7 +35,7 @@ Les PJs doivent se rendre aux mines afin de savoir quoi faire de la mine #3. Ils
 Au second jour, en fin d'après-midi, une tempête et un orage se lèvent de manière abrupte. La tempête se dirige vers eux et ils ne peuvent pas continuer. Ils sont obligés de se réfugier dans une maison en amont de leur chemin. La maison appartient à la famille d'un éleveur de chèvres : Gren, Marsha et leurs deux grands fils, Klanel et Abidjah. Ils ont 2 chiens, Herbe et Branche.
 > La famille est réticente, mais ils voient bien que la tempête risque d'être terrible
 
-La propriété contient une maison robuste en pierres, la bergerie en pierres ainsi qu'un bâtiment de stockage, en bois. La maison peut accueillir 1 u 2 personnes supplémentaires, mais il faudra dormir dans la bergerie ou dans la réserve.
+La propriété contient une maison robuste en pierres, la bergerie en pierres ainsi qu'un bâtiment de stockage, en bois. La maison peut accueillir 1 ou 2 personnes supplémentaires, mais il faudra dormir dans la bergerie ou dans la réserve.
 
 ### Crash
 Alors que les PJs prennent leur place dans la maison, un gros son sourd se fait attendre. En regardant à l'extérieur, ils voient un dirigeable qui s'est écrasé. A voir s'ils veulent intervenir ou pas...
