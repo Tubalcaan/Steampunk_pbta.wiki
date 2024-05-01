@@ -17,17 +17,66 @@ Ils n'ont pas encore mis les pieds dans le [Royaume Tixal](Inventeurs-de-folie#u
 - Les PJs viennent de tuer Drusilla : que faut-il faire maintenant ?
 - Les PJs doivent gérer les enfants restants (Limace et Myrtille)
 - Que faire des masques ? Comment récupérer le masque manquant ?
-- Absolom va vouloir comprendre ce qu'il s'est passé : retrouver Drusilla. Va-t-il tenter de récupérer les masques ?
+
+## Absolom
+Absolom va attendre des nouvelles de Drusilla et travaille avec elle au quotidien. Même ses collègues finiront par se demander ce qui lui est arrivé.
+
+Sa disparition est une affaire en elle-même. Bien sûr, Absolom va tenter de noyer un peu le poisson, mais il va lancer ses propres recherches et découvrira qu'elle n'est pas partie avec les masques. Il faudra improviser selon les précautions prises par les PJs.
 
 ## Hilderic Dahmer
 Il faut organiser le plan de protection, afin qu'il ne se fasse pas tuer par [Galienus Harteaux](https://github.com/Tubalcaan/Steampunk_pbta/wiki/Les-Masques#vengeance)
 
 # Les mines
+## Préparatifs
+Les PJs doivent se rendre aux mines afin de savoir quoi faire de la mine #3. Ils peuvent s'y rendre en convoi.
+
 ## Voyage
-Au second jour, en fin d'après-midi, une tempête et un orage se lèvent. Les PJs sont pris de court et sont obligés de se réfugier chez la famille d'un éleveur de chèvres, qu'ils ont croisé quelques heures auparavant
-  - Crash d'un dirigeable, les PJs doivent sauver et recueillir les survivants. Le dirigeable contient une cargaison de pierres Nae. Visiblement parti du royaume tixal, les survivants préfèrent rester discrets sur leur voyage et leur cargaison. Ils viennent en réalité du Pol Vuh et évitent soigneusement les tixal en passant en hauteur. Cependant, le dirigeable était armé, notamment d'armes à feu et de filets (contre les aigles géants). Leur chef est Hiram Dévereaux, qui taira son identité (Clément Farrell). Ils essaieront pendant la nuit de faire taire tous les témoins...
-  - Attaque d'élémentaires, qui suivaient le dirigeable. Ne pas oublier que les pierres contiennent une partie de l'énergie du pilier et de sa conscience
-- Se renseigner et aller voir Britt (au pire, Brats peut aiguiller les PJs vers elle)
+### Tempête
+Au second jour, en fin d'après-midi, une tempête et un orage se lèvent de manière abrupte. La tempête se dirige vers eux et ils ne peuvent pas continuer. Ils sont obligés de se réfugier dans une maison en amont de leur chemin. La maison appartient à la famille d'un éleveur de chèvres : Gren, Marsha et leurs deux grands fils, Klanel et Abidjah. Ils ont 2 chiens, Herbe et Branche.
+> La famille est réticente, mais ils voient bien que la tempête risque d'être terrible
+
+La propriété contient une maison robuste en pierres, la bergerie en pierres ainsi qu'un bâtiment de stockage, en bois. La maison peut accueillir 1 u 2 personnes supplémentaires, mais il faudra dormir dans la bergerie ou dans la réserve.
+
+### Crash
+Alors que les PJs prennent leur place dans la maison, un gros son sourd se fait attendre. En regardant à l'extérieur, ils voient un dirigeable qui s'est écrasé. A voir s'ils veulent intervenir ou pas...
+- Hiram Dévereaux (sous l'identité de Clément Farrell) qui prend immédiatement la direction des opérations, malgré son air sympathique
+- 2 frères peu commodes, Marcellus et Abner, plus occupés à sauver la cargaison, en particulier un coffre et de la nourriture, qu'à sauver les autres passagers
+- Maud, dont la combinaison maculée de graisse ne laisse pas de place au doute
+- Dorcas, le vieux pilote
+- 5 cadavres écrasés et brûlés
+
+> Maud est coincée sous une poutre en métal, avec une fracture ouverte. Dorcas tente de l'aider, mais il ne peut pas y parvenir seul.  
+Farrell semble ne pas être pressé de l'aider et donne plutôt des ordres aux 2 frères
+
+> Les PJs peuvent voir que le dirigeable était armé d'armes à feu conséquentes ainsi que de lanceurs de filet. Les hommes sont aussi armés. Ils peuvent aussi apercevoir les corps des mineurs.
+
+Farrell considèrera d'entrée que l'abri est pour eux et se montrera directif. La situation précaire des éleveurs ne l'intéresse pas, il prendra ses aises et demandera la meilleure partie de tout ce qui doit être partagé. Avec Isabella et Nathan, il restera poli, mais restera distant. Seth n'est pour lui pas digne d'intérêt.  
+Dorcas et Maud seront plus sociaux, mais on sentira que Farrell n'apprécie pas leur comportement. Ils restent sous sa coupe.
+
+Le coffre (contenant les pierres Nae) est gardé quasi tout le temps par les 2 frères. Les survivants ne sont pas loquaces sur leur voyage et leur cargaison. Ils viennent en réalité du Pol Vuh et évitent soigneusement les tixal en passant en hauteur.
+
+Si certaines personnes se montrent trop curieuses, l'équipage tentera de leur faire peur ou pourra même en venir à la violence. Ils savent que Nathan est un Gardien, mais ils préfèreront éliminer tout le monde plutôt que de dévoiler leur trafic.
+
+### Attaque d'élémentaires
+Alors que la nuit avance, la tempête semble à peine diminuer en intensité. Mais des formes étranges apparaissent à l'extérieur.
+- Des limaces électriques s'approchent de la maison
+- Des arbres vivants s'arrachent à la terre et se mettent à marcher
+L'objectif des élémentaires est de récupérer les pierres Nae.
+
+Il faut organiser la défense de la maison, alors que dehors, la tempête fait encore rage.
+
+Le lendemain matin, la tempête s'est calmée. Les PJs peuvent reprendre leur voyage.
+
+## Le site minier
+Les 4 mines sont proches les une des autres. Le site minier comporte
+- les bâtiments administratifs pour les contremaîtres
+- Les hangars, où est stocké le charbon et d'où les cargaisons partent pour Précipice
+- les logements des mineurs
+
+Pendant que les PJs sont en discussion avec les contremaîtres, un accident se produit : un éboulement a eu lieu et 3 mineurs sont coincés au fond d'un boyau. Ce n'est pas un fait rare, mais cela fait toujours l'événement. Les secours se mettent en place
+
+## Le portail
+Les PJs peuvent prendre le portail et découvrir la [bibliothèque](Inventeurs-de-folie#le-portail).
 
 ## Britt della Ginevra
 Au final, les PJs seront redirigés vers Britt, une archéologue très compétente. Brats peut la connaître de nom, la géographe aussi.
