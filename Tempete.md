@@ -57,7 +57,7 @@ Le coffre (contenant les pierres Nae) est gardé quasi tout le temps par les 2 f
 
 Si certaines personnes se montrent trop curieuses, l'équipage tentera de leur faire peur ou pourra même en venir à la violence. Ils savent que Nathan est un Gardien, mais ils préfèreront éliminer tout le monde plutôt que de dévoiler leur trafic.
 
-> [!IMPORTANT]
+> [!CAUTION]
 Faire les fiches des membres d'équipage
 
 ### Attaque d'élémentaires
@@ -66,7 +66,7 @@ Alors que la nuit avance, la tempête semble à peine diminuer en intensité. Ma
 - Des arbres vivants s'arrachent à la terre et se mettent à marcher
 L'objectif des élémentaires est de récupérer les pierres Nae.
 
-> [!IMPORTANT]
+> [!CAUTION]
 Faire les fiches des élémentaires et prévoir leur tactique d'attaque
 
 Il faut organiser la défense de la maison, alors que dehors, la tempête fait encore rage.
