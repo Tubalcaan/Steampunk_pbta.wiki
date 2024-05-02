@@ -115,7 +115,7 @@ Le lendemain matin, la tempête s'est calmée. Les PJs peuvent reprendre leur vo
 
 ## Le site minier
 Les 4 mines sont proches les unes des autres. Le site minier comporte :
-- les bâtiments administratifs pour les contremaîtres (Turner, Ambrose et Geralt)
+- les bâtiments administratifs pour les contremaîtres (Azariah, Ambrose et Geralt)
 - Les hangars, où est stocké le charbon et d'où les cargaisons partent pour Précipice
 - les logements des mineurs
 
