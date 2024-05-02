@@ -33,9 +33,13 @@ Les PJs doivent se rendre aux mines afin de savoir quoi faire de la mine #3. Ils
 ## Voyage
 ### Tempête
 Au second jour, en fin d'après-midi, une tempête et un orage se lèvent de manière abrupte. La tempête se dirige vers eux et ils ne peuvent pas continuer. Ils sont obligés de se réfugier dans une maison en amont de leur chemin. La maison appartient à la famille d'un éleveur de chèvres : Gren, Marsha et leurs deux grands fils, Klanel et Abidjah. Ils ont 2 chiens, Herbe et Branche.
-> La famille est réticente, mais ils voient bien que la tempête risque d'être terrible
+> La famille est réticente, mais ils voient bien que la tempête risque d'être terrible. Ils acceptent d'accueillir les PJs si ceux-ci sont convaincants
 
 La propriété contient une maison robuste en pierres, la bergerie en pierres ainsi qu'un bâtiment de stockage, en bois. La maison peut accueillir 1 ou 2 personnes supplémentaires, mais il faudra dormir dans la bergerie ou dans la réserve.
+
+> [!TIP]
+> - Des morceaux de la réserve commencent à s'arracher
+> - Les portes en bois doivent être consolidées
 
 ### Crash
 Alors que les PJs prennent leur place dans la maison, un gros son sourd se fait attendre. En regardant à l'extérieur, ils voient un dirigeable qui s'est écrasé. A voir s'ils veulent intervenir ou pas...
@@ -48,34 +52,70 @@ Alors que les PJs prennent leur place dans la maison, un gros son sourd se fait 
 > Maud est coincée sous une poutre en métal, avec une fracture ouverte. Dorcas tente de l'aider, mais il ne peut pas y parvenir seul.  
 Farrell semble ne pas être pressé de l'aider et donne plutôt des ordres aux 2 frères
 
-> Les PJs peuvent voir que le dirigeable était armé d'armes à feu conséquentes ainsi que de lanceurs de filet. Les hommes sont aussi armés. Ils peuvent aussi apercevoir les corps des mineurs.
+> Les PJs peuvent voir que le dirigeable est armé d'armes à feu conséquentes ainsi que de lanceurs de filet. Les hommes sont aussi armés. Ils peuvent aussi apercevoir les corps sans vie des quelques mineurs Bougres.
 
-Farrell considèrera d'entrée que l'abri est pour eux et se montrera directif. La situation précaire des éleveurs ne l'intéresse pas, il prendra ses aises et demandera la meilleure partie de tout ce qui doit être partagé. Avec Isabella et Nathan, il restera poli, mais restera distant. Seth n'est pour lui pas digne d'intérêt.  
+### Trafic
+Farrell considèrera d'entrée que l'abri est pour eux et se montrera directif. La situation précaire des éleveurs ne l'intéresse pas, il prendra ses aises et demandera la meilleure partie de tout ce qui doit être partagé. Avec Isabella et Nathan, il restera poli, mais distant. Seth n'est pour lui pas digne d'intérêt.  
 Dorcas et Maud seront plus sociaux, mais on sentira que Farrell n'apprécie pas leur comportement. Ils restent sous sa coupe.
 
 Le coffre (contenant les pierres Nae) est gardé quasi tout le temps par les 2 frères. Les survivants ne sont pas loquaces sur leur voyage et leur cargaison. Ils viennent en réalité du Pol Vuh et évitent soigneusement les tixal en passant en hauteur.
 
 Si certaines personnes se montrent trop curieuses, l'équipage tentera de leur faire peur ou pourra même en venir à la violence. Ils savent que Nathan est un Gardien, mais ils préfèreront éliminer tout le monde plutôt que de dévoiler leur trafic.
 
-> [!CAUTION]
-Faire les fiches des membres d'équipage
+> [!TIP]
+> Dorcas en veut à Farrell pour Maud, si les PJs peuvent tenter de le faire parler
+
+<details>
+<summary>Clément Farrell</summary>
+
+> _Chef, Trafiquant_  
+> Pistolet(1D6+4), 10 PV, 0 Armure
+> - Donner des ordres
+> - Menacer
+</details>
+
+<details>
+<summary>Frère (x 2)</summary>
+
+> _Costaud, Agressif_  
+> Pistolet(1D6+4), 13 PV, 1 Armure
+> - Impressionner
+> - Tuer
+</details>
 
 ### Attaque d'élémentaires
 Alors que la nuit avance, la tempête semble à peine diminuer en intensité. Mais des formes étranges apparaissent à l'extérieur.
 - Des limaces électriques s'approchent de la maison
 - Des arbres vivants s'arrachent à la terre et se mettent à marcher
-L'objectif des élémentaires est de récupérer les pierres Nae.
 
-> [!CAUTION]
-Faire les fiches des élémentaires et prévoir leur tactique d'attaque
+L'objectif des élémentaires est de récupérer les pierres Nae par tous les moyens.
+
+<details>
+<summary>Limace électrique</summary>
+
+Les limaces électriques sont de la taille d'un petit chien. Elles sont lentes, mais peuvent grimper partout. Les toucher envoie une décharge électrique. Il faut les toucher avec quelque chose de non conducteur.
+
+> _Rampante_  
+> Décharge(1D6), 5 PV, 0 Armure
+</details>
+
+<details>
+<summary>Arbres vivants</summary>
+
+Les arbres alentours se déplacent et tentent de rentrer dans le bâtiment où sont les pierres Nae. Ils n'hésiteront pas à tout détruire pour arriver à leurs fins.
+
+> _Fort, Sensible au feu_  
+> Branche(1D6+1), 17 PV, 0 Armure
+> - Détruire
+</details>
 
 Il faut organiser la défense de la maison, alors que dehors, la tempête fait encore rage.
 
-Le lendemain matin, la tempête s'est calmée. Les PJs peuvent reprendre leur voyage.
+Le lendemain matin, la tempête s'est calmée. Les PJs peuvent reprendre leur voyage. Farrell et son équipage forceront les éleveurs à leur fournir un chariot pour repartir. Ils ne laisseront personne approcher du dirigeable, afin que personne ne trouve les cadavres.
 
 ## Le site minier
-Les 4 mines sont proches les une des autres. Le site minier comporte
-- les bâtiments administratifs pour les contremaîtres
+Les 4 mines sont proches les unes des autres. Le site minier comporte :
+- les bâtiments administratifs pour les contremaîtres (Turner, Ambrose et Geralt)
 - Les hangars, où est stocké le charbon et d'où les cargaisons partent pour Précipice
 - les logements des mineurs
 
