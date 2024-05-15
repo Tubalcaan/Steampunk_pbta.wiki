@@ -83,6 +83,7 @@ Leur but est de ramener les pierres Nae à la nature, pour rétablir la force pr
 ## Sirène
 ## Pluie acide
 ## Masse aqueuse
+## Poisson qui fait de la lumière
 
 # Ether
 ## Portail temporel
