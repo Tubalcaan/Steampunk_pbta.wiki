@@ -139,6 +139,8 @@ C'est lorsque les PJs souhaiteront aller voir Britt que la nuit précédente, Ab
 
 Ce que ne sait pas Absolom, c'est que Britt cachait certaines informations hors de chez elle, chez son amante... Mais c'est une autre histoire... Les PJs, qui auraient eu besoin de Britt, sont donc maintenant sur la piste de ce qui l'a tuée.
 
+Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble qui a maintenant disparu, en tant que chef d'expédition.
+
 Il faudra décrire
 - sa famille
 - qui a incendié la maison et pour quelles motivations
