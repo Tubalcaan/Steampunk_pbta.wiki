@@ -2,7 +2,8 @@
 [Combats clandestins](Combats_clandestins)  
 [Inventeurs de folie](Inventeurs-de-folie)  
 [Les masques](Les-Masques)  
-[Tempête](Tempete)
+[Tempête](Tempete)  
+[Expédition](Expedition)
 
 [PNJs connus](Scenarios_PNJs)
 
