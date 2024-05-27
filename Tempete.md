@@ -137,7 +137,7 @@ La cible est une archéologue du nom de Britt della Ginevra. Celle-ci s'est une 
 
 C'est lorsque les PJs souhaiteront aller voir Britt que la nuit précédente, Absolom aura mis son plan à exécution : incendier sa maison, avec elle et sa famille dedans. C'est un signal fort envoyé aux autres potentiels dissidents.
 
-Ce que ne sait pas Absolom, c'est que Britt cachait certaines informations hors de chez elle, chez son amant... Mais c'est une autre histoire... Les PJs, qui auraient eu besoin de Britt, sont donc maintenant sur la piste de ce qui l'a tuée.
+Ce que ne sait pas Absolom, c'est que Britt cachait certaines informations hors de chez elle, chez son amante... Mais c'est une autre histoire... Les PJs, qui auraient eu besoin de Britt, sont donc maintenant sur la piste de ce qui l'a tuée.
 
 Il faudra décrire
 - sa famille
