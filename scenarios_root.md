@@ -24,6 +24,10 @@
   - objet permettant de détecter les portails élémentaires
 - Grande chasse au trésor pour retrouver une pierre Nae gravée, trouvée il y a longtemps par un explorateur. Les PJs découvrent la rumeur par le meurtre d'un chasseur de trésor. Il y a plusieurs énigmes à résoudre et des adversaires à contenir.
 - Opposition entre les pro-technologies et les magiciens
+- Une grande expédition pour retrouver un objet ou les traces d'une ancienne expédition perdue. Il y a des expéditions adverses, des saboteurs et des grands secrets à la fin. Il faudrait que les PJs aient aidé un Noble, qui leur fait confiance...
+    - Une Mère ?
+    - Retrouver la trace d'un noble perdu ?
+    - Le lieu de présence du Pilier ?
 
 
 ***
