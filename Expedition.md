@@ -15,3 +15,4 @@ Comprenant que l'expédition partira, Absolom organise une seconde expédition a
 En parallèle, il tente de faire saboter l'expédition de l'intérieur.
 
 Une 3ème exédition est montée, car tous ces événements attirent l'attention de gens qui veulent récupérer ce que tant de gens veulent (famille de vendeurs de pierres Nae).
+- Comment ont-ils su ce qui était recherché ? Cambriolages ? Espionnage ? Cela pourrait être un scénar en soi
