@@ -59,6 +59,7 @@ A préciser que certains objets magiques ne sont pas fabriqués. Ils peuvent avo
 * Ville engloutie dans la terre, inversée
 * Lieux entièrement faits d'un élément
 * Hauts lieux des forces élémentaires ou chargés de magie
+* Mini lune comme dans Zelda
 
 ## Magies (ou capacités particulières)
 * Magie des serments / pactes
