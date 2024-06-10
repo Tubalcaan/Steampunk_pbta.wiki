@@ -11,8 +11,8 @@ Quand Absolom a fait tuer Britt et son mari, il a pensé brûler tous les docume
 
 # Contact avec Dévereaux
 Cela fait maintenant 1 an qu'on est sans nouvelle de l'expédition Grazia, partie pour découvrir des vestiges. En réalité, cette expédition travaillait pour le compte des Infinis, afin de découvrir une Mère. Personne ne sait ce qui s'est produit
-- Destination les montagnes qui font frontière avec Railamia et Perpiris
-- Railamia : inspiration Ravenloft. Mais l'expédition n'en verra qu'un tout petit bout
+- Destination les montagnes qui font frontière avec Les Domaines et Perpiris
+- Les Domaines : inspiration Ravenloft. Mais l'expédition n'en verra qu'un tout petit bout
 - Absolom, ne voulant pas trop attirer l'attention, a un peu tiré un trait sur l'expédition
 
 L'un des participants de l'expédition, XXX, était un bon ami d'un membre de la famille Dévereaux. Maintenant qu'il n'a plus de nouvelles, il a tenté d'avoir des informations par d'autres personnes, sans succès. Il convainc sa famille de monter une nouvelle expédition, afin de récupérer des ressources.  
@@ -35,6 +35,6 @@ Suite à ses échecs, Absolom monte en urgence une 2nde expédition, en prenant 
 - les saboteurs ne seront trouvés que tard, car il préfèrent assurer la survie de l'expédition et de profiter ensuite de l'équipe d'Absolom pour éliminer leurs adversaires au dernier moment
 
 # Dans les montagnes
-Les conditions sont dures, les dangers nombreux et l'influence malsaine de Railamia commence à se faire sentir.
+Les conditions sont dures, les dangers nombreux et l'influence malsaine des Domaines commence à se faire sentir.
 
 Des menaces communes qui obligent les 2 expéditions à travailler ensemble.
