@@ -1,21 +1,41 @@
-# Dissidents
+> **Lieu** : XXX    
+**Avancée globale** : XXX  
+**Forces en présence** : XXX  
+
+# Sommaire
+- [XXX](#x-x-x)  
+
+# La situation
 Absolom sait que parmi ses rangs, il y a des dissidents. Il est compliqué de les débusquer. Mais il en connaît un et il décide d'en faire un exemple, pour que les autres prennent peur et que les voix discordantes se taisent une fois pour toutes.  
 La cible est une archéologue du nom de Britt della Ginevra. Celle-ci s'est une fois "publiquement" opposée à Absolom (lors d'une réunion secrète), en tentant de tempérer ses objectifs. Sur le moment, il a fait preuve de retenue, mais cela lui a mis la puce à l'oreille sur le fait que tous les membres de l'Ordre ne sont pas forcément à 100% derrière lui.
 
+# Incendie
 C'est lorsque les PJs souhaiteront aller voir Britt que la nuit précédente, Absolom aura mis son plan à exécution : incendier sa maison, avec elle et sa famille dedans. C'est un signal fort envoyé aux autres potentiels dissidents.
 
-Des assassins se sont introduits dans la maison, ont tué le couple, ont fouillé la maison afin de récupérer les documents sensibles et ont tout brûlé
-- les corps portent des traces de blessures à l'arme blanche
+> [!NOTE]
+Des assassins se sont introduits dans la maison, ont tué le couple, ont fouillé la maison afin de récupérer les documents sensibles et ont tout brûlé  
+Les corps portent des traces de blessures à l'arme blanche  
+En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l'incendie était volontaire et était maîtrisé.
 
 Ce que ne sait pas Absolom, c'est que Britt cachait certaines informations hors de chez elle, chez son amante... Mais c'est une autre histoire... Les PJs, qui auraient eu besoin de Britt, sont donc maintenant sur la piste de ce qui l'a tuée.
 
 Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble, Arboleo Grazia, qui a maintenant disparu, en tant que chef d'expédition.
 
-Il faudra décrire
-- sa famille
-- qui a incendié la maison et pour quelles motivations
+> [!WARNING]
+Il faudra décrire sa famille
 
-En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l'incendie était volontaire et était maîtrisé.
+<details>
+<summary>Britt della Ginevra</summary>
+
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/britt-della-ginevra.jpg" height="400"/>
+
+Britt était avant tout une universitaire. Archéologue, elle n'était pas du genre à voyager des mois dans des contrées reculées, mais plutôt à faire des tests et des reconstitutions à partir des éléments trouvés par d'autres.
+Elle avait ses quartiers à l'Université Générale de Précipice. Pour ses affaires en tant qu'Infinie, tout était plutôt chez elle.
+
+> _Bête de travail, Infinie dissidente_  
+> Poings(1D6-2), 8 PV, 0 Armure
+> - Travailler
+</details>
 
 # Arboleo Grazia
 Arboleo Grazia, un explorateur, travaillait sur son expédition avec Britt, qui faisait le lien entre lui et les Infinis. Celle-ci oeuvrait pour les Infinis, car les découvertes étaient de toute façon intéressantes, mais elle faisait partie des dissidents (Absolom ne le savait pas encore). Le but était de découvrir un artefact très puissant : une Mère. Grazia, quant à lui, avait pour seul objectif de découvrir d'anciens vestiges.
