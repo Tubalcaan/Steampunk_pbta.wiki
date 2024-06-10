@@ -127,7 +127,7 @@ Les PJs peuvent prendre le portail et découvrir la [bibliothèque](Inventeurs-d
 ## Britt della Ginevra
 Au final, les PJs seront redirigés vers Britt, une archéologue très compétente. Brats peut la connaître de nom, la géographe aussi.
 
-Lorsque les PJs iront chez elle, ils trouveront une maison brûlée et des corps à l'intérieur.
+Lorsque les PJs iront chez elle, ils trouveront [une maison brûlée et des corps à l'intérieur](Dissidente).
 
 En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l'incendie était volontaire et était maîtrisé.
 
