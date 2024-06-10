@@ -52,7 +52,7 @@ Cela fait maintenant 1 an qu'on est sans nouvelle de l'expédition Grazia, parti
 - Les [Domaines](Les_Domaines). Mais l'expédition n'en verra qu'un tout petit bout
 - Absolom, ne voulant pas trop attirer l'attention, a un peu tiré un trait sur l'expédition
 
-L'un des participants de l'expédition, XXX, était un bon ami d'un membre de la famille Dévereaux. Maintenant qu'il n'a plus de nouvelles, il a tenté d'avoir des informations par d'autres personnes, sans succès. Il convainc sa famille de monter une nouvelle expédition, afin de récupérer des ressources.  
+L'un des participants de l'expédition, XXX, était un bon ami d'un membre de la famille Dévereaux, Philip Dévereaux. Maintenant qu'il n'a plus de nouvelles, Philip a tenté d'avoir des informations par d'autres personnes, sans succès. Il convainc sa famille de monter une nouvelle expédition, afin de récupérer des ressources.  
 Il regroupe plusieurs personnes
 - famille Neumann pour la logistique
 - famille Pankhurst pour des sous
