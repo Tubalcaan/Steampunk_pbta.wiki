@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+Décrire les vestiges : vieille cité enfouie dans les montagnes, labyrinthe dans la roche, complexe tout en profondeur ?  
+Quelle Mère ? La Tellurique ?
+
 # Dans le passé
 Arboleo Grazia, un explorateur, travaillait sur son expédition avec Britt, qui faisait le lien entre lui et les Infinis. Celle-ci oeuvrait pour les Infinis, car les découvertes étaient de toute façon intéressantes, mais elle faisait partie des dissidents (Absolom ne le savait pas encore).
 
