@@ -1,19 +1,29 @@
-> [!IMPORTANT]
-Décrire les vestiges : vieille cité enfouie dans les montagnes, labyrinthe dans la roche, complexe tout en profondeur ?  
-Quelle Mère ? La Tellurique ?
+En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l'incendie était volontaire et était maîtrisé.
+
+# Épilogue
+Absolom sait que parmi ses rangs, il y a des dissidents. Il est compliqué de les débusquer. Mais il en connaît un et il décide d'en faire un exemple, pour que les autres prennent peur et que les voix discordantes se taisent une fois pour toutes.  
+La cible est une archéologue du nom de Britt della Ginevra. Celle-ci s'est une fois "publiquement" opposée à Absolom, en tentant de tempérer ses objectifs. Sur le moment, il a fait preuve de retenue, mais cela lui a mis la puce à l'oreille sur le fait que tous les membres de l'Ordre ne sont pas forcément à 100% derrière lui.
+
+C'est lorsque les PJs souhaiteront aller voir Britt que la nuit précédente, Absolom aura mis son plan à exécution : incendier sa maison, avec elle et sa famille dedans. C'est un signal fort envoyé aux autres potentiels dissidents.
+
+Ce que ne sait pas Absolom, c'est que Britt cachait certaines informations hors de chez elle, chez son amante... Mais c'est une autre histoire... Les PJs, qui auraient eu besoin de Britt, sont donc maintenant sur la piste de ce qui l'a tuée.
+
+Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble qui a maintenant disparu, en tant que chef d'expédition.
+
+Il faudra décrire
+- sa famille
+- qui a incendié la maison et pour quelles motivations
 
 # Dans le passé
 Arboleo Grazia, un explorateur, travaillait sur son expédition avec Britt, qui faisait le lien entre lui et les Infinis. Celle-ci oeuvrait pour les Infinis, car les découvertes étaient de toute façon intéressantes, mais elle faisait partie des dissidents (Absolom ne le savait pas encore).
 
 # Les secrets de Britt
-Cette partie est en lien avec [Tempête](Tempete)
-
 Quand Absolom a fait tuer Britt et son mari, il a pensé brûler tous les documents gênants qu'elle gardait, mais il a omis la relation secrète qu'il y avait entre Britt et Molly Burnet, une contremaître habituelle de ses recherches. Sans le savoir, Molly possède plusieurs informations importantes sur les activités alternatives de Britt.
 
 > [!NOTE]
 > Définir les documents, mais qu'ils ne soient pas trop explicites
 
-# Contact avec Dévereaux
+# Trouver Dévereaux ?
 Cela fait maintenant 1 an qu'on est sans nouvelle de l'expédition Grazia, partie pour découvrir des vestiges. En réalité, cette expédition travaillait pour le compte des Infinis, afin de découvrir une Mère. Personne ne sait ce qui s'est produit
 - Destination les montagnes qui font frontière avec Les Domaines et Perpiris
 - Les Domaines : inspiration Ravenloft. Mais l'expédition n'en verra qu'un tout petit bout
@@ -27,18 +37,3 @@ Il regroupe plusieurs personnes
 - des scientifiques
 - des porteurs
 - les PJs
-
-# Organisation de l'expédition (et sabotages)
-Dès le début de l'organisation, des soucis s'enchaînent, des gens se désengagent, etc. Absolom a été mis au courant de cette expédition et comprend que cela peut lui poser des problèmes. Il tente donc de saboter a priori l'expédition.
-- un scénar sur le sabotage
-
-# L'expédition est lancée
-Suite à ses échecs, Absolom monte en urgence une 2nde expédition, en prenant soin d'avoir des agents dans la 1ère. L'expédition d'Absolom a forcément du retard et suit à quelques semaines d'écart.
-
-- plusieurs scénars avec des découvertes extraordinaires, des détours obligatoires
-- les saboteurs ne seront trouvés que tard, car il préfèrent assurer la survie de l'expédition et de profiter ensuite de l'équipe d'Absolom pour éliminer leurs adversaires au dernier moment
-
-# Dans les montagnes
-Les conditions sont dures, les dangers nombreux et l'influence malsaine des Domaines commence à se faire sentir.
-
-Des menaces communes qui obligent les 2 expéditions à travailler ensemble.
