@@ -68,6 +68,8 @@ Si certaines personnes se montrent trop curieuses, l'équipage tentera de leur f
 <details>
 <summary>Clément Farrell</summary>
 
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/hiram-devereaux.jpg" height="400"/>
+
 > _Chef, Trafiquant_  
 > Pistolet(1D6+4), 10 PV, 0 Armure
 > - Donner des ordres
@@ -77,10 +79,21 @@ Si certaines personnes se montrent trop curieuses, l'équipage tentera de leur f
 <details>
 <summary>Frère (x 2)</summary>
 
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/marcellus-abner.jpg" height="400"/>
+
 > _Costaud, Agressif_  
 > Pistolet(1D6+4), 13 PV, 1 Armure
 > - Impressionner
 > - Tuer
+</details>
+
+<details>
+<summary>Dorcas</summary>
+
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/dorcas.jpg" height="400"/>
+
+> _Inquiet, Sympathique_  
+> Poing(1D6), 9 PV, 1 Armure
 </details>
 
 ### Attaque d'élémentaires
