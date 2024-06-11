@@ -47,9 +47,6 @@ Le Gardien en charge est Gregory Fowley. Il est corrompu et travaille pour Jehtr
 > - Détecter le mensonge
 </details>
 
-> [!WARNING]
-Il faudra décrire sa famille
-
 <details>
 <summary>Britt della Ginevra</summary>
 
@@ -62,6 +59,9 @@ Elle avait ses quartiers à l'Université Générale de Précipice. Pour ses aff
 > Poings(1D6-2), 8 PV, 0 Armure
 > - Travailler
 </details>
+
+> [!WARNING]
+Il faudra décrire sa famille
 
 # Les secrets de Britt
 Quand Absolom a fait tuer Britt et son mari, il a pensé récupérer tous les documents gênants qu'elle gardait, mais il a omis la relation secrète qu'il y avait entre Britt et Molly Burnet, une contremaître habituelle de ses recherches. Sans le savoir, Molly possède plusieurs informations importantes sur les activités alternatives de Britt.
@@ -80,6 +80,11 @@ Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble, 
 </details>
 
 # Trouver Dévereaux ?
+> [!CAUTION]
+Comment faire le lien avec Dévereaux ?
+Les documents de Britt indiquent sa collaboration avec Grazia. A partir de là, on peut trouver la composition de l'équipe et savoir qu'elle a disparu.  
+On peut ensuite rencontrer Philip, qui lui-même est en train de monter une expédition pour retrouver son ami disparu.
+
 Cela fait maintenant 1 an qu'on est sans nouvelle de l'expédition Grazia, partie pour découvrir des vestiges. Personne ne sait ce qui s'est produit
 - Destination les montagnes qui font frontière avec Les Domaines et Perpiris
 - Les [Domaines](Les_Domaines). Mais l'expédition n'en verra qu'un tout petit bout
