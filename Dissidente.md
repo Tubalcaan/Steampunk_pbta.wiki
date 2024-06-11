@@ -12,6 +12,9 @@ La cible est une archéologue du nom de Britt della Ginevra. Celle-ci s'est une 
 # Arboleo Grazia
 Arboleo Grazia, un explorateur, travaillait sur son expédition avec Britt, qui faisait le lien entre lui et les Infinis. Celle-ci oeuvrait pour les Infinis, car les découvertes étaient de toute façon intéressantes, mais elle faisait partie des dissidents (Absolom ne le savait pas encore). Le but était de découvrir un artefact très puissant : une Mère. Grazia, quant à lui, avait pour seul objectif de découvrir d'anciens vestiges.
 
+> [!WARNING]
+Lister les membres principaux de l'expédition disparue
+
 # Incendie
 C'est lorsque les PJs souhaiteront aller voir Britt que la nuit précédente, Absolom aura mis son plan à exécution : incendier sa maison, avec elle et sa famille dedans. C'est un signal fort envoyé aux autres potentiels dissidents.
 
@@ -44,10 +47,6 @@ Le Gardien en charge est Gregory Fowley. Il est corrompu et travaille pour Jehtr
 > - Détecter le mensonge
 </details>
 
-Ce que ne sait pas Absolom, c'est que Britt cachait certaines informations hors de chez elle, chez son amante... Mais c'est une autre histoire... Les PJs, qui auraient eu besoin de Britt, sont donc maintenant sur la piste de ce qui l'a tuée.
-
-Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble, Arboleo Grazia, qui a maintenant disparu, en tant que chef d'expédition.
-
 > [!WARNING]
 Il faudra décrire sa famille
 
@@ -68,7 +67,17 @@ Elle avait ses quartiers à l'Université Générale de Précipice. Pour ses aff
 Quand Absolom a fait tuer Britt et son mari, il a pensé récupérer tous les documents gênants qu'elle gardait, mais il a omis la relation secrète qu'il y avait entre Britt et Molly Burnet, une contremaître habituelle de ses recherches. Sans le savoir, Molly possède plusieurs informations importantes sur les activités alternatives de Britt.
 
 > [!NOTE]
-> Définir les documents, mais qu'ils ne soient pas trop explicites
+Définir les documents, mais qu'ils ne soient pas trop explicites  
+Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble, Arboleo Grazia, qui a maintenant disparu, en tant que chef d'expédition.
+
+<details>
+<summary>Molly Burnet</summary>
+
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/molly-burnet.jpg" height="400"/>
+
+> _Amicale, Dévastée_  
+> Poings(1D6-2), 8 PV, 0 Armure
+</details>
 
 # Trouver Dévereaux ?
 Cela fait maintenant 1 an qu'on est sans nouvelle de l'expédition Grazia, partie pour découvrir des vestiges. Personne ne sait ce qui s'est produit
