@@ -8,6 +8,7 @@
 [PNJs connus](Scenarios_PNJs)
 
 ## Idées
+- Intervention d'un journaliste
 - Vol d'un prototype d'objet Nae
 - Prototype de détecteur de pierres Nae
 - Dirigeable détourné
