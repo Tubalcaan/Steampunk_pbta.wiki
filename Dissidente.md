@@ -37,14 +37,14 @@ Le Gardien en charge est Gregory Fowley. Il est corrompu et travaille pour Jehtr
 </details>
 
 <details>
-<summary>Natacha Lane</summary>
+<summary>Assassin type</summary>
 
-<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/natacha-lane.jpg" height="400"/>
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/assassin.jpg" height="400"/>
 
-> _Intelligente, Curieuse_  
-> Pepperspray, 7 PV, 0 Armure
-> - Être là où on ne l'attend pas
-> - Détecter le mensonge
+> _Dévoué, Athlétique_  
+> Couteaux Nae(1D6+2), 14 PV, 0 Armure
+> - Disparaître
+> - Frapper pour tuer
 </details>
 
 <details>
