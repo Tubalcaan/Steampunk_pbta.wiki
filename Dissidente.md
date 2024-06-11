@@ -18,7 +18,8 @@ C'est lorsque les PJs souhaiteront aller voir Britt que la nuit précédente, Ab
 > [!NOTE]
 Des assassins se sont introduits dans la maison, ont tué le couple, ont fouillé la maison afin de récupérer les documents sensibles et ont tout brûlé  
 Les corps portent des traces de blessures à l'arme blanche  
-En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l'incendie était volontaire et était maîtrisé.
+En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l'incendie était volontaire et était maîtrisé.  
+Les assassins sont à la solde de Die Familie. Absolom a contacté Jehtro pour lui expliquer dans les grandes lignes ce qu'il y avait à faire. Ils sont 3 et sont ultra efficaces, notamment grâce à leur matériel Nae (de grande valeur)
 
 Ce que ne sait pas Absolom, c'est que Britt cachait certaines informations hors de chez elle, chez son amante... Mais c'est une autre histoire... Les PJs, qui auraient eu besoin de Britt, sont donc maintenant sur la piste de ce qui l'a tuée.
 
