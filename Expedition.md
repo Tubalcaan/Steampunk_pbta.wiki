@@ -8,6 +8,7 @@ Quelle Mère ? La Tellurique ?
 - attaque d'élémentaires
 - disparition de nourriture/eau
 - météo catastrophique (brouillard)
+- panne du matériel
 
 # Organisation de l'expédition (et sabotages)
 Dès le début de l'organisation, des soucis s'enchaînent, des gens se désengagent, etc. Absolom a été mis au courant de cette expédition et comprend que cela peut lui poser des problèmes. Il tente donc de saboter a priori l'expédition.
