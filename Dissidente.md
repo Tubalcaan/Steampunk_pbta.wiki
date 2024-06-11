@@ -20,6 +20,29 @@ Des assassins se sont introduits dans la maison, ont tué le couple, ont fouill�
 Les corps portent des traces de blessures à l'arme blanche  
 En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l'incendie était volontaire et était maîtrisé.  
 Les assassins sont à la solde de Die Familie. Absolom a contacté Jehtro pour lui expliquer dans les grandes lignes ce qu'il y avait à faire. Ils sont 3 et sont ultra efficaces, notamment grâce à leur matériel Nae (de grande valeur)
+Le Gardien en charge est Gregory Fowley. Il est corrompu et travaille pour Jehtro. Il tentera de bloquer tous ceux qui veulent en savoir plus. Notamment une journaliste du nom de Natacha Lane.
+
+<details>
+<summary>Gregory Fowley</summary>
+
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/gregory-fowley.jpg" height="400"/>
+
+> _Imposant, Corrompu_  
+> Revolver(1D6+4), 12 PV, 1 Armure
+> - Disperser la foule
+> - Impressionner
+</details>
+
+<details>
+<summary>Natacha Lane</summary>
+
+<img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/natacha-lane.jpg" height="400"/>
+
+> _Intelligente, Curieuse_  
+> Pepperspray, 7 PV, 0 Armure
+> - Être là où on ne l'attend pas
+> - Détecter le mensonge
+</details>
 
 Ce que ne sait pas Absolom, c'est que Britt cachait certaines informations hors de chez elle, chez son amante... Mais c'est une autre histoire... Les PJs, qui auraient eu besoin de Britt, sont donc maintenant sur la piste de ce qui l'a tuée.
 
