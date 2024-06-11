@@ -9,6 +9,9 @@
 Absolom sait que parmi ses rangs, il y a des dissidents. Il est compliqué de les débusquer. Mais il en connaît un et il décide d'en faire un exemple, pour que les autres prennent peur et que les voix discordantes se taisent une fois pour toutes.  
 La cible est une archéologue du nom de Britt della Ginevra. Celle-ci s'est une fois "publiquement" opposée à Absolom (lors d'une réunion secrète), en tentant de tempérer ses objectifs. Sur le moment, il a fait preuve de retenue, mais cela lui a mis la puce à l'oreille sur le fait que tous les membres de l'Ordre ne sont pas forcément à 100% derrière lui.
 
+# Arboleo Grazia
+Arboleo Grazia, un explorateur, travaillait sur son expédition avec Britt, qui faisait le lien entre lui et les Infinis. Celle-ci oeuvrait pour les Infinis, car les découvertes étaient de toute façon intéressantes, mais elle faisait partie des dissidents (Absolom ne le savait pas encore). Le but était de découvrir un artefact très puissant : une Mère. Grazia, quant à lui, avait pour seul objectif de découvrir d'anciens vestiges.
+
 # Incendie
 C'est lorsque les PJs souhaiteront aller voir Britt que la nuit précédente, Absolom aura mis son plan à exécution : incendier sa maison, avec elle et sa famille dedans. C'est un signal fort envoyé aux autres potentiels dissidents.
 
@@ -36,9 +39,6 @@ Elle avait ses quartiers à l'Université Générale de Précipice. Pour ses aff
 > Poings(1D6-2), 8 PV, 0 Armure
 > - Travailler
 </details>
-
-# Arboleo Grazia
-Arboleo Grazia, un explorateur, travaillait sur son expédition avec Britt, qui faisait le lien entre lui et les Infinis. Celle-ci oeuvrait pour les Infinis, car les découvertes étaient de toute façon intéressantes, mais elle faisait partie des dissidents (Absolom ne le savait pas encore). Le but était de découvrir un artefact très puissant : une Mère. Grazia, quant à lui, avait pour seul objectif de découvrir d'anciens vestiges.
 
 # Les secrets de Britt
 Quand Absolom a fait tuer Britt et son mari, il a pensé récupérer tous les documents gênants qu'elle gardait, mais il a omis la relation secrète qu'il y avait entre Britt et Molly Burnet, une contremaître habituelle de ses recherches. Sans le savoir, Molly possède plusieurs informations importantes sur les activités alternatives de Britt.
