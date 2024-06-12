@@ -16,7 +16,8 @@ Arboleo Grazia, un explorateur, travaillait sur son expédition avec Britt, qui 
 
 ## Membres de l'expédition Grazia
 > [!WARNING]
-Lister les membres principaux de l'expédition disparue
+- Arboleo Grazia, explorateur et chef d'équipe
+- ♾️ Britt della Ginevra, archéologue consultante, restée à Précipice
 
 # Incendie
 C'est lorsque les PJs souhaiteront aller voir Britt que la nuit précédente, Absolom aura mis son plan à exécution : incendier sa maison, avec elle et son mari, Jon della Ginevra. C'est un signal fort envoyé aux autres potentiels dissidents.
