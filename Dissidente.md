@@ -16,6 +16,7 @@ Arboleo Grazia, un explorateur, travaillait sur son expédition avec Britt, qui 
 
 ## Membres de l'expédition Grazia
 > [!WARNING]
+Lister les membres
 - Arboleo Grazia, explorateur et chef d'équipe
 - ♾️ Britt della Ginevra, archéologue consultante, restée à Précipice
 
@@ -39,15 +40,17 @@ Ces assassins, à la solde de Die Familie, sont 3 et sont ultra efficaces, notam
 ## Laissez la police faire son travail
 Nathan n'est pas dans sa juridiction.
 
-En arrivant, les PJs peuvent parler à Gregory Fowley, en charge de l'incident. Celui-ci se veut assez vague sur ce qu'il s'est passé et tente d'éloigner les curieux. Fowley est corrompu et travaille pour Engelbach.
+En arrivant, les PJs peuvent parler à _**Gregory Fowley**_, en charge de l'incident. Celui-ci se veut assez vague sur ce qu'il s'est passé et tente d'éloigner les curieux. Fowley est corrompu et travaille pour Engelbach.
 
-Une autre personne s'intéresse à cette histoire : une journaliste du nom de Natacha Lane. Fowley la prend de haut et peut même physiquement la malmener pour l'impressionner et la faire déguerpir.
+Une autre personne s'intéresse à cette histoire : une journaliste du nom de _**Natacha Lane**_. Fowley la prend de haut et peut même physiquement la malmener pour l'impressionner et la faire déguerpir.
 
-> Les corps portent des traces de blessures à l'arme blanche ou même semblent avoir été égorgés dans leur lit.  
+> [!TIP]
+Les corps portent des traces de blessures à l'arme blanche ou même semblent avoir été égorgés dans leur lit.  
 En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l'incendie était volontaire et était maîtrisé.  
 Tout est brûlé, mais on voit bien que certain meubles ont été ouverts. Certaines pièces non entièrement détruites semblent avoir été fouillées.
 
-> Les Pjs peuvent trouver une petite carte épargnée par les flammes. C'est la carte d'un club, le Etcetera. C'est un club privé, uniquement fréquenté par des femmes (mais ils ne le sauront pas avant d'y être)
+> [!TIP]
+Les Pjs peuvent trouver une petite carte épargnée par les flammes. C'est la carte d'un club, le Etcetera. C'est un club privé, uniquement fréquenté par des femmes (mais ils ne le sauront pas avant d'y être)
 
 <details>
 <summary>Gregory Fowley</summary>
@@ -97,16 +100,19 @@ Britt avait, dans sa jeunesse, succombé à son charme. Ce n'est que de nombreus
 </details>
 
 # Les secrets de Britt
-> [!IMPORTANT]
-Faire le lien entre Britt et Molly pour les PJs
+> [!NOTE]
 Absolom n'est pas satisfait de ce qui a été découvert chez Britt. Il se doute bien qu'il existe des preuves plus concrètes de sa dissidence.
+Fowley peut rapporter que des curieux sont venus voir Britt, si les PJs insistent trop. Les Pjs peuvent ainsi se retrouver sous surveillance et Jehtro enverra ses hommes.
 
 Britt savait que son travail alternatif aux Infinis et plus encore en tant que dissidente devait être caché.  
 Sa relation secrète avec Molly Burnet, une contremaître de sa connaissance, était un bon point de départ. Sans le savoir, Molly possède chez elle plusieurs informations importantes sur les activités de Britt. Britt a profité de ses escapades pour cacher ses documents.
 
+> [!TIP]
+Molly voyait bien que Britt avait des choses à cacher, mais elle n'a jamais demandé quoi.
+
 > [!NOTE]
 Définir les documents, mais qu'ils ne soient pas trop explicites  
-Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble, Arboleo Grazia, qui a maintenant disparu, en tant que chef d'expédition.
+Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble, Arboleo Grazia, qui a maintenant disparu, en tant que chef d'expédition. Ils trouvent aussi des notes portant sur une pierre, qui ressemble à celle de la bibliothèque de Tixal.
 
 <details>
 <summary>Molly Burnet</summary>
