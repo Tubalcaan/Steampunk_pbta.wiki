@@ -100,12 +100,12 @@ Britt avait, dans sa jeunesse, succombé à son charme. Ce n'est que de nombreus
 </details>
 
 # Les secrets de Britt
+Britt savait que son travail alternatif aux Infinis et plus encore en tant que dissidente devait être caché.  
+Sa relation secrète avec Molly Burnet, une contremaître de sa connaissance, était un bon point de départ. Sans le savoir, Molly possède chez elle plusieurs informations importantes sur les activités de Britt. Britt a profité de ses escapades pour cacher ses documents.
+
 > [!NOTE]
 Absolom n'est pas satisfait de ce qui a été découvert chez Britt. Il se doute bien qu'il existe des preuves plus concrètes de sa dissidence.
 Fowley peut rapporter que des curieux sont venus voir Britt, si les PJs insistent trop. Les Pjs peuvent ainsi se retrouver sous surveillance et Jehtro enverra ses hommes.
-
-Britt savait que son travail alternatif aux Infinis et plus encore en tant que dissidente devait être caché.  
-Sa relation secrète avec Molly Burnet, une contremaître de sa connaissance, était un bon point de départ. Sans le savoir, Molly possède chez elle plusieurs informations importantes sur les activités de Britt. Britt a profité de ses escapades pour cacher ses documents.
 
 > [!TIP]
 Molly voyait bien que Britt avait des choses à cacher, mais elle n'a jamais demandé quoi.
