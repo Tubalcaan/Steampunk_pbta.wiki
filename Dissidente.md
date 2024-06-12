@@ -46,7 +46,7 @@ Une autre personne s'intéresse à cette histoire : une journaliste du nom de Na
 En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l'incendie était volontaire et était maîtrisé.  
 Tout est brûlé, mais on voit bien que certain meubles ont été ouverts. Certaines pièces non entièrement détruites semblent avoir été fouillées.
 
-> Les Pjs peuvent trouver une petite carte épargnée par les flammes. C'est la carte d'un club, le 
+> Les Pjs peuvent trouver une petite carte épargnée par les flammes. C'est la carte d'un club, le Etcetera. C'est un club privé, uniquement fréquenté par des femmes (mais ils ne le sauront pas avant d'y être)
 
 <details>
 <summary>Gregory Fowley</summary>
@@ -63,6 +63,8 @@ Tout est brûlé, mais on voit bien que certain meubles ont été ouverts. Certa
 <summary>Natacha Lane</summary>
 
 <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/natacha-lane.jpg" height="400"/>
+
+Natacha est dévouée à son travail. Elle est journaliste au Bulletin de Précipice, un journal qui s'occupe des potins de la Noblesse.
 
 > _Curieuse, Intelligente_  
 > Pepperspray, 9 PV, 0 Armure
