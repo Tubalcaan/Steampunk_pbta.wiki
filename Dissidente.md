@@ -17,12 +17,6 @@ Quand les PJs vont rencontrer Britt, celle-ci (et son mari) est déjà morte, br
 ## Arboleo Grazia
 Arboleo Grazia, un explorateur, travaillait sur son expédition avec Britt, qui faisait le lien entre lui et les Infinis (sans que Arboleo le sache). Celle-ci oeuvrait pour les Infinis, car les découvertes étaient intéressantes, mais elle avait aussi en tête le fait que toute découverte trop puissante devait être savamment minimisée. Le but était de découvrir un artefact très puissant : une Mère. Grazia, quant à lui, avait pour seul objectif de découvrir d'anciens vestiges.
 
-## Membres de l'expédition Grazia
-> [!WARNING]
-Lister les membres
-- Arboleo Grazia, explorateur et chef d'équipe
-- ♾️ Britt della Ginevra, archéologue consultante, restée à Précipice
-
 # Incendie
 C'est lorsque les PJs souhaiteront aller voir Britt que la nuit précédente, Absolom aura mis son plan à exécution : incendier sa maison, avec elle et son mari, Jon della Ginevra. C'est un signal fort envoyé aux autres potentiels dissidents.
 
@@ -128,12 +122,20 @@ Britt et Molly, en plus de se voir en privé, aimaient se rendre (et se sont ren
 Absolom n'est pas satisfait de ce qui a été découvert chez Britt. Il se doute bien qu'il existe des preuves plus concrètes de sa dissidence.
 Fowley peut rapporter que des curieux sont venus voir Britt, si les PJs insistent trop. Les Pjs peuvent ainsi se retrouver sous surveillance et Jehtro enverra ses assassins. Seth peut même être pris par surprise, s'il est identifié comme faisant partie du Sugarman gang.
 
-> [!NOTE]
-Définir les documents, mais qu'ils ne soient pas trop explicites  
-Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble, Arboleo Grazia, qui a maintenant disparu, en tant que chef d'expédition. Ils trouvent aussi des notes portant sur une pierre, qui ressemble à celle de la bibliothèque de Tixal.  
-Les documents de Britt indiquent sa collaboration avec Grazia. A partir de là, on peut trouver la composition de l'équipe et savoir qu'elle a disparu.  
-On peut ensuite rencontrer Philip, qui lui-même est en train de monter une expédition pour retrouver son ami disparu.
-
+## Les documents de Britt
+Britt a dissimulé ces documents dans le bureau de travail de Molly, dans de vieux livres. Tous les livres à cet endroit sont poussiéreux, sauf 2, qui sont creux et contiennent ses notes.
+- des notes de travail parlant d'une expédition menée par Arboleo Grazia. On comprend que Britt travaillait avec lui
+- la liste des principaux membres de l'expédition, avec des avis. Un est marqué d'une croix (celui à la solde des Infinis), avec une indication de lui rappeler qu'elle est la personne à renseigner
+  - Arboleo Grazia : ne voit que la gloire
+  - Cartographe
+  - Naturaliste (ami de Philip)
+  - Géologue (revenu traumatisé de l'expédition)
+  - Ingénieur
+  - Médecin
+  - Dessinateur (à la solde de Britt)
+- un croquis avec la destination et des annotations concernant des vestiges dans les montagnes séparant Perspiris et Les Domaines : les Obscures
+- un croquis d'une grande pierre (la Mère Infinie) taillée en forme Marquise
+- une note indiquant de contacter Sig Pankhurst afin de savoir quoi dire aux Infinis
 
 <details>
 <summary>Molly Burnet</summary>
