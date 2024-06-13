@@ -151,7 +151,7 @@ Molly voyait bien que Britt avait des choses à cacher, mais elle n'a jamais dem
 On peut trouver la place de Philip si on s'intéresse aux missions d'exploration du moment, ou bien en faisant 1 par une par une les connaissances des anciens membres de l'expédition Grazia.  
 Philip est lui-même en train de monter une expédition pour savoir ce qui est arrivé à son ami.
 
-## L'expédition (à suivre)
+## L'expédition Dévereaux (à suivre)
 Cela fait maintenant 1 an qu'on est sans nouvelle de l'expédition Grazia, partie pour découvrir des vestiges. Personne ne sait ce qui s'est produit
 - Destination les montagnes qui font frontière avec Les Domaines et Perpiris
 - Les [Domaines](Les_Domaines). Mais l'expédition n'en verra qu'un tout petit bout
