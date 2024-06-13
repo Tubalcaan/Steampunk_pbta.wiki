@@ -1,6 +1,6 @@
-> **Lieu** : XXX    
-**Avancée globale** : XXX  
-**Forces en présence** : XXX  
+> **Lieu** : Précicpice    
+**Avancée globale** : Infinis / Dissidents  
+**Forces en présence** : Infinis / Die Familie  
 
 # Sommaire
 - [XXX](#x-x-x)  
@@ -9,9 +9,9 @@
 Absolom sait que parmi ses rangs, il y a des dissidents. Il est compliqué de les débusquer. Mais il en connaît un et il décide d'en faire un exemple, pour que les autres prennent peur et que les voix discordantes se taisent une fois pour toutes.  
 La cible est une archéologue du nom de Britt della Ginevra. Celle-ci s'est une fois "publiquement" opposée à Absolom (lors d'une réunion secrète), en tentant de tempérer ses objectifs. Sur le moment, il a fait preuve de retenue, mais cela lui a mis la puce à l'oreille sur le fait que tous les membres de l'Ordre ne sont pas forcément à 100% derrière lui.
 
-Quand les PJs vont rencontrer Britt, celle-ci (eet son mari) est déjà morte, brûlée dans l'incendie de sa maison.
+Quand les PJs vont rencontrer Britt, celle-ci (et son mari) est déjà morte, brûlée dans l'incendie de sa maison.
 
-# Arboleo Grazia
+## Arboleo Grazia
 Arboleo Grazia, un explorateur, travaillait sur son expédition avec Britt, qui faisait le lien entre lui et les Infinis (sans que Arboleo le sache). Celle-ci oeuvrait pour les Infinis, car les découvertes étaient intéressantes, mais elle avait aussi en tête le fait que toute découverte trop puissante devait être savamment minimisée. Le but était de découvrir un artefact très puissant : une Mère. Grazia, quant à lui, avait pour seul objectif de découvrir d'anciens vestiges.
 
 ## Membres de l'expédition Grazia
@@ -31,8 +31,10 @@ Ces assassins, à la solde de Die Familie, sont 3 et sont ultra efficaces, notam
 
 <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/assassin.jpg" height="400"/>
 
+Les assassins possèdent plusieurs objets Nae : Dague dissimulatoire, Gants d'escalade, Chausses d'annulation phonique, Lunettes nocturnes.
+
 > _Dévoué, Athlétique_  
-> Couteaux Nae(1D6+2), 14 PV, 0 Armure
+> Dagues Nae(1D6+2), 14 PV, 0 Armure
 > - Disparaître
 > - Frapper pour tuer
 </details>
@@ -40,7 +42,7 @@ Ces assassins, à la solde de Die Familie, sont 3 et sont ultra efficaces, notam
 ## Laissez la police faire son travail
 Nathan n'est pas dans sa juridiction.
 
-En arrivant, les PJs peuvent parler à _**Gregory Fowley**_, en charge de l'incident. Celui-ci se veut assez vague sur ce qu'il s'est passé et tente d'éloigner les curieux. Fowley est corrompu et travaille pour Engelbach.
+En arrivant, les PJs peuvent parler à _**Gregory Fowley**_, en charge de l'incident. Celui-ci se veut assez vague sur ce qu'il s'est passé et tente d'éloigner les curieux. Il fait déjà évacuer les corps pour la morgue. Fowley est corrompu et travaille pour Engelbach.
 
 Une autre personne s'intéresse à cette histoire : une journaliste du nom de _**Natacha Lane**_. Fowley la prend de haut et peut même physiquement la malmener pour l'impressionner et la faire déguerpir.
 
@@ -50,7 +52,7 @@ En cherchant sérieusement, les PJs pourront trouver des indices indiquant que l
 Tout est brûlé, mais on voit bien que certain meubles ont été ouverts. Certaines pièces non entièrement détruites semblent avoir été fouillées.
 
 > [!TIP]
-Les Pjs peuvent trouver une petite carte épargnée par les flammes. C'est la carte d'un club, le Etcetera. C'est un club privé, uniquement fréquenté par des femmes (mais ils ne le sauront pas avant d'y être)
+Les Pjs peuvent trouver une petite carte épargnée par les flammes. Sur la carte, on trouve simplement "Etcaetera", marqué en écriture cursive. C'est un club privé, uniquement fréquenté par des femmes (mais ils ne le sauront pas avant d'y être).
 
 <details>
 <summary>Gregory Fowley</summary>
@@ -99,36 +101,54 @@ Britt avait, dans sa jeunesse, succombé à son charme. Ce n'est que de nombreus
 > - Peindre et faire l'amour
 </details>
 
+## Etcaetera
+Le club se trouve dans le quartier hype et jeune de Précipice. Mais il n'a pas pignon sur rue. Il faut d'abord rentrer dans une petite librairie sans prétention. Là, une petite porte cachée par un rideau donne sur une pièce à la manière d'un speakeasy. C'est un club/bar de rencontre gay, uniquement dédié aux femmes.
+
+<details>
+<summary>Katya</summary>
+
+Katya est la barmaid du Etcaetera. Elle a les cheveux noirs, coiffés en iroquois, porte une tenue sexy et des tatouages noirs un peu partout.  
+Elle a son franc parler et elle n'hésite pas à faire du rentre-dedans à une femme qui lui plaît.  
+Elle ne parlera pas facilement, il faudra savoir s'y prendre.
+
+> _Directe, Branchée_  
+> - Faire des cocktails
+</details>
+
 # Les secrets de Britt
 Britt savait que son travail alternatif aux Infinis et plus encore en tant que dissidente devait être caché.  
 Sa relation secrète avec Molly Burnet, une contremaître de sa connaissance, était un bon point de départ. Sans le savoir, Molly possède chez elle plusieurs informations importantes sur les activités de Britt. Britt a profité de ses escapades pour cacher ses documents.
 
+Britt et Molly, en plus de se voir en privé, aimaient se rendre (et se sont rencontrées) au Etcaetera.
+
 > [!NOTE]
 Absolom n'est pas satisfait de ce qui a été découvert chez Britt. Il se doute bien qu'il existe des preuves plus concrètes de sa dissidence.
-Fowley peut rapporter que des curieux sont venus voir Britt, si les PJs insistent trop. Les Pjs peuvent ainsi se retrouver sous surveillance et Jehtro enverra ses hommes.
-
-> [!TIP]
-Molly voyait bien que Britt avait des choses à cacher, mais elle n'a jamais demandé quoi.
+Fowley peut rapporter que des curieux sont venus voir Britt, si les PJs insistent trop. Les Pjs peuvent ainsi se retrouver sous surveillance et Jehtro enverra ses assassins. Seth peut même être pris par surprise, s'il est identifié comme faisant partie du Sugarman gang.
 
 > [!NOTE]
 Définir les documents, mais qu'ils ne soient pas trop explicites  
-Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble, Arboleo Grazia, qui a maintenant disparu, en tant que chef d'expédition. Ils trouvent aussi des notes portant sur une pierre, qui ressemble à celle de la bibliothèque de Tixal.
+Ils peuvent trouver des documents indiquant qu'elle a travaillé avec un Noble, Arboleo Grazia, qui a maintenant disparu, en tant que chef d'expédition. Ils trouvent aussi des notes portant sur une pierre, qui ressemble à celle de la bibliothèque de Tixal.  
+Les documents de Britt indiquent sa collaboration avec Grazia. A partir de là, on peut trouver la composition de l'équipe et savoir qu'elle a disparu.  
+On peut ensuite rencontrer Philip, qui lui-même est en train de monter une expédition pour retrouver son ami disparu.
+
 
 <details>
 <summary>Molly Burnet</summary>
 
 <img src="https://github.com/Tubalcaan/Steampunk_pbta/blob/main/molly-burnet.jpg" height="400"/>
 
+Molly finira par apprendre ce qu'il s'est passée. Sa première réaction est de ne rien dire de sa relation avec Britt. Mais si on sait la convaincre, elle dira tout ce qu'elle sait, afin de comprendre ce qu'il s'est passé.  
+Molly voyait bien que Britt avait des choses à cacher, mais elle n'a jamais demandé quoi.
+
 > _Amicale, Dévastée_  
 > Poings(1D6-2), 8 PV, 0 Armure
 </details>
 
-# Trouver Dévereaux ?
-> [!CAUTION]
-Comment faire le lien avec Dévereaux ?
-Les documents de Britt indiquent sa collaboration avec Grazia. A partir de là, on peut trouver la composition de l'équipe et savoir qu'elle a disparu.  
-On peut ensuite rencontrer Philip, qui lui-même est en train de monter une expédition pour retrouver son ami disparu.
+# Philip Dévereaux
+On peut trouver la place de Philip si on s'intéresse aux missions d'exploration du moment, ou bien en faisant 1 par une par une les connaissances des anciens membres de l'expédition Grazia.  
+Philip est lui-même en train de monter une expédition pour savoir ce qui est arrivé à son ami.
 
+## L'expédition (à suivre)
 Cela fait maintenant 1 an qu'on est sans nouvelle de l'expédition Grazia, partie pour découvrir des vestiges. Personne ne sait ce qui s'est produit
 - Destination les montagnes qui font frontière avec Les Domaines et Perpiris
 - Les [Domaines](Les_Domaines). Mais l'expédition n'en verra qu'un tout petit bout
