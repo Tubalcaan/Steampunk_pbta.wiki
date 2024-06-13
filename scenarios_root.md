@@ -172,8 +172,15 @@ Dans Précipice, les Bougres et les Nobles tentent, pour les premiers, d'amélio
 ## Les descendants de l'Ordre : les Infinis
 Des documents et des traces de l'activité ancienne de l'Ordre ont été retrouvés et en partie compris par certains érudits. Ce groupe ultra-secret tente une fois de plus d'activer les 5 Mères (Ils en connaissent 3 sur 5) afin de rejoindre les Voyageurs planaires. Leurs recherches avancent depuis plus d'un siècle maintenant, les informations se passant de génération en génération. Ils n'ont pas encore pu théoriser l'influence de la taille, de la gravure et du type de pierre Nae, pour arriver à un effet bien plus important.
 Le groupe se compose principalement d'Elémentalistes, mais quelques Naturalistes les ont rejoints. Evidemment, ceux qui travaillent pour eux n'ont aucune idée de ce qui se trame.
+
+- Absolom Valori : il est le leader des Infinis. C'est lui qui a repris cette charge
+- Jehtro Engelbach : c'est le plus proche collaborateur de Absolom. Engelbach envisage secrètement de profiter différemment de ses trouvailles, mais sur la majorité des sujets, ils sont en accord
+
 ### Dissidents
 Certains membres tentent de comprendre ce qu'il s'est passé, mais sont plus réticents à retenter l'expérience, si c'est pour risquer de nouveau un cataclysme. Ils sont la "conscience" des descendants de l'Ordre, mais ne pourront vraiment agir que quand toutes les pièces seront réunies.
+
+- Britt delle Ginevra (décédée) : archéologue tuée par les assassins de Jehtro. Elle n'a pas envie qu'une personne comme Absolom accède à un grand pouvoir, au-delà de ce qu'il a déjà. Mais son intérêt "scientifique" pour les Mères la pousse tout de même à aller loin avant de dire non
+- Sig Pankhurst : petit neveu de Olenna Pankhurst, gérant de propriétés agricoles. C'est un jeune homme intelligent et éduqué. Il a rallié les Infinis mais une fois à l'intérieur, il a commencé à comprendre que la vie telle qu'il la connaît (et qu'il apprécie) pourrait être totalement changée. C'est un garçon de tradition, qui n'a pas envie de tout remettre en cause
 
 ## Le Pilier
 Il se réveille très lentement. Sa présence infuse de plus en plus dans le monde, excite les élémentaires et crée des phénomènes inexplicables.
