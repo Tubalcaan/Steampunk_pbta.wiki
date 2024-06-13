@@ -3,7 +3,10 @@
 **Forces en présence** : Infinis / Die Familie  
 
 # Sommaire
-- [XXX](#x-x-x)  
+- [La situation](#la-situation)  
+- [Incendie](#incendie)  
+- [Les secrets de Britt](#les-secrets-de-britt)  
+- [Philip Dévereaux](#philip-devereaux)
 
 # La situation
 Absolom sait que parmi ses rangs, il y a des dissidents. Il est compliqué de les débusquer. Mais il en connaît un et il décide d'en faire un exemple, pour que les autres prennent peur et que les voix discordantes se taisent une fois pour toutes.  
