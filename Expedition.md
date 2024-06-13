@@ -1,6 +1,11 @@
 > [!IMPORTANT]
 Décrire les vestiges : vieille cité enfouie dans les montagnes, labyrinthe dans la roche, complexe tout en profondeur ?  
-Quelle Mère ? La Tellurique ?
+Quelle Mère ? La Tellurique ?  
+Un survivant de l'expédition qui sabote pour ne pas que les gens y repartent  
+Il embauche des saboteurs dans l'autre équipe  
+Il fait partie de l'équipe devereaux  
+Lister le matériel emporté pour l'expédition devereaux  
+Les camps seront découverts au fil de la randonnée
 
 # Evénements divers
 - sabotage
