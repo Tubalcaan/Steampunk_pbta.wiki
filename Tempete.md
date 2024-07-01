@@ -2,6 +2,9 @@
 **Avancée globale** : lien entre les pierres et les élémentaires / existence des Mères  
 **Forces en présence** : -  
 
+> [!IMPORTANT]
+Penser à mettre le son
+
 # Sommaire
 - [La situation](#la-situation)  
 - [Les mines](#les-mines)  
