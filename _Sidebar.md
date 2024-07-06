@@ -15,6 +15,7 @@
   * [Inventeurs de folie](Inventeurs-de-folie)
   * [Les masques](Les-Masques)
   * [Tempête](Tempete)
+  * [Dissidente](Dissidente)
   * [PNJs connus](Scenarios_PNJs)
   * [Expédition](Expedition)
 
