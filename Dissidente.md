@@ -127,12 +127,12 @@ Britt a dissimulé ces documents dans le bureau de travail de Molly, dans de vie
 - des notes de travail parlant d'une expédition menée par Arboleo Grazia. On comprend que Britt travaillait avec lui
 - la liste des principaux membres de l'expédition, avec des avis. Un est marqué d'une croix (celui à la solde des Infinis), avec une indication de lui rappeler qu'elle est la personne à renseigner
   - Arboleo Grazia : ne voit que la gloire
-  - Cartographe
-  - Naturaliste (ami de Philip)
-  - Géologue (revenu traumatisé de l'expédition)
-  - Ingénieur
-  - Médecin
-  - Dessinateur (à la solde de Britt)
+  - Cartographe : Pawl Harsh
+  - Naturaliste (ami de Philip) : Mateo Kirk
+  - Géologue (revenu traumatisé de l'expédition) : Bernardo Jomb
+  - Ingénieur : Karin Albedo
+  - Médecin : Taddeus Reinerk
+  - Dessinateur (à la solde de Britt) : Maggy Angelo
 - un croquis avec la destination et des annotations concernant des vestiges dans les montagnes séparant Perspiris et Les Domaines : les Obscures
 - un croquis d'une grande pierre (la Mère Infinie) taillée en forme Marquise
 - une note indiquant de contacter Sig Pankhurst afin de savoir quoi dire aux Infinis
