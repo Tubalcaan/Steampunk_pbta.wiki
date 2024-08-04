@@ -16,6 +16,7 @@
   * [Les masques](Les-Masques)
   * [Tempête](Tempete)
   * [Dissidente](Dissidente)
+  * [Brevet](Brevet)
   * [PNJs connus](Scenarios_PNJs)
   * [Expédition](Expedition)
 
