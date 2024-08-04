@@ -135,7 +135,7 @@ Britt a dissimulé ces documents dans le bureau de travail de Molly, dans de vie
   - Dessinateur (à la solde de Britt) : Maggy Angelo
 - un croquis avec la destination et des annotations concernant des vestiges dans les montagnes séparant Perspiris et Les Domaines : les Obscures
 - un croquis d'une grande pierre (la Mère Infinie) taillée en forme Marquise
-- une note indiquant de contacter Sig Pankhurst afin de savoir quoi dire aux Infinis
+- une note indiquant de contacter [Sig Pankhurst](https://github.com/Tubalcaan/Steampunk_pbta/wiki/scenarios_root#dissidents) afin de savoir quoi dire aux Infinis
 
 <details>
 <summary>Molly Burnet</summary>
