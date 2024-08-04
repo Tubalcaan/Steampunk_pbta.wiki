@@ -9,6 +9,17 @@
 [PNJs connus](Scenarios_PNJs)  
 [Les forces en présence](#les-forces-en-présence)
 
+A CREUSER
+- Vol d'un prototype d'objet Nae : ce vol ne doit pas être ébruité car il concerne un prototype et le concepteur a peur d'être copié. En fait, c'est lui qui a copié un autre Inventeur
+  - quel genre de prototype ?
+  - L'autre Inventeur s'est vengé ?
+  - Le vol est un hasard ?
+- Aventure plus magique avec Waltraud (qui aurait son compagnon élémentaire). Elle s'est renseigné sur les élémentaires
+- Retombées de la disparition de Drusilla
+- Seth commence à avoir des visions du Pilier
+
+
+
 ## Idées
 - Intervention d'un journaliste
 - Vol d'un prototype d'objet Nae
@@ -30,6 +41,7 @@
 - Opposition entre les pro-technologies et les magiciens
 - Quelque chose en lien avec le Pilier
 - Un portail élémentaire de vent, qui fait un flux d'air dans un puit sans fond
+- Un accident de pierre Nae qui provoque une catastrophe (Vent violent, Incendie, Gravité différente, etc.)
 
 
 ***
