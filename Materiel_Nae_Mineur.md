@@ -14,7 +14,7 @@ Les personnages peuvent inventer leurs objets Nae et doivent en parler avec le M
 | :--- | :--- | :--- | --- | --- |
 | Rapière auto équilibrée | 🔵 | +1 pour _Sortir la lame_ | 4 | +1 |
 | Epée densifiée | 🟢 | +1d4 dommages | 4 | +0 |
-| Couteau extensible | 🟢 | gagne le marqueur proche | 4 | +0 |
+| Couteau extensible | 🟢 | gagne le marqueur Allonge | 4 | +0 |
 | Marteau d'éclairs | 🔴 | +1d4 dommages d'électricité | 4 | +0 |
 | Dague dissimulatoire | ⚪ | personne ne la trouve sur toi | 4 | +0 |
 | Hache miroir | ⚫ | lance tes dommages 2 fois et prends le meilleur | 2 | +1 |
