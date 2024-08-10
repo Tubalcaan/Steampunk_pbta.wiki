@@ -8,7 +8,7 @@ Après la disparition de Drusilla, Absolom a cherché à savoir ce qu'il s'étai
 Isabella est convoquée par Absolom, comme plusieurs autres membres de l'Académie. Elle fait la queue et passe dans son bureau après une longue attente. Celui-ci lui pose des questions sur ce qu'elle saurait au sujet de Drusilla. Elle a maintenant disparu depuis plusieurs semaines et n'est pas réapparue...
 
 # Projet secret
-L'atelier de Melvin de Moh a été dévalisé pendant la nuit. Lorsqu'il s'en est aperçu, il a tout de suite contacté son employeur direct, Siegfrid Neumann, qui lui ont demandé de ne rien déclarer. Car en réalité, Melvin travaille sur un projet secret pour les industries Neumann : un Rückenrakete, une fusée dorsale. Il est hors de question que le bruit courre qu'un prototype est dans la nature. Les Neumann ont donc lancé leurs propres recherches.
+L'atelier de Melvin de Moh, un Inventeur jusqu'ici très moyen, a été dévalisé pendant la nuit. Lorsqu'il s'en est aperçu, il a tout de suite contacté son employeur direct, Siegfrid Neumann, qui lui ont demandé de ne rien déclarer. Car en réalité, Melvin travaille sur un projet secret pour les industries Neumann : un Rückenrakete, une fusée dorsale. Il est hors de question que le bruit courre qu'un prototype est dans la nature. Les Neumann ont donc lancé leurs propres recherches.
 
 De son côté, Melvin a quand même lancé ses recherches. Ses recherches sont en réalité les recherches d'un autre Inventeur. Et il suspecte qu'il s'est fait dérober le produit de son propre vol.
 
